@@ -7,7 +7,7 @@
 <style>
 /* OBS browser source, 1920x1080, transparent. Game sits in the middle; two 210px side bars.
    One job per bar, big type (people watch on phones):
-   LEFT  = who she is + what Claude is thinking.   RIGHT = what's next: the goal, Claude's odds, quests, weak spot. Gear lives on Claude's Card in the game. */
+   LEFT  = who she is + what Claude is thinking.   RIGHT = what's next: the goal, Claude's odds, quests, weak spot. Gear and skills live in the right column (the in-game card was retired: it covered the action). */
 html,body{margin:0;width:1920px;height:1080px;background:transparent;overflow:hidden;color:#e9e0cc;font:600 24px/1.2 "Alegreya Sans",sans-serif}
 .bar{position:absolute;top:0;bottom:0;width:210px;padding:22px 14px;box-sizing:border-box;background:#0b0907;display:flex;flex-direction:column;gap:18px}
 .l{left:0;border-right:2px solid #3a2d1c}.r{right:0;width:541px;padding:22px 24px;border-left:2px solid #3a2d1c}
@@ -30,6 +30,7 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
 .res div{display:flex;justify-content:space-between}
 .f{color:#ff6a4d}.c{color:#7fb5ff}.li{color:#ffe066}.p{color:#5fd35f}
 .sk{display:flex;justify-content:space-between;font-size:18px;padding:2px 0}.sk b{color:#d4b06a}
+.kit{font-size:17px;line-height:1.3;color:#e9e0cc}.kit div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.kit i{font-style:normal;color:#9a8f7b;display:inline-block;width:108px}.kit .q4{color:#8fa8ff}.kit .q5{color:#5fd35f}.kit .q6{color:#f0d070}.kit .q7{color:#c9a66b}.kit .q8{color:#f0d070}.skl{font-size:17px;line-height:1.35;color:#e9e0cc}.skl b{color:#d4b06a}
 .cta{margin-top:auto;font-size:17px;line-height:1.25;color:#e9e0cc;border-top:2px solid #3a2d1c;padding-top:10px}.cta b{display:block;font:800 17px Cinzel,serif;color:#d4b06a;margin-bottom:4px}
 .gname{font:800 28px/1.05 Cinzel,serif;color:#ff8a5a}
 .odds{background:#16110c;border:2px solid #3a2d1c;border-radius:8px;padding:10px;text-align:center}.odds b{display:block;font:800 46px/1 Cinzel,serif;color:#d4b06a}.odds span{display:block;font-size:15px;line-height:1.2;color:#9a8f7b;margin-top:4px}
@@ -45,7 +46,7 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
 <div><div class="name">Bowazon</div><div class="sub" id="where">Amazon · Normal</div></div></div>
 <div class="now"><b>Now</b><span id="now">leveling</span></div>
 <div class="log"><h2>Claude's log</h2><div id="log"></div></div>
-<div class="cta"><b>What is this?</b>An AI (Claude) commands this hero 24/7. Follow to see her switch to the bow at level 30.</div>
+<div class="cta"><b>What is this?</b>An AI (Claude) commands this hero 24/7. Follow along as she fights her way to Nightmare.</div>
 </div>
 <div class="b"><div class="say"><h2>Claude says</h2><i id="saytime"></i><span id="say"></span></div></div>
 <div class="bar r">
@@ -54,6 +55,8 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
 <div><h2>Act quests</h2><div id="quests"></div></div>
 <div class="weak" id="weak"></div>
 <div class="res" id="res"></div>
+<div><h2>Gear</h2><div class="kit" id="kit"></div></div>
+<div><h2>Skills</h2><div class="skl" id="skl"></div></div>
 <div class="cta"><b>Coming next</b><span id="next">Level 30: she trades her javelins for a bow and becomes a real Bowazon.</span></div>
 </div>
 <script>
@@ -77,6 +80,11 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
     const r = s.res || {};
     document.getElementById('res').innerHTML = [['Fire', 'f', r.fire], ['Cold', 'c', r.cold], ['Light', 'li', r.light], ['Pois', 'p', r.poison]]
       .map(([k, c, v]) => `<div class="${c}"><span>${k}</span><b>${v ?? '–'}</b></div>`).join('');
+    const order = [4,5,1,3,10,8,9,2,6,7];
+    document.getElementById('kit').innerHTML = (s.gear || []).filter(g => SLOT[g.slot]).sort((a, b) => order.indexOf(a.slot) - order.indexOf(b.slot))
+      .map(g => `<div><i>${esc(SLOT[g.slot])}</i><span class="q${g.quality}">${esc(g.name)}</span></div>`).join('');
+    document.getElementById('skl').innerHTML = (s.skills || []).filter(k => k.points > 0).sort((a, b) => b.points - a.points)
+      .map(k => `${esc(k.name)} <b>${k.total}</b>`).join(' · ');
   };
   const setNext = s => { const n = document.getElementById('next'); if (n && s.next) n.textContent = s.next; };
   const load = () => fetch('status.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => { if (s) { draw(s); setNext(s); } }).catch(() => {});
