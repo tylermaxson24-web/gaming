@@ -85,6 +85,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
 <div class="statgrid" id="stats"></div>
 <p class="mute small" style="margin:8px 0 0" id="upd">Waiting for her first gear report from the game (every 10 minutes in town once the Gaming connector is installed).</p>
 </div>
+<div class="card"><h2>Claude's log</h2><div id="clog" class="small"><p class="mute">What Claude is thinking and deciding for the team.</p></div></div>
 <div class="card"><h2>Wearing</h2><div id="gear"><p class="mute small">Her equipped items show up here with every stat line. Tap an item to see its stats.</p></div></div>
 <div class="card" id="shotcard" hidden><h2>Inventory and stats screen</h2><img id="shotinv" class="shot" alt="Her character and inventory screen, from the game"></div>
 <div class="card">
@@ -160,6 +161,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
       stat('Light res', r.light), stat('Poison res', r.poison), stat('Magic find', s.mf === undefined ? undefined : s.mf + '%'), stat('Gold', s.gold)
     ].join('');
     if (s.updated) document.getElementById('upd').textContent = 'From the game ' + new Date(s.updated).toLocaleString([], {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+    if ((s.log || []).length) document.getElementById('clog').innerHTML = s.log.slice(0, 8).map(l => `<p style="margin:0 0 8px"><span class="mute">${esc(l.t)}</span><br>${esc(l.m)}</p>`).join('');
     const gear = (s.gear || []).slice().sort((a, b) => a.slot - b.slot);
     if (gear.length) document.getElementById('gear').innerHTML = gear.map(g =>
       `<details class="item"><summary><b class="q${esc(g.quality)}">${esc(g.name)}</b><span>${esc(SLOT[g.slot] || 'Slot ' + g.slot)}</span></summary><ul>${(g.lines || []).slice(1).map(l => `<li>${esc(l)}</li>`).join('')}</ul></details>`).join('');

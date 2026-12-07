@@ -22,6 +22,7 @@ h2{font:600 18px Cinzel,serif;color:#d4b06a;margin:0 0 4px;letter-spacing:.02em}
 .item{font-size:18px;line-height:1.2;padding:6px 0;border-bottom:1px solid #2c251d}
 .item span{display:block;color:#9a8f7b;font-size:14px}
 .q4{color:#7d7dff}.q5{color:#3fd13f}.q6{color:#f2f26a}.q7{color:#c7b377}.q8{color:#ffa800}
+.log{font-size:16px;line-height:1.25}.log p{margin:0 0 8px;color:#e9e0cc}.log p i{color:#9a8f7b;font-style:normal;font-size:13px;display:block}
 .now{margin-top:auto;font-size:18px;border-top:1px solid #3a2d1c;padding-top:10px}
 .now b{color:#d4b06a}
 </style>
@@ -33,6 +34,7 @@ h2{font:600 18px Cinzel,serif;color:#d4b06a;margin:0 0 4px;letter-spacing:.02em}
 <div class="mute" style="text-align:center" id="where">Amazon · Normal</div>
 <div><h2>Resists</h2><div class="res" id="res"></div></div>
 <div><h2>Quests</h2><div id="quests"></div></div>
+<div class="log"><h2>Claude's log</h2><div id="log"></div></div>
 <div class="now">Now: <b id="now">leveling</b></div>
 </div>
 <div class="bar r">
@@ -53,6 +55,7 @@ h2{font:600 18px Cinzel,serif;color:#d4b06a;margin:0 0 4px;letter-spacing:.02em}
     const qs = s.quests || [];
     document.getElementById('quests').innerHTML = qs.map(q => `<div class="q"><span>${esc(q.name)}</span><b class="${q.done ? '' : 'no'}">${q.done ? '✓' : '·'}</b></div>`).join('');
     if (s.now) document.getElementById('now').textContent = s.now;
+    document.getElementById('log').innerHTML = (s.log || []).slice(0, 3).map(l => `<p><i>${esc(l.t)}</i>${esc(l.m)}</p>`).join('');
     const g = (s.gear || []).filter(x => x.slot <= 10).sort((a, b) => a.slot - b.slot);
     if (g.length) document.getElementById('gear').innerHTML = g.map(x => `<div class="item"><span>${esc(SLOT[x.slot] || '')}</span><b class="q${esc(x.quality)}">${esc(x.name)}</b></div>`).join('');
   };
