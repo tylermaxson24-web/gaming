@@ -70,6 +70,7 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
     if (go.name) document.getElementById('gname').textContent = go.name;
     document.getElementById('gwhy').textContent = go.why || '';
     document.getElementById('odds').textContent = go.odds != null ? go.odds + '%' : '–';
+    document.querySelector('.odds').style.display = go.odds != null ? '' : 'none';
     const qs = s.quests || []; const firstOpen = qs.findIndex(q => !q.done);
     document.getElementById('quests').innerHTML = qs.map((q, i) => `<div class="qd ${q.done ? 'ok' : (i === firstOpen ? 'on' : '')}">${esc(q.name)}</div>`).join('');
     document.getElementById('weak').innerHTML = s.weak ? `<b>Weak spot</b>${esc(s.weak)}` : '';
