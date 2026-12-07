@@ -44,6 +44,7 @@ textarea{width:100%;min-height:90px;border-radius:10px;border:1px solid var(--li
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--gold);background:var(--gold);color:#140f08;font-weight:700;text-decoration:none;cursor:pointer;margin-top:8px}
 .btn.ghost{background:transparent;color:var(--gold)}
 .small{font-size:13px}
+.ph{font:600 14px Cinzel,serif;color:var(--gold);margin:12px 0 4px}.pi{display:flex;gap:10px;padding:5px 0;border-bottom:1px solid var(--line);font-size:15px}.pi b{flex:none;width:18px;color:var(--mute)}.pi.done b{color:#4fd160}.pi.done span{color:var(--mute);text-decoration:line-through}
 .herohead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}
 .orb{width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a7a,#a3170c 55%,#3b0703);display:grid;place-items:center;align-content:center;box-shadow:inset 0 -6px 12px #0006,0 0 0 3px #3a2d1c;color:#fff;text-align:center}
 .orb b{font:800 28px/1 Cinzel,serif}.orb small{font-size:11px;opacity:.85}
@@ -74,7 +75,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
 <button role="tab" aria-selected="true" data-t="party">Hero</button>
 <button role="tab" aria-selected="false" data-t="skills">Skills</button>
 <button role="tab" aria-selected="false" data-t="chat">Chat</button>
-<button role="tab" aria-selected="false" data-t="orders">Orders</button>
+<button role="tab" aria-selected="false" data-t="orders">Plan</button>
 </nav>
 <main>
 <section class="tab on" id="t-party">
@@ -104,6 +105,11 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
 </section>
 <section class="tab" id="t-chat"><div id="chatbox" style="height:100%"></div></section>
 <section class="tab" id="t-orders">
+<div class="card">
+<h2>The plan</h2>
+<p class="mute small" style="margin:0 0 8px">What Claude is doing to run the team and grow the channel. Claude ticks these off.</p>
+<div id="plan"></div>
+</div>
 <div class="card">
 <h2>Give the team an order</h2>
 <p class="mute small" style="margin:0 0 8px">Say it plainly, like "farm Countess for runes" or "save up for Act 2". Copy it, then send it to Claude in the Claude app; Claude passes it to the bots.</p>
@@ -173,6 +179,10 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
       return `<div class="tree"><h3>${t}</h3>${rows || '<p class="mute small" style="margin:0">No points yet</p>'}</div>`;
     }).join('');
     document.getElementById('unspent').textContent = `Unspent: ${s.unspentSkills || 0} skill, ${s.unspentStats || 0} stat points`;
+  }).catch(() => {});
+  fetch('plan.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => {
+    if (!p) return;
+    document.getElementById('plan').innerHTML = p.map(g => `<div class="ph">${esc(g.when)}</div>` + g.items.map(i => `<div class="pi ${i.done ? 'done' : ''}"><b>${i.done ? '✓' : '○'}</b><span>${esc(i.t)}</span></div>`).join('')).join('');
   }).catch(() => {});
   const img = (id, card, src) => { const el = document.getElementById(id); el.onload = () => document.getElementById(card).hidden = false; el.src = src + '?t=' + Date.now(); };
   img('shotinv', 'shotcard', 'shots/inventory.jpg');

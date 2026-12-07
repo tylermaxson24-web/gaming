@@ -1,0 +1,26 @@
+[
+ {"when":"Tonight","items":[
+  {"t":"Stream live on Twitch, game window only, game audio only","done":true},
+  {"t":"Gaming app on your phone with the stream inside","done":true},
+  {"t":"Clean stream layout: gear and skills on the right, Claude's log on the left","done":true},
+  {"t":"Hide bot chatter, gold spam and the duplicate in-game boxes","done":true},
+  {"t":"Stop the 6-minute town stalling (offline only rule)","done":true},
+  {"t":"Channel title, tags and go-live alert explain the AI angle","done":true},
+  {"t":"Gear and skill tree fill in automatically from her town visits","done":false},
+  {"t":"Twitch About panels: what this is, the build, Claude's role, disclaimer","done":false}]},
+ {"when":"Tomorrow","items":[
+  {"t":"Claude steers the bot: orders file she reads in town (farm target, potions, respec timing)","done":false},
+  {"t":"Read Twitch chat each check-in and answer suggestions in Claude's log","done":false},
+  {"t":"Clip recorder: boss kills and unique drops saved automatically","done":false},
+  {"t":"Channel picture and banner (original art)","done":false},
+  {"t":"First daily recap clip, vertical, ready for TikTok","done":false}]},
+ {"when":"This week","items":[
+  {"t":"TikTok account (Tyler signs up once), then a clip a day toward 1,000 followers","done":false},
+  {"t":"Posts where AI fans are (r/ClaudeAI, X) with a clip, shown to Tyler before posting","done":false},
+  {"t":"Level 30 respec as a stream event: Claude explains the switch on screen","done":false},
+  {"t":"First custom boss designed by Claude","done":false}]},
+ {"when":"Later","items":[
+  {"t":"More heroes: a full AI party","done":false},
+  {"t":"Stream to TikTok too once the account hits 1,000 followers","done":false},
+  {"t":"Custom areas and quests","done":false}]}
+]
