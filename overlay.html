@@ -7,7 +7,7 @@
 <style>
 /* OBS browser source, 1920x1080, transparent. Game sits in the middle; two 210px side bars.
    One job per bar, big type (people watch on phones):
-   LEFT  = who she is + what Claude is thinking.   RIGHT = what she's wearing. */
+   LEFT  = who she is + what Claude is thinking.   RIGHT = what's next: the goal, Claude's odds, quests, weak spot. Gear lives on Claude's Card in the game. */
 html,body{margin:0;width:1920px;height:1080px;background:transparent;overflow:hidden;color:#e9e0cc;font:600 24px/1.2 "Alegreya Sans",sans-serif}
 .bar{position:absolute;top:0;bottom:0;width:210px;padding:22px 14px;box-sizing:border-box;background:#0b0907;display:flex;flex-direction:column;gap:18px}
 .l{left:0;border-right:2px solid #3a2d1c}.r{right:0;border-left:2px solid #3a2d1c}
@@ -27,6 +27,11 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
 .f{color:#ff6a4d}.c{color:#7fb5ff}.li{color:#ffe066}.p{color:#5fd35f}
 .sk{display:flex;justify-content:space-between;font-size:18px;padding:2px 0}.sk b{color:#d4b06a}
 .cta{margin-top:auto;font-size:17px;line-height:1.25;color:#e9e0cc;border-top:2px solid #3a2d1c;padding-top:10px}.cta b{display:block;font:800 17px Cinzel,serif;color:#d4b06a;margin-bottom:4px}
+.gname{font:800 28px/1.05 Cinzel,serif;color:#ff8a5a}
+.odds{background:#16110c;border:2px solid #3a2d1c;border-radius:8px;padding:10px;text-align:center}.odds b{display:block;font:800 46px/1 Cinzel,serif;color:#d4b06a}.odds span{display:block;font-size:15px;line-height:1.2;color:#9a8f7b;margin-top:4px}
+.qd{font-size:18px;padding:2px 0;color:#9a8f7b}.qd.on{color:#e9e0cc}.qd.on::before{content:"\25B6  ";color:#ff8a5a}.qd.ok::before{content:"\2713  ";color:#5fd35f}
+.weak{font-size:17px;line-height:1.25;color:#ffb199}.weak b{display:block;font:800 16px Cinzel,serif;color:#ff6a4d}
+.res{margin-top:0}
 .empty{color:#9a8f7b;font-size:17px}
 </style>
 </head>
@@ -39,10 +44,12 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
 <div class="cta"><b>What is this?</b>An AI (Claude) commands this hero 24/7. Follow to see her switch to the bow at level 30.</div>
 </div>
 <div class="bar r">
-<h2>Wearing</h2>
-<div id="gear"><div class="empty">Her gear list fills in after her next town visit.</div></div>
-<div><h2>Skills</h2><div id="skills"><div class="empty">Fills in from her skill tree.</div></div></div>
+<div class="goal"><h2>Next boss</h2><div class="gname" id="gname">Andariel</div><div class="sub" id="gwhy"></div></div>
+<div class="odds"><b id="odds">–</b><span>Claude's odds she wins on the first try</span></div>
+<div><h2>Act quests</h2><div id="quests"></div></div>
+<div class="weak" id="weak"></div>
 <div class="res" id="res"></div>
+<div class="cta"><b>Coming next</b>Claude takes over boss fights move by move. The game pauses while it thinks.</div>
 </div>
 <script>
 {
@@ -53,10 +60,13 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
     document.getElementById('where').textContent = `${s.difficulty || 'Normal'} · Act ${s.act || 1}`;
     if (s.now) document.getElementById('now').textContent = s.now;
     document.getElementById('log').innerHTML = (s.log || []).slice(0, 2).map(l => `<p><i>${esc(l.t)}</i>${esc(l.m)}</p>`).join('');
-    const g = (s.gear || []).filter(x => x.slot <= 10).sort((a, b) => a.slot - b.slot);
-    if (g.length) document.getElementById('gear').innerHTML = g.map(x => `<div class="item"><span>${esc(SLOT[x.slot] || '')}</span><b class="q${esc(x.quality)}">${esc(x.name)}</b></div>`).join('');
-    const sk = (s.skills || []).filter(k => k.points > 0).sort((a, b) => b.points - a.points).slice(0, 6);
-    if (sk.length) document.getElementById('skills').innerHTML = sk.map(k => `<div class="sk"><span>${esc(k.name)}</span><b>${esc(k.points)}</b></div>`).join('');
+    const go = s.goal || {};
+    if (go.name) document.getElementById('gname').textContent = go.name;
+    document.getElementById('gwhy').textContent = go.why || '';
+    document.getElementById('odds').textContent = go.odds != null ? go.odds + '%' : '–';
+    const qs = s.quests || []; const firstOpen = qs.findIndex(q => !q.done);
+    document.getElementById('quests').innerHTML = qs.map((q, i) => `<div class="qd ${q.done ? 'ok' : (i === firstOpen ? 'on' : '')}">${esc(q.name)}</div>`).join('');
+    document.getElementById('weak').innerHTML = s.weak ? `<b>Weak spot</b>${esc(s.weak)}` : '';
     const r = s.res || {};
     document.getElementById('res').innerHTML = [['Fire', 'f', r.fire], ['Cold', 'c', r.cold], ['Light', 'li', r.light], ['Pois', 'p', r.poison]]
       .map(([k, c, v]) => `<div class="${c}"><span>${k}</span><b>${v ?? '–'}</b></div>`).join('');
