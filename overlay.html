@@ -54,7 +54,7 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
 <div><h2>Act quests</h2><div id="quests"></div></div>
 <div class="weak" id="weak"></div>
 <div class="res" id="res"></div>
-<div class="cta"><b>Coming next</b>Claude takes over boss fights move by move. The game pauses while it thinks.</div>
+<div class="cta"><b>Coming next</b><span id="next">Level 30: she trades her javelins for a bow and becomes a real Bowazon.</span></div>
 </div>
 <script>
 {
@@ -78,7 +78,8 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
     document.getElementById('res').innerHTML = [['Fire', 'f', r.fire], ['Cold', 'c', r.cold], ['Light', 'li', r.light], ['Pois', 'p', r.poison]]
       .map(([k, c, v]) => `<div class="${c}"><span>${k}</span><b>${v ?? '–'}</b></div>`).join('');
   };
-  const load = () => fetch('status.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => s && draw(s)).catch(() => {});
+  const setNext = s => { const n = document.getElementById('next'); if (n && s.next) n.textContent = s.next; };
+  const load = () => fetch('status.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => { if (s) { draw(s); setNext(s); } }).catch(() => {});
   load(); setInterval(load, 60000);
   setTimeout(() => location.reload(), 10 * 60000); // picks up overlay changes without touching OBS
 }
