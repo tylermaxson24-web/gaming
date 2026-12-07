@@ -1,2 +1,1 @@
-{"updated":"2026-12-07T02:24:41Z","level":14,"difficulty":"Normal","act":1,"area":"heading to Andariel",
-"res":{"fire":9,"cold":10,"light":24,"poison":7},"mf":0,"build":"Start (javelin leveling build)","gear":[],"skills":[]}
+{"updated": "2026-12-07T02:24:41Z", "level": 14, "difficulty": "Normal", "act": 1, "area": "heading to Andariel", "res": {"fire": 9, "cold": 10, "light": 24, "poison": 7}, "mf": 0, "build": "Start (javelin leveling build)", "gear": [], "skills": [], "now": "heading to Andariel", "quests": [{"name": "Den of Evil", "done": true}, {"name": "Blood Raven", "done": true}, {"name": "Tristram", "done": true}, {"name": "Countess", "done": true}, {"name": "Smith", "done": true}, {"name": "Andariel", "done": false}]}
