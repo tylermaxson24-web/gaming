@@ -59,6 +59,11 @@ details.item summary span{color:var(--mute);font-size:13px;white-space:nowrap}
 details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-size:14px;color:#8f8ff7}
 .q4{color:#7d7dff}.q5{color:#3fd13f}.q6{color:#f2f26a}.q7{color:#c7b377}.q8{color:#ffa800}
 .tree h3{font:600 15px Cinzel,serif;color:var(--ink);margin:10px 0 4px}
+.tsw{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 10px}
+.tsw button{min-height:40px;border:1px solid var(--line);background:#0f0c0a;color:var(--mute);border-radius:8px;font:700 13px "Alegreya Sans",sans-serif;cursor:pointer;line-height:1.1}
+.tsw button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+.tsvg{width:100%;height:auto;display:block}
+.tsvg text{font-family:"Alegreya Sans",sans-serif}
 .sk{display:grid;grid-template-columns:minmax(0,1fr) 110px 28px;gap:8px;align-items:center;padding:3px 0;font-size:14px}
 .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#8a6a1f,var(--gold))}
 .sk b{text-align:right;font-variant-numeric:tabular-nums}
@@ -100,7 +105,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
 </div>
 </section>
 <section class="tab" id="t-skills">
-<div class="card"><h2>Skill points</h2><p class="mute small" style="margin:0 0 6px" id="unspent"></p><div id="trees"><p class="mute small">Her skill tree fills in from the game report.</p></div></div>
+<div class="card"><h2>Skill tree</h2><p class="mute small" style="margin:0 0 6px" id="unspent"></p><div id="trees"><p class="mute small">Her skill tree fills in from the game report.</p></div></div>
 <div class="card" id="treecard" hidden><h2>Skill tree screen</h2><img id="shottree" class="shot" alt="Her skill tree screen, from the game"></div>
 </section>
 <section class="tab" id="t-chat"><div id="chatbox" style="height:100%"></div></section>
@@ -154,6 +159,47 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
   });
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const SLOT = {1:'Head',2:'Amulet',3:'Armor',4:'Weapon',5:'Off-hand',6:'Right ring',7:'Left ring',8:'Belt',9:'Boots',10:'Gloves',11:'Switch weapon',12:'Switch off-hand'};
+
+  // Amazon skill trees: [id, name, row (0 = level 1 ... 5 = level 30), column], and what each skill needs first.
+  const LAYOUT = {
+    'Bow': { title: 'Bow and Crossbow', skills: [[6,'Magic Arrow',0,1],[7,'Fire Arrow',0,2],[11,'Cold Arrow',1,0],[12,'Multiple Shot',1,1],[16,'Exploding Arrow',2,2],[21,'Ice Arrow',3,0],[22,'Guided Arrow',3,1],[26,'Strafe',4,1],[27,'Immolation Arrow',4,2],[31,'Freezing Arrow',5,0]],
+      needs: {11:[6],12:[6],16:[12,7],21:[11],22:[11,12],26:[22],27:[16],31:[21]} },
+    'Passive': { title: 'Passive and Magic', skills: [[8,'Inner Sight',0,0],[9,'Critical Strike',0,2],[13,'Dodge',1,1],[17,'Slow Missiles',2,0],[18,'Avoid',2,1],[23,'Penetrate',3,2],[28,'Decoy',4,0],[29,'Evade',4,1],[32,'Valkyrie',5,0],[33,'Pierce',5,2]],
+      needs: {17:[8],18:[13],23:[9],28:[17],29:[18],32:[28,29],33:[23]} },
+    'Javelin': { title: 'Javelin and Spear', skills: [[10,'Jab',0,0],[14,'Power Strike',1,1],[15,'Poison Javelin',1,2],[19,'Impale',2,0],[20,'Lightning Bolt',2,2],[24,'Charged Strike',3,1],[25,'Plague Javelin',3,2],[30,'Fend',4,0],[34,'Lightning Strike',5,1],[35,'Lightning Fury',5,2]],
+      needs: {14:[10],19:[10],20:[15],24:[14,20],25:[20],30:[19],34:[24],35:[25]} }
+  };
+  const LV = [1, 6, 12, 18, 24, 30];
+  let curTree = 'Javelin';
+  try { curTree = localStorage.getItem('tree') || 'Javelin'; } catch (e) {}
+  function drawTree() {
+    const by = window.__skillsBy || {}; const T = LAYOUT[curTree]; if (!T) return;
+    const W = 320, RH = 66, BW = 88, BH = 48, X0 = 28;
+    const pos = {}; T.skills.forEach(([id, n, r, c]) => pos[id] = { x: X0 + c * 98, y: 10 + r * RH });
+    const pts = id => (by[id] && by[id].points) || 0;
+    let g = '';
+    LV.forEach((lv, r) => g += `<text x="2" y="${10 + r * RH + BH / 2 + 4}" fill="#6f6656" font-size="10">${lv}</text>`);
+    Object.entries(T.needs).forEach(([child, ps]) => ps.forEach(p => {
+      const a = pos[p], b = pos[child]; if (!a || !b) return;
+      const on = pts(p) > 0 && pts(child) > 0;
+      const x1 = a.x + BW / 2, y1 = a.y + BH, x2 = b.x + BW / 2, y2 = b.y, ym = (y1 + y2) / 2;
+      g += `<path d="M${x1} ${y1} V${ym} H${x2} V${y2}" fill="none" stroke="${on ? '#d4b06a' : '#3a3127'}" stroke-width="${on ? 2.5 : 1.5}"/>`;
+    }));
+    T.skills.forEach(([id, n]) => {
+      const { x, y } = pos[id]; const p = pts(id); const on = p > 0;
+      const words = n.split(' '); const l1 = words.length > 1 ? words.slice(0, -1).join(' ') : n, l2 = words.length > 1 ? words[words.length - 1] : '';
+      g += `<rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="8" fill="${on ? '#2a2112' : '#14110d'}" stroke="${on ? '#d4b06a' : '#2c251d'}" stroke-width="${on ? 2 : 1}"/>`;
+      g += `<text x="${x + BW / 2}" y="${y + (l2 ? 20 : 28)}" text-anchor="middle" fill="${on ? '#e9e0cc' : '#6f6656'}" font-size="11.5" font-weight="700">${esc(l1)}</text>`;
+      if (l2) g += `<text x="${x + BW / 2}" y="${y + 34}" text-anchor="middle" fill="${on ? '#e9e0cc' : '#6f6656'}" font-size="11.5" font-weight="700">${esc(l2)}</text>`;
+      if (on) g += `<circle cx="${x + BW - 4}" cy="${y + 4}" r="11" fill="#c0392b" stroke="#0d0b09" stroke-width="2"/><text x="${x + BW - 4}" y="${y + 8}" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">${p}</text>`;
+    });
+    const total = T.skills.reduce((a, [id]) => a + pts(id), 0);
+    document.getElementById('trees').innerHTML =
+      `<div class="tsw">${Object.keys(LAYOUT).map(k => `<button aria-pressed="${k === curTree}" data-tree="${k}">${LAYOUT[k].title.replace(' and ', ' & ')}</button>`).join('')}</div>` +
+      `<p class="mute small" style="margin:0 0 4px">${total} point${total === 1 ? '' : 's'} in ${T.title}. Lines show which skill unlocks the next; gold lines are paths she has taken. Numbers on the left are the level each row opens.</p>` +
+      `<svg class="tsvg" viewBox="0 0 ${W} ${10 + 6 * RH}" role="img" aria-label="${T.title} skill tree">${g}</svg>`;
+    document.querySelectorAll('.tsw button').forEach(b => b.onclick = () => { curTree = b.dataset.tree; try { localStorage.setItem('tree', curTree); } catch (e) {} drawTree(); });
+  }
   const TREES = [['Bow and Crossbow',[6,7,11,12,16,21,22,26,27,31]],['Passive and Magic',[8,9,13,17,18,23,28,29,32,33]],['Javelin and Spear',[10,14,15,19,20,24,25,30,34,35]]];
   const stat = (k, v) => (v === undefined || v === null || v === '' || String(v) === 'undefined%') ? '' : `<div class="stat"><b>${esc(v)}</b><span>${k}</span></div>`;
   fetch('status.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => {
@@ -172,12 +218,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
     if (gear.length) document.getElementById('gear').innerHTML = gear.map(g =>
       `<details class="item"><summary><b class="q${esc(g.quality)}">${esc(g.name)}</b><span>${esc(SLOT[g.slot] || 'Slot ' + g.slot)}</span></summary><ul>${(g.lines || []).slice(1).map(l => `<li>${esc(l)}</li>`).join('')}</ul></details>`).join('');
     const by = {}; (s.skills || []).forEach(k => by[k.id] = k);
-    const max = Math.max(1, ...(s.skills || []).map(k => k.points || 0));
-    if ((s.skills || []).length) document.getElementById('trees').innerHTML = TREES.map(([t, ids]) => {
-      const rows = ids.filter(id => by[id]).map(id => { const k = by[id];
-        return `<div class="sk"><span>${esc(k.name)}</span><div class="bar"><i style="width:${Math.round(100 * k.points / max)}%"></i></div><b>${esc(k.points)}</b></div>`; }).join('');
-      return `<div class="tree"><h3>${t}</h3>${rows || '<p class="mute small" style="margin:0">No points yet</p>'}</div>`;
-    }).join('');
+    window.__skillsBy = by; drawTree();
     document.getElementById('unspent').textContent = `Unspent: ${s.unspentSkills || 0} skill, ${s.unspentStats || 0} stat points`;
   }).catch(() => {});
   fetch('plan.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => {
