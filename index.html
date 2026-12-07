@@ -169,6 +169,62 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
     'Javelin': { title: 'Javelin and Spear', skills: [[10,'Jab',0,0],[14,'Power Strike',1,1],[15,'Poison Javelin',1,2],[19,'Impale',2,0],[20,'Lightning Bolt',2,2],[24,'Charged Strike',3,1],[25,'Plague Javelin',3,2],[30,'Fend',4,0],[34,'Lightning Strike',5,1],[35,'Lightning Fury',5,2]],
       needs: {14:[10],19:[10],20:[15],24:[14,20],25:[20],30:[19],34:[24],35:[25]} }
   };
+
+  // What each skill does and which other skills boost it (Arreat Summit, LoD 1.10+ synergies; boosts count hard points only).
+  const INFO = {
+    6:['Fires an arrow made of mana, starting at normal arrow damage and growing with training.',[]],
+    7:['Adds fire damage to her arrows.',[]],
+    11:['Adds cold damage and slows enemies.',[[21,12,'cold damage']]],
+    12:['Splits one arrow into several. Her main skill after the bow respec.',[]],
+    16:['Fire arrows that explode on impact.',[[7,12,'fire damage']]],
+    21:['Adds cold damage and briefly freezes the target.',[[11,8,'cold damage'],[31,5,'freeze length']]],
+    22:['The arrow seeks the nearest target and never misses.',[]],
+    26:['Fires a volley of arrows at several nearby targets.',[]],
+    27:['Bursts into a patch of flames on the ground.',[[7,5,'average fire damage per second'],[16,10,'fire damage']]],
+    31:['Freezes every monster near the impact point.',[[11,12,'cold damage'],[21,5,'freeze length']]],
+    8:['Lights up nearby monsters and lowers their defense so she hits more often.',[]],
+    9:['Chance to deal double physical damage.',[]],
+    13:['Chance to step aside from melee attacks while standing still.',[]],
+    17:['Slows enemy missiles so they are easier to avoid.',[]],
+    18:['Chance to dodge missiles while standing still.',[]],
+    23:['Passive bonus to attack rating.',[]],
+    28:['Summons a decoy of herself that monsters attack instead.',[]],
+    29:['Chance to escape attacks while moving.',[]],
+    32:['Summons a spear-wielding Valkyrie to fight beside her.',[[28,20,'Valkyrie life'],[23,0,'+40 attack rating per level']]],
+    33:['Chance for her missiles to pass through a target and hit another.',[]],
+    10:['Several quick stabs in the time of one attack.',[]],
+    14:['Adds lightning damage to thrusting attacks.',[[20,10,'lightning damage'],[24,10,'lightning damage'],[34,10,'lightning damage'],[35,10,'lightning damage']]],
+    15:['Thrown javelin that leaves a trail of poison clouds.',[[25,12,'poison damage']]],
+    19:['One big hit with a higher chance to wear down the weapon.',[]],
+    20:['Turns a thrown javelin into a bolt of lightning.',[[14,3,'lightning damage'],[24,3,'lightning damage'],[34,3,'lightning damage'],[35,3,'lightning damage']]],
+    24:['Her stab explodes into charged bolts. Her main attack right now.',[[14,10,'lightning damage'],[20,10,'lightning damage'],[34,10,'lightning damage'],[35,10,'lightning damage']]],
+    25:['Like Poison Javelin, plus an expanding poison cloud where it lands.',[[15,10,'poison damage']]],
+    30:['Rapidly strikes several nearby targets.',[]],
+    34:['Lightning damage that chains from the target to others.',[[14,8,'lightning damage'],[20,8,'lightning damage'],[24,8,'lightning damage'],[35,8,'lightning damage']]],
+    35:['A huge lightning bolt that splits into many more on impact.',[[14,1,'lightning damage'],[20,1,'lightning damage'],[24,1,'lightning damage'],[34,1,'lightning damage']]]
+  };
+  let curSkill = null;
+  function skillDetail(id) {
+    const by = window.__skillsBy || {}; const all = Object.values(LAYOUT).flatMap(T => T.skills);
+    const row = all.find(x => x[0] === id); if (!row) return '';
+    const [, name, r] = row; const T = Object.values(LAYOUT).find(T => T.skills.some(x => x[0] === id));
+    const nm = i => (all.find(x => x[0] === i) || [0, '?'])[1];
+    const hard = (by[id] && by[id].points) || 0, tot = (by[id] && by[id].total) || hard;
+    const [desc, syn] = INFO[id] || ['', []];
+    const needs = (T.needs[id] || []).map(nm);
+    const gets = syn.map(([src, pct, what]) => { const p = (by[src] && by[src].points) || 0;
+      return `<li><b>${esc(nm(src))}</b> (${p} pt${p === 1 ? '' : 's'}): ${pct ? `+${pct}% ${esc(what)} per point` : esc(what)}${pct && p ? ` <span style="color:var(--gold)">= +${pct * p}% now</span>` : ''}</li>`; }).join('');
+    const gives = Object.entries(INFO).filter(([k, v]) => v[1].some(s => s[0] === id)).map(([k, v]) => { const s = v[1].find(s => s[0] === id);
+      return `<li><b>${esc(nm(+k))}</b>: ${s[1] ? `+${s[1]}% ${esc(s[2])} per point` : esc(s[2])}</li>`; }).join('');
+    return `<div class="card" style="margin:10px 0 0;background:#0f0c0a">
+      <h2 style="margin:0">${esc(name)}</h2>
+      <p class="mute small" style="margin:2px 0 8px">Opens at level ${LV[r]}${needs.length ? ' · needs ' + needs.map(esc).join(' and ') : ''}</p>
+      <p style="margin:0 0 8px"><b>${hard}</b> point${hard === 1 ? '' : 's'} put in${tot > hard ? ` · <b>${tot}</b> with gear bonuses` : ''}</p>
+      <p style="margin:0 0 8px">${esc(desc)}</p>
+      ${gets ? `<p class="mute small" style="margin:6px 0 2px">Getting a boost from</p><ul style="margin:0;padding-left:18px">${gets}</ul>` : '<p class="mute small" style="margin:0">No other skills boost this one.</p>'}
+      ${gives ? `<p class="mute small" style="margin:8px 0 2px">Boosts these skills</p><ul style="margin:0;padding-left:18px">${gives}</ul>` : ''}
+    </div>`;
+  }
   const LV = [1, 6, 12, 18, 24, 30];
   let curTree = 'Javelin';
   try { curTree = localStorage.getItem('tree') || 'Javelin'; } catch (e) {}
@@ -188,16 +244,20 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
     T.skills.forEach(([id, n]) => {
       const { x, y } = pos[id]; const p = pts(id); const on = p > 0;
       const words = n.split(' '); const l1 = words.length > 1 ? words.slice(0, -1).join(' ') : n, l2 = words.length > 1 ? words[words.length - 1] : '';
-      g += `<rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="8" fill="${on ? '#2a2112' : '#14110d'}" stroke="${on ? '#d4b06a' : '#2c251d'}" stroke-width="${on ? 2 : 1}"/>`;
+      const sel = id === curSkill;
+      g += `<g data-skill="${id}" style="cursor:pointer" role="button" tabindex="0" aria-label="${esc(n)}, ${p} points"><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="8" fill="${on ? '#2a2112' : '#14110d'}" stroke="${sel ? '#ffffff' : on ? '#d4b06a' : '#2c251d'}" stroke-width="${sel ? 2.5 : on ? 2 : 1}"/>`;
       g += `<text x="${x + BW / 2}" y="${y + (l2 ? 20 : 28)}" text-anchor="middle" fill="${on ? '#e9e0cc' : '#6f6656'}" font-size="11.5" font-weight="700">${esc(l1)}</text>`;
       if (l2) g += `<text x="${x + BW / 2}" y="${y + 34}" text-anchor="middle" fill="${on ? '#e9e0cc' : '#6f6656'}" font-size="11.5" font-weight="700">${esc(l2)}</text>`;
       if (on) g += `<circle cx="${x + BW - 4}" cy="${y + 4}" r="11" fill="#c0392b" stroke="#0d0b09" stroke-width="2"/><text x="${x + BW - 4}" y="${y + 8}" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">${p}</text>`;
+      g += `</g>`;
     });
     const total = T.skills.reduce((a, [id]) => a + pts(id), 0);
     document.getElementById('trees').innerHTML =
       `<div class="tsw">${Object.keys(LAYOUT).map(k => `<button aria-pressed="${k === curTree}" data-tree="${k}">${LAYOUT[k].title.replace(' and ', ' & ')}</button>`).join('')}</div>` +
-      `<p class="mute small" style="margin:0 0 4px">${total} point${total === 1 ? '' : 's'} in ${T.title}. Lines show which skill unlocks the next; gold lines are paths she has taken. Numbers on the left are the level each row opens.</p>` +
-      `<svg class="tsvg" viewBox="0 0 ${W} ${10 + 6 * RH}" role="img" aria-label="${T.title} skill tree">${g}</svg>`;
+      `<p class="mute small" style="margin:0 0 4px">${total} point${total === 1 ? '' : 's'} in ${T.title}. Lines show which skill unlocks the next; gold lines are paths she has taken. Numbers on the left are the level each row opens. Tap a skill to read more.</p>` +
+      `<svg class="tsvg" viewBox="0 0 ${W} ${10 + 6 * RH}" aria-label="${T.title} skill tree">${g}</svg><div id="skilldetail">${curSkill && T.skills.some(x => x[0] === curSkill) ? skillDetail(curSkill) : ''}</div>`;
+    document.querySelectorAll('.tsvg [data-skill]').forEach(el => { const go = () => { curSkill = +el.dataset.skill; drawTree(); document.getElementById('skilldetail').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); };
+      el.addEventListener('click', go); el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } }); });
     document.querySelectorAll('.tsw button').forEach(b => b.onclick = () => { curTree = b.dataset.tree; try { localStorage.setItem('tree', curTree); } catch (e) {} drawTree(); });
   }
   const TREES = [['Bow and Crossbow',[6,7,11,12,16,21,22,26,27,31]],['Passive and Magic',[8,9,13,17,18,23,28,29,32,33]],['Javelin and Spear',[10,14,15,19,20,24,25,30,34,35]]];
