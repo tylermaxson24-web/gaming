@@ -26,6 +26,7 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
 .res div{display:flex;justify-content:space-between}
 .f{color:#ff6a4d}.c{color:#7fb5ff}.li{color:#ffe066}.p{color:#5fd35f}
 .sk{display:flex;justify-content:space-between;font-size:18px;padding:2px 0}.sk b{color:#d4b06a}
+.cta{margin-top:auto;font-size:17px;line-height:1.25;color:#e9e0cc;border-top:2px solid #3a2d1c;padding-top:10px}.cta b{display:block;font:800 17px Cinzel,serif;color:#d4b06a;margin-bottom:4px}
 .empty{color:#9a8f7b;font-size:17px}
 </style>
 </head>
@@ -35,6 +36,7 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
 <div><div class="name">Bowazon</div><div class="sub" id="where">Amazon · Normal</div></div></div>
 <div class="now"><b>Now</b><span id="now">leveling</span></div>
 <div class="log"><h2>Claude's log</h2><div id="log"></div></div>
+<div class="cta"><b>What is this?</b>An AI (Claude) commands this hero 24/7. Follow to see her switch to the bow at level 30.</div>
 </div>
 <div class="bar r">
 <h2>Wearing</h2>
@@ -61,6 +63,7 @@ h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
   };
   const load = () => fetch('status.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => s && draw(s)).catch(() => {});
   load(); setInterval(load, 60000);
+  setTimeout(() => location.reload(), 10 * 60000); // picks up overlay changes without touching OBS
 }
 </script>
 </body>
