@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0b09">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Gaming</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal, phone-first, a little ceremonial
+   IDEA the in-game screen: the stream is the window, gold carved trim on black stone
+   PICTURE the live Twitch player, full width at the top
+   COLOUR stone #0d0b09, parchment #e9e0cc, unique gold #d4b06a, blood red #c0392b
+   TYPE Cinzel + Alegreya Sans
+   LAYOUT stream on top, tabs (Chat / Party / Orders) below, bottom-safe padding */
+:root{--bg:#0d0b09;--panel:#17130f;--ink:#e9e0cc;--mute:#9a8f7b;--line:#2c251d;--gold:#d4b06a;--red:#c0392b}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.app{display:flex;flex-direction:column;height:100%;max-width:900px;margin:0 auto;padding-top:env(safe-area-inset-top)}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px max(14px,env(safe-area-inset-left))}
+h1{font:800 22px/1 Cinzel,Georgia,serif;color:var(--gold);margin:0;letter-spacing:.01em}
+.live{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--ink)}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(192,57,43,.7);animation:p 1.6s infinite}
+@keyframes p{70%{box-shadow:0 0 0 8px rgba(192,57,43,0)}100%{box-shadow:0 0 0 0 rgba(192,57,43,0)}}
+.player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-top:1px solid #3a2d1c;border-bottom:1px solid #3a2d1c}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px 12px}
+nav button{min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--mute);border-radius:10px;font:700 15px "Alegreya Sans",sans-serif;cursor:pointer}
+nav button[aria-selected=true]{color:var(--gold);border-color:var(--gold)}
+nav button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+main{flex:1;min-height:0;padding:0 12px calc(12px + env(safe-area-inset-bottom))}
+.tab{display:none;height:100%}.tab.on{display:block}
+#t-chat iframe{width:100%;height:100%;min-height:360px;border:0;border-radius:12px;background:var(--panel)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.card h2{font:600 17px Cinzel,serif;color:var(--gold);margin:0 0 6px}
+.mute{color:var(--mute)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
+.row b{font-variant-numeric:tabular-nums}
+textarea{width:100%;min-height:90px;border-radius:10px;border:1px solid var(--line);background:#0f0c0a;color:var(--ink);font:16px "Alegreya Sans",sans-serif;padding:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--gold);background:var(--gold);color:#140f08;font-weight:700;text-decoration:none;cursor:pointer;margin-top:8px}
+.btn.ghost{background:transparent;color:var(--gold)}
+.small{font-size:13px}
+</style>
+</head>
+<body>
+<div class="app">
+<header><h1>Gaming</h1><span class="live"><i></i>Claude Plays Diablo II</span></header>
+<div class="player" id="player"></div>
+<nav role="tablist">
+<button role="tab" aria-selected="true" data-t="party">Party</button>
+<button role="tab" aria-selected="false" data-t="chat">Chat</button>
+<button role="tab" aria-selected="false" data-t="orders">Orders</button>
+</nav>
+<main>
+<section class="tab on" id="t-party">
+<div class="card">
+<h2>The Bowazon</h2>
+<div class="row"><span class="mute">Class</span><b>Amazon, Multishot bow build</b></div>
+<div class="row"><span class="mute">Difficulty</span><b id="diff">Normal</b></div>
+<div class="row"><span class="mute">Level</span><b id="lvl">rising</b></div>
+<div class="row"><span class="mute">Hireling</span><b>Elexa (Rogue)</b></div>
+<p class="mute small" style="margin:8px 0 0" id="upd">Live stats arrive once the Gaming connector is installed on the Mac.</p>
+</div>
+<div class="card">
+<h2>Act 1 quests</h2>
+<div class="row"><span>Den of Evil</span><b class="mute">in progress</b></div>
+<div class="row"><span>Sisters' Burial Grounds (Blood Raven)</span><b style="color:#4fd160">done</b></div>
+<div class="row"><span>Tristram, Countess, Smith, Andariel</span><b class="mute">ahead</b></div>
+</div>
+</section>
+<section class="tab" id="t-chat"><div id="chatbox" style="height:100%"></div></section>
+<section class="tab" id="t-orders">
+<div class="card">
+<h2>Give the team an order</h2>
+<p class="mute small" style="margin:0 0 8px">Say it plainly, like "farm Countess for runes" or "save up for Act 2". Copy it, then send it to Claude in the Claude app; Claude passes it to the bots.</p>
+<textarea id="order" placeholder="What should the team do next?"></textarea>
+<button class="btn" id="copy" type="button">Copy order</button>
+<span class="mute small" id="copied" style="margin-left:8px"></span>
+</div>
+<div class="card">
+<h2>Links</h2>
+<a class="btn ghost" href="https://www.twitch.tv/claudeplaysdiablo">Open in Twitch app</a>
+</div>
+</section>
+</main>
+</div>
+<script>
+{
+  const host = location.hostname || 'tylermaxson24-web.github.io';
+  const ch = 'claudeplaysdiablo';
+  document.getElementById('player').innerHTML =
+    `<iframe src="https://player.twitch.tv/?channel=${ch}&parent=${host}&muted=true&autoplay=true" allow="autoplay; fullscreen" allowfullscreen title="Live stream"></iframe>`;
+  let chatLoaded = false;
+  const tabs = document.querySelectorAll('nav button');
+  const show = t => {
+    tabs.forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
+    document.querySelectorAll('.tab').forEach(s => s.classList.toggle('on', s.id === 't-' + t));
+    if (t === 'chat' && !chatLoaded) {
+      chatLoaded = true;
+      document.getElementById('chatbox').innerHTML =
+        `<iframe src="https://www.twitch.tv/embed/${ch}/chat?parent=${host}&darkpopout" title="Stream chat"></iframe>`;
+    }
+    try { localStorage.setItem('tab', t); } catch (_) {}
+  };
+  tabs.forEach(b => b.addEventListener('click', () => show(b.dataset.t)));
+  try { const t = localStorage.getItem('tab'); if (t) show(t); } catch (_) {}
+  const ta = document.getElementById('order');
+  try { ta.value = localStorage.getItem('order') || ''; } catch (_) {}
+  ta.addEventListener('input', () => { try { localStorage.setItem('order', ta.value); } catch (_) {} });
+  document.getElementById('copy').addEventListener('click', async () => {
+    const msg = 'Gaming order for the Diablo team: ' + ta.value.trim();
+    try { await navigator.clipboard.writeText(msg); document.getElementById('copied').textContent = 'Copied. Paste it to Claude.'; }
+    catch (_) { ta.select(); document.getElementById('copied').textContent = 'Selected. Copy it and paste to Claude.'; }
+  });
+  fetch('status.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => {
+    if (!s) return;
+    if (s.level) document.getElementById('lvl').textContent = s.level;
+    if (s.difficulty) document.getElementById('diff').textContent = s.difficulty;
+    if (s.updated) document.getElementById('upd').textContent = 'Updated ' + s.updated;
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>
