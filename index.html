@@ -148,7 +148,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const SLOT = {1:'Head',2:'Amulet',3:'Armor',4:'Weapon',5:'Off-hand',6:'Right ring',7:'Left ring',8:'Belt',9:'Boots',10:'Gloves',11:'Switch weapon',12:'Switch off-hand'};
   const TREES = [['Bow and Crossbow',[6,7,11,12,16,21,22,26,27,31]],['Passive and Magic',[8,9,13,17,18,23,28,29,32,33]],['Javelin and Spear',[10,14,15,19,20,24,25,30,34,35]]];
-  const stat = (k, v) => `<div class="stat"><b>${esc(v)}</b><span>${k}</span></div>`;
+  const stat = (k, v) => (v === undefined || v === null || v === '' || String(v) === 'undefined%') ? '' : `<div class="stat"><b>${esc(v)}</b><span>${k}</span></div>`;
   fetch('status.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => {
     if (!s) return;
     if (s.level) document.getElementById('lvl').textContent = s.level;
@@ -157,7 +157,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
     document.getElementById('stats').innerHTML = [
       stat('Life', s.life), stat('Mana', s.mana), stat('Str', s.str), stat('Dex', s.dex),
       stat('Vit', s.vit), stat('Energy', s.ene), stat('Fire res', r.fire), stat('Cold res', r.cold),
-      stat('Light res', r.light), stat('Poison res', r.poison), stat('Magic find', (s.mf || 0) + '%'), stat('Gold', s.gold)
+      stat('Light res', r.light), stat('Poison res', r.poison), stat('Magic find', s.mf === undefined ? undefined : s.mf + '%'), stat('Gold', s.gold)
     ].join('');
     if (s.updated) document.getElementById('upd').textContent = 'From the game ' + new Date(s.updated).toLocaleString([], {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
     const gear = (s.gear || []).slice().sort((a, b) => a.slot - b.slot);
