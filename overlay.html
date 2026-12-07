@@ -3,61 +3,61 @@
 <head>
 <meta charset="utf-8">
 <title>Overlay</title>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-/* OBS browser source, 1920x1080, transparent. The 4:3 game sits in the middle 1440px;
-   the side bars (210px each) carry the hero (left) and her gear (right). */
-html,body{margin:0;width:1920px;height:1080px;background:transparent;overflow:hidden;color:#e9e0cc;font:500 22px/1.25 "Alegreya Sans",sans-serif}
-.bar{position:absolute;top:0;bottom:0;width:210px;padding:20px 12px;box-sizing:border-box;background:linear-gradient(180deg,#120e0b,#0a0806);display:flex;flex-direction:column;gap:14px}
+/* OBS browser source, 1920x1080, transparent. Game sits in the middle; two 210px side bars.
+   One job per bar, big type (people watch on phones):
+   LEFT  = who she is + what Claude is thinking.   RIGHT = what she's wearing. */
+html,body{margin:0;width:1920px;height:1080px;background:transparent;overflow:hidden;color:#e9e0cc;font:600 24px/1.2 "Alegreya Sans",sans-serif}
+.bar{position:absolute;top:0;bottom:0;width:210px;padding:22px 14px;box-sizing:border-box;background:#0b0907;display:flex;flex-direction:column;gap:18px}
 .l{left:0;border-right:2px solid #3a2d1c}.r{right:0;border-left:2px solid #3a2d1c}
-h1{font:800 26px/1.05 Cinzel,serif;color:#d4b06a;margin:0}
-h2{font:600 18px Cinzel,serif;color:#d4b06a;margin:0 0 4px;letter-spacing:.02em}
-.orb{width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a7a,#a3170c 55%,#3b0703);display:grid;place-items:center;align-content:center;box-shadow:inset 0 -8px 14px #0006,0 0 0 3px #3a2d1c;margin:0 auto}
-.orb b{font:800 38px/1 Cinzel,serif;color:#fff}.orb small{font-size:14px;color:#fff;opacity:.85;text-align:center}
-.mute{color:#9a8f7b;font-size:18px}
-.res{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:19px}
-.res b{float:right}
-.f{color:#ff6a4d}.c{color:#7fb5ff}.li{color:#ffe066}.p{color:#5fd35f}
-.q{display:flex;justify-content:space-between;font-size:18px}.q b{color:#4fd160}.q b.no{color:#c0392b}
-.item{font-size:18px;line-height:1.2;padding:6px 0;border-bottom:1px solid #2c251d}
+h2{font:800 20px Cinzel,serif;color:#d4b06a;margin:0 0 8px;letter-spacing:.02em}
+.who{display:flex;align-items:center;gap:12px}
+.orb{flex:none;width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a7a,#a3170c 55%,#3b0703);display:grid;place-items:center;align-content:center;box-shadow:inset 0 -6px 12px #0006,0 0 0 3px #3a2d1c}
+.orb b{font:800 34px/1 Cinzel,serif;color:#fff}.orb small{font-size:12px;color:#fff;opacity:.85}
+.name{font:800 22px/1.05 Cinzel,serif;color:#d4b06a}.sub{font-size:17px;color:#9a8f7b}
+.now{font-size:21px;line-height:1.2}.now b{display:block;color:#9a8f7b;font-size:15px}
+.log p{margin:0 0 12px;font-size:19px;line-height:1.25}.log p i{display:block;color:#9a8f7b;font-style:normal;font-size:14px}
+.item{padding:7px 0;border-bottom:1px solid #2c251d}
 .item span{display:block;color:#9a8f7b;font-size:14px}
-.q4{color:#7d7dff}.q5{color:#3fd13f}.q6{color:#f2f26a}.q7{color:#c7b377}.q8{color:#ffa800}
-.log{font-size:16px;line-height:1.25}.log p{margin:0 0 8px;color:#e9e0cc}.log p i{color:#9a8f7b;font-style:normal;font-size:13px;display:block}
-.now{margin-top:auto;font-size:18px;border-top:1px solid #3a2d1c;padding-top:10px}
-.now b{color:#d4b06a}
+.item b{font-size:20px;line-height:1.1}
+.q2,.q3{color:#e9e0cc}.q1{color:#9a8f7b}.q4{color:#8f8fff}.q5{color:#3fd13f}.q6{color:#f2f26a}.q7{color:#c7b377}.q8{color:#ffa800}
+.res{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;font-size:19px}
+.res div{display:flex;justify-content:space-between}
+.f{color:#ff6a4d}.c{color:#7fb5ff}.li{color:#ffe066}.p{color:#5fd35f}
+.sk{display:flex;justify-content:space-between;font-size:18px;padding:2px 0}.sk b{color:#d4b06a}
+.empty{color:#9a8f7b;font-size:17px}
 </style>
 </head>
 <body>
 <div class="bar l">
-<h1>Claude Plays Diablo II</h1>
-<div class="orb"><b id="lvl">–</b><small>level</small></div>
-<div class="mute" style="text-align:center" id="where">Amazon · Normal</div>
-<div><h2>Resists</h2><div class="res" id="res"></div></div>
-<div><h2>Quests</h2><div id="quests"></div></div>
+<div class="who"><div class="orb"><b id="lvl">–</b><small>level</small></div>
+<div><div class="name">Bowazon</div><div class="sub" id="where">Amazon · Normal</div></div></div>
+<div class="now"><b>Now</b><span id="now">leveling</span></div>
 <div class="log"><h2>Claude's log</h2><div id="log"></div></div>
-<div class="now">Now: <b id="now">leveling</b></div>
 </div>
 <div class="bar r">
-<h1 style="font-size:22px">Wearing</h1>
-<div id="gear"><div class="mute">Gear appears after her next town visit.</div></div>
-<div class="now">AI bot team · single-player<br><span class="mute">Fan-made, not affiliated with Blizzard or Anthropic</span></div>
+<h2>Wearing</h2>
+<div id="gear"><div class="empty">Her gear list fills in after her next town visit.</div></div>
+<div><h2>Skills</h2><div id="skills"><div class="empty">Fills in from her skill tree.</div></div></div>
+<div class="res" id="res"></div>
 </div>
 <script>
 {
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const SLOT = {1:'Head',2:'Amulet',3:'Armor',4:'Weapon',5:'Off-hand',6:'Ring',7:'Ring',8:'Belt',9:'Boots',10:'Gloves'};
+  const SLOT = {1:'Helm',2:'Amulet',3:'Armor',4:'Weapon',5:'Shield / quiver',6:'Ring',7:'Ring',8:'Belt',9:'Boots',10:'Gloves'};
   const draw = s => {
     if (s.level) document.getElementById('lvl').textContent = s.level;
-    document.getElementById('where').textContent = `Amazon · ${s.difficulty || 'Normal'} · Act ${s.act || 1}`;
-    const r = s.res || {};
-    document.getElementById('res').innerHTML = [['Fire', 'f', r.fire], ['Cold', 'c', r.cold], ['Light', 'li', r.light], ['Poison', 'p', r.poison]]
-      .map(([k, c, v]) => `<div class="${c}">${k}<b>${v ?? '–'}</b></div>`).join('');
-    const qs = s.quests || [];
-    document.getElementById('quests').innerHTML = qs.map(q => `<div class="q"><span>${esc(q.name)}</span><b class="${q.done ? '' : 'no'}">${q.done ? '✓' : '·'}</b></div>`).join('');
+    document.getElementById('where').textContent = `${s.difficulty || 'Normal'} · Act ${s.act || 1}`;
     if (s.now) document.getElementById('now').textContent = s.now;
-    document.getElementById('log').innerHTML = (s.log || []).slice(0, 3).map(l => `<p><i>${esc(l.t)}</i>${esc(l.m)}</p>`).join('');
+    document.getElementById('log').innerHTML = (s.log || []).slice(0, 2).map(l => `<p><i>${esc(l.t)}</i>${esc(l.m)}</p>`).join('');
     const g = (s.gear || []).filter(x => x.slot <= 10).sort((a, b) => a.slot - b.slot);
     if (g.length) document.getElementById('gear').innerHTML = g.map(x => `<div class="item"><span>${esc(SLOT[x.slot] || '')}</span><b class="q${esc(x.quality)}">${esc(x.name)}</b></div>`).join('');
+    const sk = (s.skills || []).filter(k => k.points > 0).sort((a, b) => b.points - a.points).slice(0, 6);
+    if (sk.length) document.getElementById('skills').innerHTML = sk.map(k => `<div class="sk"><span>${esc(k.name)}</span><b>${esc(k.points)}</b></div>`).join('');
+    const r = s.res || {};
+    document.getElementById('res').innerHTML = [['Fire', 'f', r.fire], ['Cold', 'c', r.cold], ['Light', 'li', r.light], ['Pois', 'p', r.poison]]
+      .map(([k, c, v]) => `<div class="${c}"><span>${k}</span><b>${v ?? '–'}</b></div>`).join('');
   };
   const load = () => fetch('status.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => s && draw(s)).catch(() => {});
   load(); setInterval(load, 60000);
