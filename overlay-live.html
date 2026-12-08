@@ -28,6 +28,7 @@ h2{font:800 19px Cinzel,serif;color:#c9a35e;letter-spacing:.06em;margin:0 0 8px;
 .q4{color:#8fa8ff}.q5{color:#5fd35f}.q6{color:#f2e070}.q7{color:#d0b077}.q8{color:#ffa94d}
 .skl{display:flex;flex-wrap:wrap;gap:6px}.skl span{background:#16120d;border:1px solid #3a2d1c;border-radius:14px;padding:3px 10px;font-size:18px}.skl b{color:#e7c27a}
 .boss{border-top:3px solid #4a3a22;padding-top:14px}.boss b{display:block;font:800 30px/1 Cinzel,serif;color:#ff8a5a}.boss span{display:block;font-size:17px;color:#a99c84;margin-top:4px}
+.think{font-size:18px;line-height:1.25;color:#e7c27a;margin-top:6px}
 .feed{font-size:17px;line-height:1.3;color:#cfc4ad}.feed div{display:flex;gap:8px;margin-top:3px}.feed time{flex:none;color:#7d725f;width:62px}
 .say{margin-top:auto;border-top:3px solid #4a3a22;padding-top:16px}.say p{margin:0;font-size:21px;line-height:1.28;color:#fff}.say i{font-style:normal;color:#a99c84;font-size:16px;margin-left:8px;font-weight:500;letter-spacing:0;text-transform:none}
 </style>
@@ -39,7 +40,7 @@ h2{font:800 19px Cinzel,serif;color:#c9a35e;letter-spacing:.06em;margin:0 0 8px;
       <div><div class="nm" id="nm">Bowazon</div><div class="sb"><span class="diff" id="diff">Normal</span><span id="act">Act 5</span></div></div></div>
     <div class="bars"><div class="lf"><span>Life</span><b id="life">–</b></div><div class="mn"><span>Mana</span><b id="mana">–</b></div><div class="gd"><span>Gold</span><b id="gold">–</b></div></div>
   </div>
-  <div><h2>Now</h2><div class="now" id="now">–</div>
+  <div><h2>Now</h2><div class="now" id="now">–</div><div class="think" id="think"></div>
     <div class="goal"><span>Quest: <span id="qname">–</span></span></div><div class="steps" id="steps"></div></div>
   <div><h2>Just now</h2><div class="feed" id="feed"></div></div>
   <div><h2>Gear</h2><div class="kit" id="kit"></div></div>
@@ -83,6 +84,7 @@ h2{font:800 19px Cinzel,serif;color:#c9a35e;letter-spacing:.06em;margin:0 0 8px;
     const $ = id => document.getElementById(id);
     if (!liveNow || Date.now() - liveNow.updated > 5 * 60000) return; // stale -> keep the check-in text
     $('now').textContent = liveNow.doing;
+    const th = liveNow.thinking; $('think').textContent = th && th.text ? 'Thinking: ' + th.text : '';
     if (liveNow.lvl) $('lvl').textContent = liveNow.lvl;
     if (liveNow.gold != null) $('gold').textContent = k(liveNow.gold);
     $('feed').innerHTML = (liveNow.recent || []).slice(1, 5).map(r => `<div><time>${esc(fmt(r))}</time><span>${esc(r.text)}</span></div>`).join('');
