@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T00:21:11.328Z",
- "level": 35,
+ "updated": "2026-12-08T03:19:39.788Z",
+ "level": 36,
  "difficulty": "Normal",
  "act": 5,
  "area": "Act 5, Harrogath",
  "res": {
-  "fire": 58,
+  "fire": 74,
   "cold": 36,
   "light": 75,
   "poison": 37
@@ -13,26 +13,6 @@
  "mf": 5,
  "build": "Bowazon, turning cold",
  "gear": [
-  {
-   "slot": 8,
-   "name": "Death's Guard",
-   "quality": 5,
-   "code": "lbl",
-   "ilvl": 9,
-   "lines": [
-    "Death's Guard",
-    "Sash",
-    "Defense: 22",
-    "Durability: 12 of 12",
-    "Required Level: 6",
-    "+20 Defense",
-    "Cannot Be Frozen",
-    "Death's Disguise",
-    "Death's Touch",
-    "Death's Guard",
-    "Death's Hand"
-   ]
-  },
   {
    "slot": 11,
    "name": "Bone Wand of Life Tap",
@@ -58,7 +38,7 @@
    "lines": [
     "Garnet Breast Plate of Balance",
     "Defense: 66",
-    "Durability: 50 of 50",
+    "Durability: 49 of 50",
     "Required Strength: 30",
     "Required Level: 13",
     "+10% Faster Hit Recovery",
@@ -114,7 +94,7 @@
    "lines": [
     "Coral Mask",
     "Defense: 20",
-    "Durability: 20 of 20",
+    "Durability: 18 of 20",
     "Required Strength: 23",
     "Required Level: 13",
     "Lightning Resist +28%"
@@ -163,11 +143,26 @@
    "lines": [
     "Crimson Gauntlets of Frost Shield",
     "Defense: 14",
-    "Durability: 24 of 24",
+    "Durability: 23 of 24",
     "Required Strength: 60",
     "Required Level: 9",
     "5% Chance to cast level 3 Frost Nova when struck",
     "Fire Resist +5%"
+   ]
+  },
+  {
+   "slot": 8,
+   "name": "Russet Plated Belt",
+   "quality": 4,
+   "code": "hbl",
+   "ilvl": 36,
+   "lines": [
+    "Russet Plated Belt",
+    "Defense: 11",
+    "Durability: 23 of 24",
+    "Required Strength: 60",
+    "Required Level: 9",
+    "Fire Resist +16%"
    ]
   },
   {
@@ -197,10 +192,10 @@
    "name": "Bolts",
    "quality": 2,
    "code": "cqv",
-   "ilvl": 40,
+   "ilvl": 41,
    "lines": [
     "Bolts",
-    "Quantity: 141"
+    "Quantity: 163"
    ]
   }
  ],
@@ -280,8 +275,8 @@
   {
    "id": 31,
    "name": "Freezing Arrow",
-   "points": 2,
-   "total": 2
+   "points": 3,
+   "total": 3
   },
   {
    "id": 32,
@@ -290,7 +285,7 @@
    "total": 1
   }
  ],
- "now": "Back through Act 5's bosses for another run at Baal",
+ "now": "Farming Act 5 bosses for gold and experience before another shot at Baal",
  "quests": [
   {
    "name": "Siege on Harrogath (Shenk)",
@@ -317,17 +312,19 @@
    "done": false
   }
  ],
- "log": {
-  "t": "7:45 PM",
-  "text": "Baal try #3: waves 1 to 4 cleared, but Lister's pack in wave 5 kept forcing her back to town. Next time she drops a Decoy to pull them off her."
- },
- "life": 190,
- "mana": 111,
+ "log": [
+  {
+   "t": "10:27 PM",
+   "m": "Diablo was too much for now. Back to Act 5 to rebuild gold, revive the merc and level up."
+  }
+ ],
+ "life": 213,
+ "mana": 112,
  "str": 141,
  "dex": 94,
- "vit": 34,
+ "vit": 39,
  "ene": 25,
- "gold": 50781,
+ "gold": 3505,
  "goal": {
   "name": "Baal",
   "why": "Act 5 boss, final boss of Normal, at the Worldstone Chamber",
@@ -746,22 +743,6 @@
    ]
   },
   {
-   "name": "Jewel",
-   "quality": 4,
-   "code": "jew",
-   "ilvl": 33,
-   "where": 3,
-   "x": 5,
-   "y": 2,
-   "size": "1x1",
-   "unid": true,
-   "lines": [
-    "Jewel",
-    "Can be Inserted into Socketed Items",
-    "Unidentified"
-   ]
-  },
-  {
    "name": "Small Charm of Frost",
    "quality": 4,
    "code": "cm1",
@@ -797,19 +778,20 @@
    ]
   },
   {
-   "name": "Bronze Small Charm",
+   "name": "Silver Jewel",
    "quality": 4,
-   "code": "cm1",
-   "ilvl": 42,
+   "code": "jew",
+   "ilvl": 34,
    "where": 3,
-   "x": 9,
-   "y": 3,
+   "x": 5,
+   "y": 2,
    "size": "1x1",
    "unid": false,
    "lines": [
-    "Bronze Small Charm",
-    "Keep in Inventory to Gain Bonus",
-    "+2 to Attack Rating"
+    "Silver Jewel",
+    "Can be Inserted into Socketed Items",
+    "Required Level: 18",
+    "+48 to Attack Rating"
    ]
   },
   {
@@ -818,7 +800,7 @@
    "code": "cm1",
    "ilvl": 31,
    "where": 3,
-   "x": 8,
+   "x": 9,
    "y": 3,
    "size": "1x1",
    "unid": false,
@@ -829,19 +811,60 @@
    ]
   },
   {
-   "name": "Jewel",
+   "name": "Small Charm of Life",
    "quality": 4,
-   "code": "jew",
-   "ilvl": 34,
+   "code": "cm1",
+   "ilvl": 27,
+   "where": 3,
+   "x": 8,
+   "y": 3,
+   "size": "1x1",
+   "unid": false,
+   "lines": [
+    "Small Charm of Life",
+    "Keep in Inventory to Gain Bonus",
+    "Required Level: 14",
+    "+6 to Life"
+   ]
+  },
+  {
+   "name": "Felicitous Ring",
+   "quality": 4,
+   "code": "rin",
+   "ilvl": 35,
    "where": 3,
    "x": 5,
    "y": 3,
    "size": "1x1",
-   "unid": true,
+   "unid": false,
    "lines": [
-    "Jewel",
-    "Can be Inserted into Socketed Items",
-    "Unidentified"
+    "Felicitous Ring",
+    "Required Level: 3",
+    "6% Better Chance of Getting Magic Items"
+   ]
+  },
+  {
+   "name": "Death's Guard",
+   "quality": 5,
+   "code": "lbl",
+   "ilvl": 9,
+   "where": 3,
+   "x": 3,
+   "y": 3,
+   "size": "2x1",
+   "unid": false,
+   "lines": [
+    "Death's Guard",
+    "Sash",
+    "Defense: 22",
+    "Durability: 12 of 12",
+    "Required Level: 6",
+    "+20 Defense",
+    "Cannot Be Frozen",
+    "Death's Disguise",
+    "Death's Touch",
+    "Death's Guard",
+    "Death's Hand"
    ]
   },
   {
