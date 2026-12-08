@@ -75,6 +75,9 @@ h2{font:800 19px Cinzel,serif;color:#c9a35e;letter-spacing:.06em;margin:0 0 8px;
   const STATUS = 'https://tylermaxson24-web.github.io/gaming/status.json';
   const NOW = '../logs/C__Users_tyler_Desktop_bots_kolbot-mainline_d2bs_kolbot_logs/claude-now.json';
   let liveNow = null;
+  // bot clock is Pacific (VM); show Eastern 12-hour time on stream
+  const fmt = r => { if (r.at) return new Date(r.at).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
+    const m = String(r.t || '').match(/(\d+):(\d+)/); if (!m) return r.t || ''; let h = (+m[1] + 3) % 24; const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + ':' + m[2] + ' ' + ap; };
   const load = () => fetch(STATUS + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => { if (s) { draw(s); live(); } }).catch(() => {});
   const live = () => {
     const $ = id => document.getElementById(id);
@@ -82,7 +85,7 @@ h2{font:800 19px Cinzel,serif;color:#c9a35e;letter-spacing:.06em;margin:0 0 8px;
     $('now').textContent = liveNow.doing;
     if (liveNow.lvl) $('lvl').textContent = liveNow.lvl;
     if (liveNow.gold != null) $('gold').textContent = k(liveNow.gold);
-    $('feed').innerHTML = (liveNow.recent || []).slice(1, 5).map(r => `<div><time>${esc(r.t)}</time><span>${esc(r.text)}</span></div>`).join('');
+    $('feed').innerHTML = (liveNow.recent || []).slice(1, 5).map(r => `<div><time>${esc(fmt(r))}</time><span>${esc(r.text)}</span></div>`).join('');
   };
   const loadNow = () => fetch(NOW + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(n => { if (n) { liveNow = n; live(); } }).catch(() => {});
   load(); setInterval(load, 60000); loadNow(); setInterval(loadNow, 5000);
