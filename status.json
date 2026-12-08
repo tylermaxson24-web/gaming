@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T23:53:03.522Z",
- "level": 34,
+ "updated": "2026-12-08T00:21:11.328Z",
+ "level": 35,
  "difficulty": "Normal",
  "act": 5,
  "area": "Act 5, Harrogath",
@@ -197,10 +197,10 @@
    "name": "Bolts",
    "quality": 2,
    "code": "cqv",
-   "ilvl": 39,
+   "ilvl": 40,
    "lines": [
     "Bolts",
-    "Quantity: 207"
+    "Quantity: 141"
    ]
   }
  ],
@@ -280,8 +280,8 @@
   {
    "id": 31,
    "name": "Freezing Arrow",
-   "points": 1,
-   "total": 1
+   "points": 2,
+   "total": 2
   },
   {
    "id": 32,
@@ -290,7 +290,7 @@
    "total": 1
   }
  ],
- "now": "Holding the Throne of Destruction against Baal's minion waves",
+ "now": "Fresh game: clearing Act 5 bosses on the way back to Baal",
  "quests": [
   {
    "name": "Siege on Harrogath (Shenk)",
@@ -318,16 +318,16 @@
   }
  ],
  "log": {
-  "t": "7:08 PM",
-  "text": "Fresh game. Her merc is suited up: a magic breastplate and a magic crown. Back to Baal's throne next."
+  "t": "7:24 PM",
+  "text": "Level 35. Shenk and Eldritch down without a single potion. Baal's throne is next."
  },
- "life": 176,
- "mana": 109,
+ "life": 190,
+ "mana": 111,
  "str": 141,
- "dex": 93,
- "vit": 30,
+ "dex": 94,
+ "vit": 34,
  "ene": 25,
- "gold": 43750,
+ "gold": 50781,
  "goal": {
   "name": "Baal",
   "why": "Act 5 boss, final boss of Normal, at the Worldstone Chamber",
@@ -826,6 +826,22 @@
     "Tangerine Small Charm",
     "Keep in Inventory to Gain Bonus",
     "Lightning Resist +4%"
+   ]
+  },
+  {
+   "name": "Jewel",
+   "quality": 4,
+   "code": "jew",
+   "ilvl": 34,
+   "where": 3,
+   "x": 5,
+   "y": 3,
+   "size": "1x1",
+   "unid": true,
+   "lines": [
+    "Jewel",
+    "Can be Inserted into Socketed Items",
+    "Unidentified"
    ]
   },
   {
