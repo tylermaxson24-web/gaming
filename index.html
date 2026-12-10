@@ -262,7 +262,8 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
   }
   const TREES = [['Bow and Crossbow',[6,7,11,12,16,21,22,26,27,31]],['Passive and Magic',[8,9,13,17,18,23,28,29,32,33]],['Javelin and Spear',[10,14,15,19,20,24,25,30,34,35]]];
   const stat = (k, v) => (v === undefined || v === null || v === '' || String(v) === 'undefined%') ? '' : `<div class="stat"><b>${esc(v)}</b><span>${k}</span></div>`;
-  fetch('status.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(s => {
+  // Gaming app pushes status.json every ~2 min; read it fresh from GitHub (Pages can lag), refresh every 90 s and when the app is reopened
+  const loadStatus = () => fetch('https://api.github.com/repos/tylermaxson24-web/gaming/contents/status.json', { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } }).then(r => r.ok ? r.json() : fetch('status.json', { cache: 'no-store' }).then(r2 => r2.ok ? r2.json() : null)).catch(() => fetch('status.json', { cache: 'no-store' }).then(r2 => r2.ok ? r2.json() : null)).then(s => {
     if (!s) return;
     if (s.level) document.getElementById('lvl').textContent = s.level;
     document.getElementById('where').textContent = `Act ${s.act || 1} · ${s.difficulty || 'Normal'}${s.area ? ' · ' + s.area : ''}`;
@@ -281,6 +282,8 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
     window.__skillsBy = by; drawTree();
     document.getElementById('unspent').textContent = `Unspent: ${s.unspentSkills || 0} skill, ${s.unspentStats || 0} stat points`;
   }).catch(() => {});
+  loadStatus(); setInterval(() => { if (!document.hidden) loadStatus(); }, 90000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) loadStatus(); });
   fetch('plan.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => {
     if (!p) return;
     document.getElementById('plan').innerHTML = p.map(g => `<div class="ph">${esc(g.when)}</div>` + g.items.map(i => `<div class="pi ${i.done ? 'done' : ''}"><b>${i.done ? '✓' : '○'}</b><span>${esc(i.t)}</span></div>`).join('')).join('');
