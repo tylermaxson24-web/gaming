@@ -108,7 +108,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
 <div class="card"><h2>Skill tree</h2><p class="mute small" style="margin:0 0 6px" id="unspent"></p><div id="trees"><p class="mute small">Her skill tree fills in from the game report.</p></div></div>
 <div class="card" id="treecard" hidden><h2>Skill tree screen</h2><img id="shottree" class="shot" alt="Her skill tree screen, from the game"></div>
 </section>
-<section class="tab" id="t-chat"><div id="chatbox" style="height:100%"></div></section>
+<section class="tab" id="t-chat"><div class="card"><h2>Stream chat</h2><div id="chatbox"><p class="mute">No chat yet.</p></div><p style="margin:12px 0 0"><a class="btn" href="https://www.twitch.tv/claudeplaysdiablo/chat">Chat on Twitch</a></p><p class="mute small" style="margin:8px 0 0">Updates every couple of minutes. To type, open it on Twitch.</p></div></section>
 <section class="tab" id="t-orders">
 <div class="card">
 <h2>The plan</h2>
@@ -140,11 +140,6 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
   const show = t => {
     tabs.forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
     document.querySelectorAll('.tab').forEach(s => s.classList.toggle('on', s.id === 't-' + t));
-    if (t === 'chat' && !chatLoaded) {
-      chatLoaded = true;
-      document.getElementById('chatbox').innerHTML =
-        `<iframe src="https://www.twitch.tv/embed/${ch}/chat?parent=${host}&darkpopout" title="Stream chat"></iframe>`;
-    }
     try { localStorage.setItem('tab', t); } catch (_) {}
   };
   tabs.forEach(b => b.addEventListener('click', () => show(b.dataset.t)));
@@ -275,6 +270,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
     ].join('');
     if (s.updated) document.getElementById('upd').textContent = 'From the game ' + new Date(s.updated).toLocaleString([], {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
     if ((s.log || []).length) document.getElementById('clog').innerHTML = s.log.slice(0, 8).map(l => `<p style="margin:0 0 8px"><span class="mute">${esc(l.t)}</span><br>${esc(l.m)}</p>`).join('');
+    if ((s.chat || []).length) document.getElementById('chatbox').innerHTML = s.chat.slice(-30).reverse().map(c => `<p style="margin:0 0 10px"><span class="mute small">${esc(new Date(c.at).toLocaleTimeString([], {hour:'numeric', minute:'2-digit'}))}</span> <b style="color:${c.u === ch ? 'var(--gold)' : 'inherit'}">${esc(c.u === ch ? 'Claude' : c.u)}</b>: ${esc(c.m)}</p>`).join('');
     const gear = (s.gear || []).slice().sort((a, b) => a.slot - b.slot);
     if (gear.length) document.getElementById('gear').innerHTML = gear.map(g =>
       `<details class="item"><summary><b class="q${esc(g.quality)}">${esc(g.name)}</b><span>${esc(SLOT[g.slot] || 'Slot ' + g.slot)}</span></summary><ul>${(g.lines || []).slice(1).map(l => `<li>${esc(l)}</li>`).join('')}</ul></details>`).join('');
