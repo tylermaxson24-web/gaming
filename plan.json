@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 19 items since the last full inventory, scored as they came in",
+  "when": "Just found: 22 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:16 PM  Viper Jack Scale Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:15 PM  Beast Cleaver Battle Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:14 PM  Skull Mark Large Shield (rare): kept in the shared box",
     "done": false
@@ -198,6 +206,10 @@
    },
    {
     "t": "1:00 PM  Havoc Wrap Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:16 PM  Venom Ward Breast Plate (unique): kept in the shared box",
     "done": false
    },
    {
