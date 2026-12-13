@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 12, 9:26 PM)",
+  "when": "Her numbers now (Dec 12, 9:31 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -11,7 +11,7 @@
     "done": true
    },
    {
-    "t": "Life 854, mana 349, about 14 mana back per second",
+    "t": "Life 855, mana 351, about 15 mana back per second",
     "done": true
    }
   ]
@@ -20,7 +20,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mana +38, poison +38, mf +23",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mana +38, mf +23, skills -2",
     "done": false
    }
   ]
@@ -84,7 +84,7 @@
   ]
  },
  {
-  "when": "Sets: 22 started, all 32 known",
+  "when": "Sets: 23 started, all 32 known",
   "items": [
    {
     "t": "Arctic Gear 4/4 - complete",
