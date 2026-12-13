@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 72 sold for 297,221 gold (newest first)",
+  "when": "Sold log: 73 sold for 299,956 gold (newest first)",
   "items": [
+   {
+    "t": "3:01 PM  KEPT Tigulated Mail of Might (priced 30,000 or more) - +3 to Strength",
+    "done": false
+   },
+   {
+    "t": "3:00 PM  SOLD Tower Shield of the Ox for 2,735 gold - it had: +8 to Strength",
+    "done": true
+   },
    {
     "t": "1:58 PM  SOLD Voulge of the Locust for 1,539 gold - it had: 7% Life stolen per hit",
     "done": true
@@ -174,14 +182,19 @@
    {
     "t": "12:17 PM  SOLD Massive Balanced Axe of Vileness for 2,402 gold - it had: +59% Enhanced Damage, Prevent Monster Heal",
     "done": true
+   }
+  ]
+ },
+ {
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "3:00 PM  Wraith Carapace Sharktooth Armor (rare): kept in the shared box",
+    "done": false
    },
    {
-    "t": "12:17 PM  SOLD Astral Flamberge for 4,427 gold - it had: +133% Damage to Demons, +164 to Attack Rating against Demons",
-    "done": true
-   },
-   {
-    "t": "12:17 PM  SOLD Lapis Helm for 998 gold - it had: Cold Resist +13%",
-    "done": true
+    "t": "3:00 PM  Grim's Burning Dead Grim Scythe (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
