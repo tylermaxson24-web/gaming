@@ -1,27 +1,27 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:02 PM)",
+  "when": "Her numbers now (read by her own check at 6:17 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 92, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
-    "t": "Life 879, mana 445, about 18 mana back per second",
+    "t": "Life 852, mana 381, about 16 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 6:02 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:17 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 86 sold for 368,261 gold (newest first)",
+  "when": "Sold log: 85 sold for 362,059 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,75 +186,6 @@
   ]
  },
  {
-  "when": "Just found: 97 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "6:10 PM  Bone Cleaver Military Pick (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:03 PM  Gale Slippers Demonhide Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:03 PM  Soul Mar Trident (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:03 PM  Brimstone Coat Field Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:01 PM  Storm Brand Martel de Fer (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:01 PM  Carrion Blow Jagged Star (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:59 PM  Fiend Visage Spired Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:58 PM  Blood Smasher Jagged Star (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:55 PM  Demon Finger Demonhide Gloves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:55 PM  Beast Song Smoked Sphere (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:48 PM  Pain Shell Tiara (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:47 PM  Bitter Veil Assault Helmet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:47 PM  Death Brow Crown (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:43 PM  Soul Circlet Horned Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:43 PM  Stone Knell Flail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:42 PM  Wraith Smasher Morning Star (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
@@ -267,7 +198,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +2.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +3.2% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -321,39 +252,39 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +18.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +19.4% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +10.3% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +10.8% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +10.2% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +8.8% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +6.6% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +6.9% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +5.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +6.1% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +4.6% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +4.8% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +2.9% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.3% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Gull (unique, Dagger): +2.0% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tarnhelm (unique, Skull Cap): +1.4% better. +75% Gold Find, +25-50% Magic Find, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tarnhelm (unique, Skull Cap): +1.2% better. +75% Gold Find, +25-50% Magic Find, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Gull (unique, Dagger): +1.1% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -465,7 +396,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (26 cells left free for loot)",
+  "when": "Charms in her bag (27 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -488,32 +419,12 @@
     "done": true
    },
    {
-    "t": "Keep Small Charm of Vita",
-    "done": true
-   },
-   {
     "t": "Keep Small Charm of Sustenance",
     "done": true
    },
    {
     "t": "Keep Arcing Grand Charm of Vita",
     "done": true
-   },
-   {
-    "t": "To the shared box: Jade Small Charm - weakest per bag cell - room for loot matters more",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Small Charm of Life - weakest per bag cell - room for loot matters more",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Snake's Grand Charm of Blight - weakest per bag cell - room for loot matters more",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Snake's Grand Charm of Greed - weakest per bag cell - room for loot matters more",
-    "done": false
    }
   ]
  },
