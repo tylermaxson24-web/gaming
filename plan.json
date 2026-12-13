@@ -1,17 +1,21 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 4:44 PM)",
+  "when": "Her numbers now (read by her own check at 4:36 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 92, lightning 75, poison 25 (75 is the cap)",
+    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
     "t": "Life 879, mana 445, about 18 mana back per second",
+    "done": true
+   },
+   {
+    "t": "Vital signs at 4:36 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -182,23 +186,6 @@
   ]
  },
  {
-  "when": "Just found: 22 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "4:37 PM  Brimstone Spike Short Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:37 PM  Aldur's Rhythm Jagged Star (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:24 PM  M'avina's Icy Clutch Battle Gauntlets (set): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
@@ -211,7 +198,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +6.0% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +2.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -273,6 +260,10 @@
     "done": false
    },
    {
+    "t": "Harlequin Crest (unique, Shako): +10.2% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
     "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +6.6% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
@@ -289,15 +280,11 @@
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +2.3% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
     "t": "Gull (unique, Dagger): +2.0% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +1.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tarnhelm (unique, Skull Cap): +1.2% better. +75% Gold Find, +25-50% Magic Find, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -458,14 +445,6 @@
    {
     "t": "Keep Small Charm of Life",
     "done": true
-   },
-   {
-    "t": "To the shared box: Small Charm of Shock - does nothing for her",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Lapis Large Charm of Balance - weakest per bag cell - room for loot matters more",
-    "done": false
    }
   ]
  },
