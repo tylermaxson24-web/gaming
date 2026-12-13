@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 3:12 PM)",
+  "when": "Her numbers now (read by her own check at 3:29 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 3:12 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 3:29 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -182,6 +182,15 @@
    {
     "t": "1:04 PM  KEPT Godly Tigulated Mail of the Giant (priced 30,000 or more) - +115% Enhanced Defense, +13 to Strength",
     "done": false
+   }
+  ]
+ },
+ {
+  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "Nothing set, unique or rare among them yet",
+    "done": true
    }
   ]
  },
