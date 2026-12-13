@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:04 PM)",
+  "when": "Her numbers now (Dec 13, 12:05 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 6% magic find",
@@ -17,8 +17,16 @@
   ]
  },
  {
-  "when": "Sold log: 32 sold for 126,073 gold (newest first)",
+  "when": "Sold log: 34 sold for 128,160 gold (newest first)",
   "items": [
+   {
+    "t": "12:05 PM  SOLD Short Battle Bow of Gore for 615 gold - it had: +9 to Maximum Damage",
+    "done": true
+   },
+   {
+    "t": "12:04 PM  SOLD Claymore of Restoration for 1,472 gold - it had: Repairs 1 durability in 20 seconds",
+    "done": true
+   },
    {
     "t": "11:59 AM  SOLD Faithful Plate Mail of Balance for 29,228 gold - it had: +10% Faster Hit Recovery, +258 Defense (Based on Character Level)",
     "done": true
@@ -170,10 +178,19 @@
   ]
  },
  {
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "Nothing set, unique or rare among them yet",
+    "done": true
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, light +26, fire -16, life -58, gold +60, cold -2",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, light +26, fire -16, gold +60, life -58, cold -2",
     "done": false
    },
    {
@@ -181,7 +198,7 @@
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, fcr -20, mf +8",
     "done": false
    }
   ]
