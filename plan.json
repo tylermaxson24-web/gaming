@@ -24,6 +24,10 @@
   "when": "Sold log: 82 sold for 346,104 gold (newest first)",
   "items": [
    {
+    "t": "3:23 PM  KEPT Chaos Armor of Equilibrium (priced 30,000 or more) - +17% Faster Hit Recovery",
+    "done": false
+   },
+   {
     "t": "3:19 PM  SOLD Plate Mail of Regeneration for 28,227 gold - it had: Replenish Life +4",
     "done": true
    },
@@ -178,15 +182,11 @@
    {
     "t": "1:01 PM  SOLD Grim Scythe of Carnage for 5,945 gold - it had: +12 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "12:55 PM  SOLD Crossbow of Quality for 1,240 gold - it had: +2 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 23 items since the last full inventory, scored as they came in",
+  "when": "Just found: 25 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:22 PM  Shadow Guard Bloodlord Skull (rare): kept in the shared box",
