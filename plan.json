@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:41 PM)",
+  "when": "Her numbers now (read by her own check at 5:46 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,13 +15,13 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:41 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:46 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 96 sold for 388,573 gold (newest first)",
+  "when": "Sold log: 95 sold for 386,721 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 55 items since the last full inventory, scored as they came in",
+  "when": "Just found: 60 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:48 PM  Pain Shell Tiara (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:47 PM  Bitter Veil Assault Helmet (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:47 PM  Death Brow Crown (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:43 PM  Soul Circlet Horned Helm (rare): kept in the shared box",
     "done": false
