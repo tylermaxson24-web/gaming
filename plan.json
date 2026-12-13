@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 1:43 PM)",
+  "when": "Her numbers now (read by her own check at 1:46 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 1:43 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 1:46 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 19 items since the last full inventory, scored as they came in",
+  "when": "Just found: 20 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:41 PM  Raven Edge War Axe (rare): kept in the shared box",
