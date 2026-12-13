@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 82 sold for 346,104 gold (newest first)",
+  "when": "Sold log: 83 sold for 350,301 gold (newest first)",
   "items": [
+   {
+    "t": "3:25 PM  SOLD Merciless Pike of the Leech for 4,197 gold - it had: +100% Enhanced Damage, 5% Life stolen per hit",
+    "done": true
+   },
    {
     "t": "3:23 PM  KEPT Chaos Armor of Equilibrium (priced 30,000 or more) - +17% Faster Hit Recovery",
     "done": false
@@ -178,15 +182,11 @@
    {
     "t": "1:03 PM  KEPT Lapis Mage Plate of the Mammoth (priced 30,000 or more) - +31 to Life, Cold Resist +14%",
     "done": false
-   },
-   {
-    "t": "1:01 PM  SOLD Grim Scythe of Carnage for 5,945 gold - it had: +12 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 25 items since the last full inventory, scored as they came in",
+  "when": "Just found: 26 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:22 PM  Shadow Guard Bloodlord Skull (rare): kept in the shared box",
