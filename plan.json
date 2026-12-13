@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:14 PM  Demon Claw Claws (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:13 PM  Ghoul Gyre Smoked Sphere (rare): kept in the shared box",
     "done": false
