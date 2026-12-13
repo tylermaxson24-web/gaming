@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:30 PM)",
+  "when": "Her numbers now (Dec 13, 12:31 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 29% magic find",
@@ -182,10 +182,14 @@
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 7 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:28 PM  Ghoul Finger Ring (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:30 PM  The Mahim-Oak Curio Amulet (unique): best in the stash for: Whirlwind / Frenzy Barbarian, Shapeshift Druid, Javelin Amazon",
     "done": false
    }
   ]
