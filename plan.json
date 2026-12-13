@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 12, 9:31 PM)",
+  "when": "Her numbers now (Dec 12, 9:38 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -20,7 +20,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mana +38, mf +23, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, poison +38, mf +23, mana +38",
     "done": false
    }
   ]
@@ -80,6 +80,88 @@
    {
     "t": "Malice (Ith El Eth)",
     "done": false
+   }
+  ]
+ },
+ {
+  "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
+  "items": [
+   {
+    "t": "The Oculus (unique, Swirling Crystal): +24.6% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man",
+    "done": false
+   },
+   {
+    "t": "Kira's Guardian (unique, Tiara): +23.1% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery",
+    "done": false
+   },
+   {
+    "t": "Harlequin Crest (unique, Shako): +17.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy",
+    "done": false
+   },
+   {
+    "t": "The Stone of Jordan (unique, Ring): +12.0% better. +20 Mana, +25% Maximum Mana, +1 All Skills",
+    "done": false
+   },
+   {
+    "t": "Mara's Kaleidoscope (unique, Amulet): +11.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy",
+    "done": false
+   },
+   {
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +11.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength.",
+    "done": false
+   },
+   {
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +10.7% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana",
+    "done": false
+   },
+   {
+    "t": "Gull (unique, Dagger): +9.5% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana",
+    "done": false
+   },
+   {
+    "t": "Raven Frost (unique, Ring): +8.0% better. Cannot Be Frozen, +40 Mana, +15-20 Dexterity, +150-250 Attack Rating",
+    "done": false
+   },
+   {
+    "t": "McAuley's Paragon (set piece, Cap): +7.3% better. +35% Magic Find, Attacker Takes Damage of 8",
+    "done": false
+   }
+  ]
+ },
+ {
+  "when": "Cube recipes (permanent, the owner decides)",
+  "items": [
+   {
+    "t": "Sockets in a plain shield - she owns 0 plain Monarchs: 1 to 4 sockets at random - on a Monarch about a 1 in 2 chance of the 4 that Spirit needs Missing: Perfect Ruby.",
+    "done": false
+   },
+   {
+    "t": "Sockets in a plain body armor: random sockets (up to the base's maximum) - a 3-socket armor makes Wealth (+100% magic find) Missing: Perfect Topaz.",
+    "done": false
+   },
+   {
+    "t": "Sockets in a plain helm: random sockets (up to the base's maximum) - 2 sockets makes Lore (+1 all skills) Missing: Perfect Sapphire.",
+    "done": false
+   },
+   {
+    "t": "Sockets in a plain weapon: random sockets - a 4-socket elite polearm is the upgrade for the mercenary's Insight Missing: Perfect Amethyst.",
+    "done": false
+   },
+   {
+    "t": "Caster amulet (craft): a crafted amulet with faster cast rate, mana and mana regeneration plus random rare stats (can roll +2 skills) Missing: Perfect Amethyst.",
+    "done": false
+   },
+   {
+    "t": "Upgrade gems: Amethyst x3, Flawed Emerald x3, Flawless Amethyst x5, Flawless Sapphire x3: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "done": true
+   },
+   {
+    "t": "Upgrade runes: El x8, Eld x3, Eth x14, Ith x14, Nef x7, Ort x20, Ral x12, Tal x9: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "done": true
+   },
+   {
+    "t": "Empty a socketed item: removes (destroys) what is in the sockets so the base can be reused",
+    "done": true
    }
   ]
  },
