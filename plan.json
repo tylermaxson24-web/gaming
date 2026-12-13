@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 2:33 AM)",
+  "when": "Her numbers now (Dec 13, 3:21 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -11,7 +11,7 @@
     "done": true
    },
    {
-    "t": "Life 904, mana 353, about 15 mana back per second",
+    "t": "Life 922, mana 355, about 15 mana back per second",
     "done": true
    }
   ]
@@ -20,29 +20,29 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, light +26, cold -2, life -58, poison -2, gold +60",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, life -58, light +26, gold +60, poison -2, fire -16",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Dread Touch Ring: fire +22, str +1, light -21, fcr +10, life -21, mana +6",
+    "t": "Swap Ghoul Finger Ring for Dread Touch Ring: mana +6, life -21, fcr +10, light -21, str +1, fire +22",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Goldwrap Heavy Belt: mf +30, fire -28, str -25, light -31, gold +76",
+    "t": "Swap Immortal King's Detail War Belt for Goldwrap Heavy Belt: mf +30, light -31, gold +76, str -25, fire -28",
     "done": false
    },
    {
-    "t": "Swap Seraph's Hymn Amulet for Coral Amulet of Fortune: mf +16, light +29, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Coral Amulet of Fortune: skills -2, mf +16, light +29",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
     "done": false
    }
   ]
  },
  {
-  "when": "Runewords she can make today: 24 of 78 in the game",
+  "when": "Runewords she can make today: 25 of 78 in the game",
   "items": [
    {
     "t": "Ancient's Pledge (Ral Ort Tal)",
@@ -73,15 +73,15 @@
     "done": false
    },
    {
+    "t": "Insight (Ral Tir Tal Sol)",
+    "done": false
+   },
+   {
     "t": "Prudence (Mal Tir)",
     "done": false
    },
    {
     "t": "Black (Thul Io Nef)",
-    "done": false
-   },
-   {
-    "t": "King's Grace (Amn Ral Thul)",
     "done": false
    }
   ]
@@ -90,11 +90,11 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +24.0% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +23.8% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +22.9% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +22.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -102,15 +102,15 @@
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +10.6% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +9.5% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +10.5% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
     "t": "Gull (unique, Dagger): +9.4% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Mara's Kaleidoscope (unique, Amulet): +9.4% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -177,7 +177,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (18 cells left free for loot)",
+  "when": "Charms in her bag (17 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -185,6 +185,10 @@
    },
    {
     "t": "Keep Glowing Small Charm of Good Luck",
+    "done": true
+   },
+   {
+    "t": "Keep Small Charm of Vita",
     "done": true
    },
    {
@@ -224,7 +228,15 @@
     "done": true
    },
    {
-    "t": "To the shared box: Large Charm of Venom - does nothing for her",
+    "t": "To the shared box: Lion Branded Grand Charm of Strength - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Grand Charm of Craftmanship - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Large Charm of Frost - does nothing for her",
     "done": false
    }
   ]
@@ -253,11 +265,11 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Emerald x3, Flawed Emerald x3, Flawless Amethyst x6, Flawless Diamond x3, Flawless Emerald x5, Flawless Ruby x6, Flawless Sapphire x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Emerald x3, Flawed Emerald x3, Flawless Amethyst x6, Flawless Diamond x4, Flawless Emerald x5, Flawless Ruby x6: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x14, Ith x14, Nef x8, Ort x20, Ral x13, Tal x11: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x15, Ith x14, Nef x8, Ort x20, Ral x13, Tal x11: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
