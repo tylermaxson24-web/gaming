@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 54 sold for 241,156 gold (newest first)",
+  "when": "Sold log: 55 sold for 241,432 gold (newest first)",
   "items": [
+   {
+    "t": "1:14 PM  SOLD Tangerine Hunter's Bow of Carnage for 276 gold - it had: +11 to Maximum Damage, Lightning Resist +5%",
+    "done": true
+   },
    {
     "t": "1:13 PM  SOLD Crossbow of Carnage for 1,391 gold - it had: +14 to Maximum Damage",
     "done": true
@@ -178,16 +182,20 @@
    {
     "t": "11:13 AM  SOLD Helm of the Jackal for 837 gold - it had: +2 to Life",
     "done": true
-   },
-   {
-    "t": "11:13 AM  SOLD Bone Helm of Restoration for 7,166 gold - it had: Repairs 1 durability in 20 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 16 items since the last full inventory, scored as they came in",
+  "when": "Just found: 19 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:14 PM  Skull Mark Large Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:14 PM  Plague Lock Light Belt (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:00 PM  Havoc Wrap Breast Plate (rare): kept in the shared box",
     "done": false
