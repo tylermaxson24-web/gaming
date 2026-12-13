@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 24 items since the last full inventory, scored as they came in",
+  "when": "Just found: 27 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:50 PM  Brimstone Bite Wrist Blade (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:49 PM  Havoc Bite Wrist Spike (rare): kept in the shared box",
     "done": false
@@ -202,6 +206,10 @@
    },
    {
     "t": "3:30 PM  Carrion Stake Lochaber Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:50 PM  Arcanna's Flesh Light Plate (set): kept in the shared box",
     "done": false
    }
   ]
