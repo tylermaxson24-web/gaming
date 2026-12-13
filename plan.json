@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 45 sold for 192,670 gold (newest first)",
+  "when": "Sold log: 47 sold for 220,677 gold (newest first)",
   "items": [
+   {
+    "t": "12:52 PM  SOLD Grinding Falchion of Chain Lightning for 8,936 gold - it had: 5% Chance to cast level 3 Chain Lightning on attack, +64 to Maximum Damage",
+    "done": true
+   },
+   {
+    "t": "12:50 PM  SOLD Dimensional Blade of Swiftness for 19,071 gold - it had: +30% Increased Attack Speed",
+    "done": true
+   },
    {
     "t": "12:47 PM  SOLD Massive Martel de Fer of Maiming for 10,690 gold - it had: +57% Enhanced Damage, +3 to Maximum Damage, +50% Damage to Undead",
     "done": true
@@ -174,19 +182,11 @@
    {
     "t": "10:40 AM  SOLD Ferocious Claymore for 1,775 gold - it had: +186% Enhanced Damage",
     "done": true
-   },
-   {
-    "t": "10:38 AM  SOLD Fine Blade of Slaying for 1,351 gold - it had: +28% Enhanced Damage, +7 to Maximum Damage, +21 to Attack Ratin",
-    "done": true
-   },
-   {
-    "t": "10:37 AM  SOLD Short Sword of Performance for 107 gold - it had: +12 to Minimum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 22 items since the last full inventory, scored as they came in",
+  "when": "Just found: 24 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:37 PM  Cruel Executioner Sword (magic): best in the stash for: Zeal / Smite Paladin",
@@ -484,7 +484,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x17, Ith x16, Nef x8, Ort x20, Ral x14, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x17, Ith x16, Nef x8, Ort x21, Ral x14, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
