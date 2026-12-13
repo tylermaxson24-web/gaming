@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:24 PM)",
+  "when": "Her numbers now (read by her own check at 5:29 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:24 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:29 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 23 items since the last full inventory, scored as they came in",
+  "when": "Just found: 25 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:27 PM  Demon Wood Elder Staff (rare): kept in the shared box",
@@ -441,7 +441,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (18 cells left free for loot)",
+  "when": "Charms in her bag (26 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -468,28 +468,28 @@
     "done": true
    },
    {
-    "t": "Keep Small Charm of Vita",
-    "done": true
+    "t": "To the shared box: Small Charm of Life - weakest per bag cell - room for loot matters more",
+    "done": false
    },
    {
-    "t": "Keep Small Charm of Vita",
-    "done": true
+    "t": "To the shared box: Arcing Grand Charm of Vita - weakest per bag cell - room for loot matters more",
+    "done": false
    },
    {
-    "t": "Keep Jade Small Charm",
-    "done": true
+    "t": "To the shared box: Small Charm of Sustenance - weakest per bag cell - room for loot matters more",
+    "done": false
    },
    {
-    "t": "Keep Small Charm of Sustenance",
-    "done": true
+    "t": "To the shared box: Jade Small Charm - weakest per bag cell - room for loot matters more",
+    "done": false
    },
    {
-    "t": "Keep Arcing Grand Charm of Vita",
-    "done": true
+    "t": "To the shared box: Small Charm of Vita - weakest per bag cell - room for loot matters more",
+    "done": false
    },
    {
-    "t": "Keep Small Charm of Life",
-    "done": true
+    "t": "To the shared box: Small Charm of Vita - weakest per bag cell - room for loot matters more",
+    "done": false
    }
   ]
  },
