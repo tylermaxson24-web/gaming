@@ -186,11 +186,11 @@
   ]
  },
  {
-  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "Nothing set, unique or rare among them yet",
-    "done": true
+    "t": "1:29 PM  Cleglaw's Tooth Long Sword (set): kept in the shared box",
+    "done": false
    }
   ]
  },
