@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 25 items since the last full inventory, scored as they came in",
+  "when": "Just found: 29 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:30 PM  Hailstone Cleaver Gladius (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:27 PM  Demon Wood Elder Staff (rare): kept in the shared box",
     "done": false
@@ -222,6 +226,10 @@
    },
    {
     "t": "5:10 PM  Infernal Torch Grim Wand (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:29 PM  The Chieftain Battle Axe (unique): kept in the shared box",
     "done": false
    },
    {
