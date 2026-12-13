@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 11:24 AM)",
+  "when": "Her numbers now (Dec 13, 11:26 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -142,7 +142,7 @@
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "11:24 AM  Black Hades Chaos Armor (unique): kept in the shared box",
@@ -154,15 +154,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: light +26, gold +60, fire -16, poison -2, cold -2, life -58",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, gold +60, cold -2, light +26, life -58, poison -2",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: light -21, mf +23, mana -18, life -21",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mf +23, mana -18, light -21, life -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, fcr -20, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
     "done": false
    }
   ]
