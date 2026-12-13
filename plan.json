@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 10:03 AM)",
+  "when": "Her numbers now (Dec 13, 10:20 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -17,8 +17,36 @@
   ]
  },
  {
-  "when": "Sold log: 3 sold for 2,803 gold (newest first)",
+  "when": "Sold log: 9 sold for 18,317 gold (newest first)",
   "items": [
+   {
+    "t": "10:14 AM  SOLD Military Pick of Lightning for 842 gold - it had: Adds 1-16 lightning damage",
+    "done": true
+   },
+   {
+    "t": "10:11 AM  SOLD Gladius of Quickness for 2,351 gold - it had: +40% Increased Attack Speed",
+    "done": true
+   },
+   {
+    "t": "10:10 AM  KEPT War Spear of Incineration (ethereal) - Adds 19-39 fire damage, Ethereal (Cannot be Repaired)",
+    "done": false
+   },
+   {
+    "t": "10:07 AM  SOLD Long Sword of Fire for 833 gold - it had: Adds 1-7 fire damage",
+    "done": true
+   },
+   {
+    "t": "10:07 AM  SOLD Vicious Giant Sword of the Vampire for 3,880 gold - it had: +35% Enhanced Damage, 9% Mana stolen per hit",
+    "done": true
+   },
+   {
+    "t": "10:05 AM  SOLD Meteoric Stiletto of Lightning for 6,605 gold - it had: +123 to Attack Rating, Adds 1-15 lightning damage",
+    "done": true
+   },
+   {
+    "t": "10:04 AM  SOLD Tangerine Maul for 1,003 gold - it had: Lightning Resist +9%, +50% Damage to Undead",
+    "done": true
+   },
    {
     "t": "9:48 AM  KEPT Bone Helm of Sorcery (ethereal) - +11 to Energy, Ethereal (Cannot be Repaired)",
     "done": false
@@ -45,7 +73,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, cold -2, gold +60, fire -16, light +26, life -58",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, cold -2, light +26, life -58, gold +60, poison -2",
     "done": false
    },
    {
@@ -53,7 +81,7 @@
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, mf +8, cold -5",
     "done": false
    }
   ]
