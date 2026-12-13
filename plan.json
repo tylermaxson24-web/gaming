@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:28 PM)",
+  "when": "Her numbers now (Dec 13, 12:30 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 29% magic find",
@@ -17,8 +17,12 @@
   ]
  },
  {
-  "when": "Sold log: 40 sold for 146,667 gold (newest first)",
+  "when": "Sold log: 41 sold for 153,397 gold (newest first)",
   "items": [
+   {
+    "t": "12:29 PM  SOLD Hallowed War Hammer of Quality for 6,730 gold - it had: +2 to Maximum Damage, +320% Damage to Undead, +325 to Attack Rating against Und",
+    "done": true
+   },
    {
     "t": "12:22 PM  SOLD Throwing Axe of Slaughter for 732 gold - it had: +17 to Maximum Damage",
     "done": true
@@ -174,15 +178,11 @@
    {
     "t": "10:10 AM  KEPT War Spear of Incineration (ethereal) - Adds 19-39 fire damage, Ethereal (Cannot be Repaired)",
     "done": false
-   },
-   {
-    "t": "10:07 AM  SOLD Long Sword of Fire for 833 gold - it had: Adds 1-7 fire damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:28 PM  Ghoul Finger Ring (rare): kept in the shared box",
@@ -468,7 +468,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x4, Emerald x4, Flawed Emerald x5, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x5, Emerald x4, Flawed Emerald x5, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
