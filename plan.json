@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 19 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:26 PM  Hailstone Rock Gothic Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:26 PM  Gale Horn Coronet (rare): best in the stash for: Blizzard Sorceress",
+    "done": false
+   },
    {
     "t": "6:22 PM  Pain Hand Heavy Gloves (rare): kept in the shared box",
     "done": false
@@ -407,11 +415,11 @@
     "done": false
    },
    {
-    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); armor Darkglow Ring Mail (all resists +10); amulet Rose Branded Amulet of Regeneration (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
+    "t": "Blizzard Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
+    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); armor Darkglow Ring Mail (all resists +10); amulet Rose Branded Amulet of Regeneration (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
     "done": false
    },
    {
