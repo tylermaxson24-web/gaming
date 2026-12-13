@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 5:01 AM)",
+  "when": "Her numbers now (Dec 13, 5:41 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -20,23 +20,24 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, light +26, life -58, fire -16, cold -2, gold +60",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, gold +60, poison -2, cold -2, life -58, light +26",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Dread Touch Ring: mana +6, light -21, life -21, fcr +10, fire +22, str +1",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, mf +23, light -21, life -21",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Goldwrap Heavy Belt: light -31, fire -28, mf +30, gold +76, str -25",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, cold -5, mf +8",
     "done": false
-   },
+   }
+  ]
+ },
+ {
+  "when": "Worth making (permanent, waits for the owner)",
+  "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Coral Amulet of Fortune: skills -2, light +29, mf +16",
-    "done": false
-   },
-   {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, mf +8, cold -5",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +8.4% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -94,7 +95,7 @@
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +22.1% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +15.9% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -106,11 +107,11 @@
     "done": false
    },
    {
-    "t": "Gull (unique, Dagger): +9.5% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +9.1% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +9.1% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Gull (unique, Dagger): +5.9% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -119,14 +120,6 @@
    },
    {
     "t": "Harlequin Crest (unique, Shako): +4.6% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Tal Rasha's Fire-Spun Cloth (set piece, Mesh Belt): +2.1% better. Requirements -20%, +30 Mana, +20 Dexterity, +10-15% Magic Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Magefist (unique, Light Gauntlets): +1.8% better. +20% Faster Cast Rate, Regenerate Mana 25%, +1 Fire Skills, +10 Defense, +20-30% Enhanced Defense Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
