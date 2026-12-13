@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:29 PM)",
+  "when": "Her numbers now (read by her own check at 5:38 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 92, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:29 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:38 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 42 items since the last full inventory, scored as they came in",
+  "when": "Just found: 45 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:31 PM  Raven Turn Ring (rare): kept in the shared box",
@@ -230,6 +230,14 @@
    },
    {
     "t": "5:10 PM  Infernal Torch Grim Wand (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:39 PM  Soulflay Claymore (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:39 PM  The Meat Scraper Lochaber Axe (unique): kept in the shared box",
     "done": false
    },
    {
