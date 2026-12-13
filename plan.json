@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 68 items since the last full inventory, scored as they came in",
+  "when": "Just found: 72 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:55 PM  Demon Finger Demonhide Gloves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:55 PM  Beast Song Smoked Sphere (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:48 PM  Pain Shell Tiara (rare): kept in the shared box",
     "done": false
