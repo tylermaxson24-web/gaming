@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 73 sold for 316,406 gold (newest first)",
+  "when": "Sold log: 71 sold for 312,839 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 46 items since the last full inventory, scored as they came in",
+  "when": "Just found: 49 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:55 PM  Hailstone Scythe Double Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:53 PM  Storm Cloak Great Hauberk (rare): kept in the shared box",
     "done": false
