@@ -1,17 +1,17 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 11:18 AM)",
+  "when": "Her numbers now (Dec 13, 11:20 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 82, lightning 79, poison 29 (75 is the cap)",
+    "t": "Resistances in Hell: fire 84, cold 82, lightning 79, poison 25 (75 is the cap)",
     "done": true
    },
    {
-    "t": "Life 923, mana 463, about 19 mana back per second",
+    "t": "Life 900, mana 463, about 19 mana back per second",
     "done": true
    }
   ]
@@ -130,27 +130,18 @@
   ]
  },
  {
-  "when": "Just found: 21 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "Nothing set, unique or rare among them yet",
-    "done": true
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, poison -2, gold +60, cold -2, life -58, light +26",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: light +26, cold -2, gold +60, life -58, fire -16, poison -2",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, life -21, mf +23, light -21",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, mf +23, light -21, life -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, fcr -20, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
     "done": false
    }
   ]
@@ -213,23 +204,23 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +22.9% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +23.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +17.3% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +17.4% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +11.6% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +11.7% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +10.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +10.5% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +9.5% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +9.6% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -357,7 +348,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (20 cells left free for loot)",
+  "when": "Charms in her bag (21 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -384,10 +375,6 @@
     "done": true
    },
    {
-    "t": "Keep Beryl Small Charm of Balance",
-    "done": true
-   },
-   {
     "t": "Keep Jade Small Charm",
     "done": true
    },
@@ -402,14 +389,6 @@
    {
     "t": "Keep Small Charm of Life",
     "done": true
-   },
-   {
-    "t": "To the shared box: Grand Charm of Sustenance - weakest per bag cell - room for loot matters more",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Small Charm of Balance - weakest per bag cell - room for loot matters more",
-    "done": false
    }
   ]
  },
