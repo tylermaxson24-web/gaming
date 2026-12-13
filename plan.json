@@ -1,17 +1,17 @@
 [
  {
-  "when": "Her numbers now (Dec 12, 10:23 PM)",
+  "when": "Her numbers now (Dec 12, 11:17 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 82, lightning 89, poison 17 (75 is the cap)",
+    "t": "Resistances in Hell: fire 84, cold 82, lightning 96, poison 17 (75 is the cap)",
     "done": true
    },
    {
-    "t": "Life 855, mana 351, about 15 mana back per second",
+    "t": "Life 903, mana 351, about 15 mana back per second",
     "done": true
    }
   ]
@@ -20,38 +20,17 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, life -58, poison -2, gold +60, light +26, cold -2",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: life -21, light -21, mana -18, mf +23",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Dread Touch Ring: fire +22, life -21, fcr +10, mana +6, str +1, light -21",
-    "done": false
-   },
-   {
-    "t": "Swap Immortal King's Detail War Belt for Goldwrap Heavy Belt: fire -28, gold +76, mf +30, str -25, light -31",
-    "done": false
-   },
-   {
-    "t": "Swap Seraph's Hymn Amulet for Coral Amulet of Fortune: skills -2, mf +16, light +29",
-    "done": false
-   },
-   {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, skills -2, mana +38, mf +23",
     "done": false
    }
   ]
  },
  {
-  "when": "Worth making (permanent, waits for the owner)",
-  "items": [
-   {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +13.8% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
-    "done": false
-   }
-  ]
- },
- {
-  "when": "Runewords she can make today: 22 of 78 in the game",
+  "when": "Runewords she can make today: 23 of 78 in the game",
   "items": [
    {
     "t": "Ancient's Pledge (Ral Ort Tal)",
@@ -67,6 +46,10 @@
    },
    {
     "t": "Radiance (Nef Sol Ith)",
+    "done": false
+   },
+   {
+    "t": "Rhyme (Shael Eth)",
     "done": false
    },
    {
@@ -88,10 +71,6 @@
    {
     "t": "King's Grace (Amn Ral Thul)",
     "done": false
-   },
-   {
-    "t": "Malice (Ith El Eth)",
-    "done": false
    }
   ]
  },
@@ -99,43 +78,43 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +24.6% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +26.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +23.1% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +22.9% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +17.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +18.7% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +12.0% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +13.4% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +11.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +11.9% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +11.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +11.3% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +10.7% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +10.6% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Gull (unique, Dagger): +9.5% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Gull (unique, Dagger): +10.5% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Raven Frost (unique, Ring): +8.0% better. Cannot Be Frozen, +40 Mana, +15-20 Dexterity, +150-250 Attack Rating Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "McAuley's Paragon (set piece, Cap): +9.0% better. +35% Magic Find, Attacker Takes Damage of 8 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "McAuley's Paragon (set piece, Cap): +7.3% better. +35% Magic Find, Attacker Takes Damage of 8 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tarnhelm (unique, Skull Cap): +8.4% better. +75% Gold Find, +25-50% Magic Find, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -209,11 +188,11 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x3, Flawed Emerald x3, Flawless Amethyst x6, Flawless Emerald x3, Flawless Ruby x3, Flawless Sapphire x3: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x4, Emerald x3, Flawed Emerald x3, Flawless Amethyst x6, Flawless Emerald x3, Flawless Ruby x5, Flawless Sapphire x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x14, Ith x14, Nef x7, Ort x20, Ral x12, Tal x9: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x14, Ith x14, Nef x8, Ort x20, Ral x12, Tal x9: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
