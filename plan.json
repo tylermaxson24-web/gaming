@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 58 sold for 247,446 gold (newest first)",
+  "when": "Sold log: 59 sold for 249,849 gold (newest first)",
   "items": [
+   {
+    "t": "1:22 PM  SOLD Flail of the Leech for 2,403 gold - it had: 5% Life stolen per hit, +50% Damage to Undead",
+    "done": true
+   },
    {
     "t": "1:19 PM  SOLD Double Axe of the Wraith for 2,043 gold - it had: 7% Mana stolen per hit",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "11:31 AM  KEPT Scintillating Barbed Shield (priced 30,000 or more) - All Resistances +13",
     "done": false
-   },
-   {
-    "t": "11:24 AM  SOLD Falchion of Gore for 436 gold - it had: +9 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 26 items since the last full inventory, scored as they came in",
+  "when": "Just found: 27 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:16 PM  Viper Jack Scale Mail (rare): kept in the shared box",
