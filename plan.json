@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 43 sold for 157,395 gold (newest first)",
+  "when": "Sold log: 44 sold for 181,980 gold (newest first)",
   "items": [
+   {
+    "t": "12:39 PM  SOLD Grinding Executioner Sword of the Wraith for 24,585 gold - it had: +64 to Maximum Damage (Based on Characte",
+    "done": true
+   },
    {
     "t": "12:37 PM  SOLD Steel Crystal Sword of the Giant for 2,560 gold - it had: +55 to Attack Rating, +15 to Strength",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "10:32 AM  SOLD Fine Heavy Crossbow of Frost for 6,202 gold - it had: +27% Enhanced Damage, +35 to Attack Rating, Adds 1-2 cold damage",
     "done": true
-   },
-   {
-    "t": "10:32 AM  SOLD Bearded Axe of Evisceration for 1,995 gold - it had: +41 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:37 PM  Cruel Executioner Sword (magic): best in the stash for: Zeal / Smite Paladin",
