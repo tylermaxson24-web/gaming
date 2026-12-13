@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 52 sold for 238,926 gold (newest first)",
+  "when": "Sold log: 53 sold for 239,765 gold (newest first)",
   "items": [
+   {
+    "t": "1:12 PM  SOLD Shocking Spiked Club of Atlas for 839 gold - it had: Adds 1-439 lightning damage, +28 to Strength, +50% Damage to Undead",
+    "done": true
+   },
    {
     "t": "1:06 PM  SOLD Blade of Maiming for 970 gold - it had: +3 to Maximum Damage",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "11:13 AM  SOLD Studded Leather of the Fox for 1,309 gold - it had: +9 to Life",
     "done": true
-   },
-   {
-    "t": "11:10 AM  SOLD Hawkeye Battle Hammer for 4,058 gold - it had: +516 to Attack Rating (Based on Character Level), +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:00 PM  Havoc Wrap Breast Plate (rare): kept in the shared box",
