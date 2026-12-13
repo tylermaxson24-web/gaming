@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 4:36 PM)",
+  "when": "Her numbers now (read by her own check at 4:45 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,14 +15,26 @@
     "done": true
    },
    {
-    "t": "Vital signs at 4:36 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 4:45 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 92 sold for 382,363 gold (newest first)",
+  "when": "Sold log: 94 sold for 385,336 gold (newest first)",
   "items": [
+   {
+    "t": "4:46 PM  SOLD Bastard Sword of Amplify Damage for 1,547 gold - it had: 5% Chance to cast level 1 Amplify Damage on striking",
+    "done": true
+   },
+   {
+    "t": "4:46 PM  SOLD Static Giant Sword for 1,426 gold - it had: Adds 1-95 lightning damage",
+    "done": true
+   },
+   {
+    "t": "4:46 PM  KEPT Priest's Pavise of the Colossus (skill bonus) - +2 to Paladin Skill Levels, +45 to Life",
+    "done": false
+   },
    {
     "t": "4:37 PM  SOLD Bone Shield of Frost Shield for 2,448 gold - it had: 5% Chance to cast level 3 Frost Nova when struck",
     "done": true
@@ -170,17 +182,14 @@
    {
     "t": "1:27 PM  SOLD Weird Voulge of Bashing for 2,173 gold - it had: +425 to Attack Rating, Level 5 Bash (8/32 Charges)",
     "done": true
-   },
+   }
+  ]
+ },
+ {
+  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "items": [
    {
-    "t": "1:25 PM  SOLD Strange Hurlbat of Slaughter for 5,982 gold - it had: +19 to Maximum Damage, +234 to Attack Ra",
-    "done": true
-   },
-   {
-    "t": "1:22 PM  SOLD Flail of the Leech for 2,403 gold - it had: 5% Life stolen per hit, +50% Damage to Undead",
-    "done": true
-   },
-   {
-    "t": "1:19 PM  SOLD Double Axe of the Wraith for 2,043 gold - it had: 7% Mana stolen per hit",
+    "t": "Nothing set, unique or rare among them yet",
     "done": true
    }
   ]
