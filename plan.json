@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 2 items since the last full inventory, scored as they came in",
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:11 PM  Bitter Bolt Gothic Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:10 PM  Infernal Torch Grim Wand (set): kept in the shared box",
     "done": false
@@ -485,7 +489,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x17, Ith x16, Nef x8, Ort x22, Ral x16, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x17, Ith x16, Nef x8, Ort x22, Ral x17, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
