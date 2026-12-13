@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 81 sold for 317,877 gold (newest first)",
+  "when": "Sold log: 82 sold for 346,104 gold (newest first)",
   "items": [
+   {
+    "t": "3:19 PM  SOLD Plate Mail of Regeneration for 28,227 gold - it had: Replenish Life +4",
+    "done": true
+   },
    {
     "t": "3:19 PM  SOLD Blessed Kite Shield for 1,252 gold - it had: +61% Enhanced Defense",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "12:55 PM  SOLD Crossbow of Quality for 1,240 gold - it had: +2 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "12:52 PM  SOLD Grinding Falchion of Chain Lightning for 8,936 gold - it had: 5% Chance to cast level 3 Chain Lightning on attack, +64 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 18 items since the last full inventory, scored as they came in",
+  "when": "Just found: 20 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:14 PM  Demon Claw Claws (rare): kept in the shared box",
