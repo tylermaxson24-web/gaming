@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 12, 9:54 PM)",
+  "when": "Her numbers now (Dec 12, 9:55 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -20,23 +20,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, light +26, cold -2, life -58, gold +60, fire -16",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, light +26, cold -2, gold +60, poison -2, life -58",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Dread Touch Ring: mana +6, light -21, str +1, life -21, fcr +10, fire +22",
+    "t": "Swap Ghoul Finger Ring for Dread Touch Ring: str +1, fire +22, light -21, fcr +10, mana +6, life -21",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Goldwrap Heavy Belt: mf +30, light -31, str -25, gold +76, fire -28",
+    "t": "Swap Immortal King's Detail War Belt for Goldwrap Heavy Belt: str -25, light -31, gold +76, mf +30, fire -28",
     "done": false
    },
    {
-    "t": "Swap Seraph's Hymn Amulet for Coral Amulet of Fortune: mf +16, skills -2, light +29",
+    "t": "Swap Seraph's Hymn Amulet for Coral Amulet of Fortune: light +29, skills -2, mf +16",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fcr -20, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
     "done": false
    }
   ]
