@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 6:49 AM)",
+  "when": "Her numbers now (Dec 13, 7:03 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -20,15 +20,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, gold +60, light +26, poison -2, cold -2, life -58",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, fire -16, gold +60, light +26, cold -2, life -58",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: light -21, mana -18, mf +23, life -21",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mf +23, light -21, mana -18, life -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
     "done": false
    }
   ]
