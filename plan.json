@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:46 PM)",
+  "when": "Her numbers now (read by her own check at 5:58 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:46 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:58 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 72 items since the last full inventory, scored as they came in",
+  "when": "Just found: 75 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:55 PM  Demon Finger Demonhide Gloves (rare): kept in the shared box",
