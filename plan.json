@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 63 sold for 266,550 gold (newest first)",
+  "when": "Sold log: 64 sold for 269,107 gold (newest first)",
   "items": [
+   {
+    "t": "1:35 PM  SOLD Lord's Mace of Quickness for 2,557 gold - it had: +40% Increased Attack Speed, +67% Enhanced Damage, +109 to Attack Rating, +50% D",
+    "done": true
+   },
    {
     "t": "1:32 PM  SOLD Pure Shamshir of Blight for 4,065 gold - it had: +106% Damage to Undead, +114 to Attack Rating against Undead",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "11:59 AM  SOLD Faithful Plate Mail of Balance for 29,228 gold - it had: +10% Faster Hit Recovery, +258 Defense (Based on Character Level)",
     "done": true
-   },
-   {
-    "t": "11:52 AM  SOLD Viridian Chain Mail of Charged Bolt for 7,469 gold - it had: 14% Chance to cast level 5 Charged Bolt when struck, Poison Resist +11%",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:37 PM  Imp Edge Broad Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:29 PM  Cleglaw's Tooth Long Sword (set): kept in the shared box",
     "done": false
