@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 11:36 AM)",
+  "when": "Her numbers now (Dec 13, 11:38 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -154,7 +154,7 @@
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 16 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "11:35 AM  Bone Splitter Flail (rare): kept in the shared box",
@@ -174,15 +174,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, poison -2, gold +60, light +26, fire -16, life -58",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, poison -2, fire -16, life -58, light +26, gold +60",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: light -21, mana -18, life -21, mf +23",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mf +23, life -21, light -21, mana -18",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, cold -5, fire +14, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
     "done": false
    }
   ]
