@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 22 items since the last full inventory, scored as they came in",
+  "when": "Just found: 23 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:27 PM  Demon Wood Elder Staff (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:26 PM  Pain Whorl Smoked Sphere (rare): kept in the shared box",
     "done": false
