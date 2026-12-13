@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 85 sold for 362,059 gold (newest first)",
+  "when": "Sold log: 84 sold for 361,952 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:20 PM  Bramble Trample Light Plated Boots (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:19 PM  Death Pale Scythe (rare): kept in the shared box",
     "done": false
