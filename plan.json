@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 10:43 AM)",
+  "when": "Her numbers now (Dec 13, 10:46 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -17,8 +17,12 @@
   ]
  },
  {
-  "when": "Sold log: 14 sold for 29,747 gold (newest first)",
+  "when": "Sold log: 15 sold for 54,279 gold (newest first)",
   "items": [
+   {
+    "t": "10:43 AM  SOLD Ghost Armor of the Sentinel for 24,532 gold - it had: Magic Damage Reduced by 2",
+    "done": true
+   },
    {
     "t": "10:40 AM  SOLD Ferocious Claymore for 1,775 gold - it had: +186% Enhanced Damage",
     "done": true
@@ -90,18 +94,27 @@
   ]
  },
  {
+  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "Nothing set, unique or rare among them yet",
+    "done": true
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, life -58, gold +60, fire -16, light +26, poison -2",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: light +26, poison -2, life -58, fire -16, cold -2, gold +60",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: life -21, mana -18, light -21, mf +23",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: light -21, life -21, mf +23, mana -18",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, mf +8, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    }
   ]
