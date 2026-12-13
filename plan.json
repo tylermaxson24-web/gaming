@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 26 items since the last full inventory, scored as they came in",
+  "when": "Just found: 28 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:33 PM  Pain Razor Battle Cestus (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:33 PM  Hailstone Wrack War Spear (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:32 PM  Raven Spur Light Plated Boots (rare): kept in the shared box",
     "done": false
