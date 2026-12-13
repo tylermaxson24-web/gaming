@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:09 PM)",
+  "when": "Her numbers now (read by her own check at 5:21 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 154, cold 152, lightning 145 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:09 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:21 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 16 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:22 PM  Shadow Mark Crown Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:22 PM  Storm Splitter Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:11 PM  Bitter Bolt Gothic Bow (rare): kept in the shared box",
     "done": false
