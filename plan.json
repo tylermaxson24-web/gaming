@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 47 sold for 220,677 gold (newest first)",
+  "when": "Sold log: 48 sold for 221,917 gold (newest first)",
   "items": [
+   {
+    "t": "12:55 PM  SOLD Crossbow of Quality for 1,240 gold - it had: +2 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "12:52 PM  SOLD Grinding Falchion of Chain Lightning for 8,936 gold - it had: 5% Chance to cast level 3 Chain Lightning on attack, +64 to Maximum Damage",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "10:43 AM  SOLD Ghost Armor of the Sentinel for 24,532 gold - it had: Magic Damage Reduced by 2",
     "done": true
-   },
-   {
-    "t": "10:40 AM  SOLD Ferocious Claymore for 1,775 gold - it had: +186% Enhanced Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 28 items since the last full inventory, scored as they came in",
+  "when": "Just found: 30 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:37 PM  Cruel Executioner Sword (magic): best in the stash for: Zeal / Smite Paladin",
