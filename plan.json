@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 48 sold for 221,917 gold (newest first)",
+  "when": "Sold log: 49 sold for 227,862 gold (newest first)",
   "items": [
+   {
+    "t": "1:01 PM  SOLD Grim Scythe of Carnage for 5,945 gold - it had: +12 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "12:55 PM  SOLD Crossbow of Quality for 1,240 gold - it had: +2 to Maximum Damage",
     "done": true
@@ -178,18 +182,18 @@
    {
     "t": "10:57 AM  KEPT Francisca of Craftmanship (ethereal) - +1 to Maximum Damage, Ethereal (Cannot b",
     "done": false
-   },
-   {
-    "t": "10:43 AM  SOLD Ghost Armor of the Sentinel for 24,532 gold - it had: Magic Damage Reduced by 2",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 2 items since the last full inventory, scored as they came in",
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:00 PM  Havoc Wrap Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:01 PM  Witchwild String Short Siege Bow (unique): kept in the shared box",
     "done": false
    }
   ]
