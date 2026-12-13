@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 61 sold for 258,004 gold (newest first)",
+  "when": "Sold log: 62 sold for 262,485 gold (newest first)",
   "items": [
+   {
+    "t": "1:30 PM  SOLD Sturdy Crown for 4,481 gold - it had: +12% Enhanced Defense",
+    "done": true
+   },
    {
     "t": "1:28 PM  KEPT Holy Field Plate of the Giant (priced 30,000 or more) - +90% Enhanced Defense, +13 to Strength",
     "done": false
@@ -178,15 +182,11 @@
    {
     "t": "11:51 AM  SOLD Brandistock of Venom for 2,717 gold - it had: +21 poison damage over 4 seconds",
     "done": true
-   },
-   {
-    "t": "11:45 AM  SOLD Sabre of Excellence for 322 gold - it had: +5 to Minimum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:29 PM  Cleglaw's Tooth Long Sword (set): kept in the shared box",
