@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 10:31 AM)",
+  "when": "Her numbers now (Dec 13, 10:43 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -17,8 +17,28 @@
   ]
  },
  {
-  "when": "Sold log: 9 sold for 18,317 gold (newest first)",
+  "when": "Sold log: 14 sold for 29,747 gold (newest first)",
   "items": [
+   {
+    "t": "10:40 AM  SOLD Ferocious Claymore for 1,775 gold - it had: +186% Enhanced Damage",
+    "done": true
+   },
+   {
+    "t": "10:38 AM  SOLD Fine Blade of Slaying for 1,351 gold - it had: +28% Enhanced Damage, +7 to Maximum Damage, +21 to Attack Ratin",
+    "done": true
+   },
+   {
+    "t": "10:37 AM  SOLD Short Sword of Performance for 107 gold - it had: +12 to Minimum Damage",
+    "done": true
+   },
+   {
+    "t": "10:32 AM  SOLD Fine Heavy Crossbow of Frost for 6,202 gold - it had: +27% Enhanced Damage, +35 to Attack Rating, Adds 1-2 cold damage",
+    "done": true
+   },
+   {
+    "t": "10:32 AM  SOLD Bearded Axe of Evisceration for 1,995 gold - it had: +41 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "10:14 AM  SOLD Military Pick of Lightning for 842 gold - it had: Adds 1-16 lightning damage",
     "done": true
@@ -73,15 +93,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: gold +60, cold -2, poison -2, light +26, life -58, fire -16",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, life -58, gold +60, fire -16, light +26, poison -2",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, light -21, life -21, mf +23",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: life -21, mana -18, light -21, mf +23",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, cold -5, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, mf +8, fcr -20",
     "done": false
    }
   ]
