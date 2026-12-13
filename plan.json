@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:33 PM)",
+  "when": "Her numbers now (Dec 13, 12:37 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 29% magic find",
@@ -17,8 +17,16 @@
   ]
  },
  {
-  "when": "Sold log: 41 sold for 153,397 gold (newest first)",
+  "when": "Sold log: 42 sold for 154,835 gold (newest first)",
   "items": [
+   {
+    "t": "12:36 PM  SOLD Composite Bow of Readiness for 1,438 gold - it had: +10% Increased Attack Speed",
+    "done": true
+   },
+   {
+    "t": "12:36 PM  KEPT Cruel Executioner Sword (priced 30,000 or more) - +279% Enhanced Damage",
+    "done": false
+   },
    {
     "t": "12:29 PM  SOLD Hallowed War Hammer of Quality for 6,730 gold - it had: +2 to Maximum Damage, +320% Damage to Undead, +325 to Attack Rating against Und",
     "done": true
@@ -170,20 +178,16 @@
    {
     "t": "10:14 AM  SOLD Military Pick of Lightning for 842 gold - it had: Adds 1-16 lightning damage",
     "done": true
-   },
-   {
-    "t": "10:11 AM  SOLD Gladius of Quickness for 2,351 gold - it had: +40% Increased Attack Speed",
-    "done": true
-   },
-   {
-    "t": "10:10 AM  KEPT War Spear of Incineration (ethereal) - Adds 19-39 fire damage, Ethereal (Cannot be Repaired)",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "when": "Just found: 13 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:37 PM  Cruel Executioner Sword (magic): best in the stash for: Zeal / Smite Paladin",
+    "done": false
+   },
    {
     "t": "12:28 PM  Ghoul Finger Ring (rare): kept in the shared box",
     "done": false
@@ -354,7 +358,7 @@
     "done": false
    },
    {
-    "t": "Zeal / Smite Paladin: weapon The Minotaur Ancient Axe (205 avg weapon damage, 183% damage, 30% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Zeal / Smite Paladin: weapon Cruel Executioner Sword (240 avg weapon damage, 279% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
