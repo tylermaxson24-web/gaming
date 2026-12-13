@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 12, 9:40 PM)",
+  "when": "Her numbers now (Dec 12, 9:49 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -124,6 +124,51 @@
    },
    {
     "t": "McAuley's Paragon (set piece, Cap): +7.3% better. +35% Magic Find, Attacker Takes Damage of 8",
+    "done": false
+   }
+  ]
+ },
+ {
+  "when": "Her mercenary (Act 2, Holy Freeze aura + Meditation from Insight)",
+  "items": [
+   {
+    "t": "He wears Smoke Field Plate, Insight War Scythe, Undead Crown Crown",
+    "done": true
+   },
+   {
+    "t": "Make Treachery (Shael Thul Lem) in a 3-socket body armor: Fade: resistances and damage reduction for him, +45% attack speed (more hits = more life leech) She has the runes.",
+    "done": false
+   },
+   {
+    "t": "Make Insight in an elite polearm (Ral Tir Tal Sol) in a 4-socket Thresher, Cryptic Axe, Great Poleaxe or Giant Thresher (ethereal is best): same Meditation aura, three times the damage of his War Scythe, so he kills and leeches instead of dying She has the runes.",
+    "done": false
+   },
+   {
+    "t": "Make Fortitude (El Sol Dol Lo) in a 4-socket body armor: +300% damage and big defense: his end-game armor Missing runes: Lo x1.",
+    "done": false
+   },
+   {
+    "t": "Make Infinity (Ber Mal Ber Ist) in a 4-socket elite polearm (ethereal): Conviction aura: removes cold immunity so Blizzard works everywhere - the end-game weapon Missing runes: Ber x2, Ist x1.",
+    "done": false
+   },
+   {
+    "t": "Hunt for him: Andariel's Visage (Demonhead): +100-150% Enhanced Defense, Poison Resist +70%, +2 All Skills, +10% Maximum Poison Resist, +20% Attack Speed, ",
+    "done": false
+   },
+   {
+    "t": "Hunt for him: Guillaume's Face (Winged Helm): +120% Enhanced Defense, +30% Faster Hit Recovery, 35% Crushing Blow, 15% Deadly Strike, +15 Strength",
+    "done": false
+   },
+   {
+    "t": "Hunt for him: Crown of Ages (Corona): +30% Faster Hit Recovery, All Resistances +20-30, +1 All Skills, +100-150 Defense, Damage Reduced by 10-15%, +",
+    "done": false
+   },
+   {
+    "t": "Hunt for him: Harlequin Crest (Shako): +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy",
+    "done": false
+   },
+   {
+    "t": "Hunt for him: Rockstopper (Sallet): Lightning Resist +20-40%, Damage Reduced by 10%, +30% Faster Hit Recovery, +160-220% Enhanced Defense, Fire Re",
     "done": false
    }
   ]
