@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:07 PM)",
+  "when": "Her numbers now (Dec 13, 12:10 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 6% magic find",
@@ -19,6 +19,14 @@
  {
   "when": "Sold log: 35 sold for 129,474 gold (newest first)",
   "items": [
+   {
+    "t": "12:09 PM  KEPT Slayer's Mace (skill bonus) - +1 to Barbarian Skill Levels, +50% Damage to Undead",
+    "done": false
+   },
+   {
+    "t": "12:09 PM  KEPT Saintly Serpentskin Armor of Swords (priced 30,000 or more) - +77% Enhanced Defense, Attacker Takes Damage of 20",
+    "done": false
+   },
    {
     "t": "12:06 PM  SOLD Ocher Kite Shield for 1,314 gold - it had: Lightning Resist +11%",
     "done": true
@@ -170,19 +178,11 @@
    {
     "t": "9:39 AM  SOLD Iron Voulge of Flame for 452 gold - it had: +37 to Attack Rating, Adds 1-4 fire damage",
     "done": true
-   },
-   {
-    "t": "9:33 AM  SOLD Meteoric Razor Bow of Evisceration for 1,852 gold - it had: +41 to Maximum Damage, +126 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "9:18 AM  KEPT Jagged Glaive of Transcendence (ethereal) - +12% Enhanced Damage, +18 to Minimu",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 6 items since the last full inventory, scored as they came in",
+  "when": "Just found: 10 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "Nothing set, unique or rare among them yet",
@@ -194,15 +194,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, gold +60, light +26, fire -16, life -58, cold -2",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: life -58, gold +60, light +26, poison -2, cold -2, fire -16",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, light -21, mf +23, life -21",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: life -21, light -21, mana -18, mf +23",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, fire +14, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
     "done": false
    }
   ]
