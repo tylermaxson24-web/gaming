@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 51 sold for 237,956 gold (newest first)",
+  "when": "Sold log: 52 sold for 238,926 gold (newest first)",
   "items": [
+   {
+    "t": "1:06 PM  SOLD Blade of Maiming for 970 gold - it had: +3 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "1:04 PM  SOLD Battle Sword of Regeneration for 4,631 gold - it had: Replenish Life +4",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "11:10 AM  SOLD Hawkeye Battle Hammer for 4,058 gold - it had: +516 to Attack Rating (Based on Character Level), +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "11:08 AM  SOLD Tabar of Shock for 2,216 gold - it had: Adds 1-7 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 10 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:00 PM  Havoc Wrap Breast Plate (rare): kept in the shared box",
