@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 79 sold for 314,089 gold (newest first)",
+  "when": "Sold log: 80 sold for 316,625 gold (newest first)",
   "items": [
+   {
+    "t": "3:16 PM  SOLD Strange Military Pick of Craftmanship for 2,536 gold - it had: +1 to Maximum Damage, +254 to Attack Rating",
+    "done": true
+   },
    {
     "t": "3:13 PM  SOLD Consecrated Partizan for 4,807 gold - it had: +51% Damage to Undead, +26 to Attack Rating against Undead",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "12:50 PM  SOLD Dimensional Blade of Swiftness for 19,071 gold - it had: +30% Increased Attack Speed",
     "done": true
-   },
-   {
-    "t": "12:47 PM  SOLD Massive Martel de Fer of Maiming for 10,690 gold - it had: +57% Enhanced Damage, +3 to Maximum Damage, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 15 items since the last full inventory, scored as they came in",
+  "when": "Just found: 16 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:14 PM  Demon Claw Claws (rare): kept in the shared box",
@@ -493,7 +493,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x6, Emerald x4, Flawed Emerald x6, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x7, Emerald x4, Flawed Emerald x6, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
