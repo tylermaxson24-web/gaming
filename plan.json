@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 56 sold for 243,638 gold (newest first)",
+  "when": "Sold log: 57 sold for 245,403 gold (newest first)",
   "items": [
+   {
+    "t": "1:18 PM  SOLD Grinding Kris of the Giant for 1,765 gold - it had: +64 to Maximum Damage (Based on Character Level), +10 to Strength",
+    "done": true
+   },
    {
     "t": "1:17 PM  SOLD Victorious Balanced Axe for 2,206 gold - it had: +2 to Mana after each Kill",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "11:22 AM  SOLD Gladius of the Locust for 1,381 gold - it had: 7% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "11:22 AM  SOLD Consecrated War Sword for 2,186 gold - it had: +65% Damage to Undead, +62 to Attack Rating against Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 23 items since the last full inventory, scored as they came in",
+  "when": "Just found: 25 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:16 PM  Viper Jack Scale Mail (rare): kept in the shared box",
