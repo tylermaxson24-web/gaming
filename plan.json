@@ -1,28 +1,44 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 3:48 PM)",
+  "when": "Her numbers now (read by her own check at 4:24 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 92, lightning 75 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 152, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
-    "t": "Life 879, mana 452, about 19 mana back per second",
+    "t": "Life 879, mana 445, about 18 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 3:48 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 4:24 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 87 sold for 362,584 gold (newest first)",
+  "when": "Sold log: 90 sold for 376,836 gold (newest first)",
   "items": [
+   {
+    "t": "4:24 PM  SOLD Balanced Axe of the Lamprey for 2,430 gold - it had: 8% Life stolen per hit",
+    "done": true
+   },
+   {
+    "t": "4:24 PM  KEPT King's Poignard (ethereal) - +88% Enhanced Damage, +137 to Attack Rating, Ethereal (Cannot be Repaired)",
+    "done": false
+   },
+   {
+    "t": "4:14 PM  SOLD Gothic Shield of the Ox for 5,987 gold - it had: +9 to Strength",
+    "done": true
+   },
+   {
+    "t": "4:11 PM  SOLD Warrior's Crossbow of the Glacier for 5,835 gold - it had: +36% Enhanced Damage, +48 to Attack Rating, Adds 2-5 cold damage",
+    "done": true
+   },
    {
     "t": "3:35 PM  SOLD Long Battle Bow of Shock for 839 gold - it had: Adds 1-6 lightning damage",
     "done": true
@@ -166,55 +182,6 @@
    {
     "t": "1:17 PM  SOLD Victorious Balanced Axe for 2,206 gold - it had: +2 to Mana after each Kill",
     "done": true
-   },
-   {
-    "t": "1:14 PM  SOLD Tangerine Hunter's Bow of Carnage for 276 gold - it had: +11 to Maximum Damage, Lightning Resist +5%",
-    "done": true
-   },
-   {
-    "t": "1:13 PM  SOLD Crossbow of Carnage for 1,391 gold - it had: +14 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "1:12 PM  SOLD Shocking Spiked Club of Atlas for 839 gold - it had: Adds 1-439 lightning damage, +28 to Strength, +50% Damage to Undead",
-    "done": true
-   },
-   {
-    "t": "1:06 PM  SOLD Blade of Maiming for 970 gold - it had: +3 to Maximum Damage",
-    "done": true
-   }
-  ]
- },
- {
-  "when": "Just found: 33 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "3:51 PM  Storm Shield Heater (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:50 PM  Brimstone Bite Wrist Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:49 PM  Havoc Bite Wrist Spike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:42 PM  Bramble Gnash Decapitator (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:31 PM  Skull Horn Spirit Mask (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:30 PM  Carrion Stake Lochaber Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:50 PM  Arcanna's Flesh Light Plate (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -231,7 +198,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +2.4% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +6.0% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -285,15 +252,11 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +18.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +18.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
     "t": "Kira's Guardian (unique, Tiara): +10.3% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Harlequin Crest (unique, Shako): +10.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -305,7 +268,7 @@
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +4.5% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +4.6% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -313,11 +276,15 @@
     "done": false
    },
    {
-    "t": "Gull (unique, Dagger): +2.1% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +2.3% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tarnhelm (unique, Skull Cap): +1.2% better. +75% Gold Find, +25-50% Magic Find, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Gull (unique, Dagger): +2.0% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Harlequin Crest (unique, Shako): +1.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -403,6 +370,10 @@
     "done": false
    },
    {
+    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
+    "done": false
+   },
+   {
     "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); armor Darkglow Ring Mail (all resists +10); amulet Rose Branded Amulet of Regeneration (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
     "done": false
    },
@@ -420,10 +391,6 @@
    },
    {
     "t": "Wind Druid: armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Gaean Amulet (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
-    "done": false
-   },
-   {
-    "t": "Trap Assassin: armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana); amulet Chromatic Amulet of Charged Bolt (all resists +21)",
     "done": false
    }
   ]
@@ -480,7 +447,11 @@
     "done": true
    },
    {
-    "t": "To the shared box: Lizard's Grand Charm of Strength - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Small Charm of Shock - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Lapis Large Charm of Balance - weakest per bag cell - room for loot matters more",
     "done": false
    }
   ]
