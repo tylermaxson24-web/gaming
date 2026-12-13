@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 1:46 AM)",
+  "when": "Her numbers now (Dec 13, 2:03 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -20,11 +20,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, mf +23, light -21, life -21",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: light -21, life -21, mf +23, mana -18",
     "done": false
    },
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, skills -2, poison +38, mf +23",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mf +23, poison +38, mana +38",
     "done": false
    }
   ]
@@ -160,6 +160,83 @@
    },
    {
     "t": "Hunt for him: Rockstopper (Sallet): Lightning Resist +20-40%, Damage Reduced by 10%, +30% Faster Hit Recovery, +160-220% Enhanced Defense, Fire Re",
+    "done": false
+   }
+  ]
+ },
+ {
+  "when": "Charms in her bag (20 cells left free for loot)",
+  "items": [
+   {
+    "t": "Keep Amber Small Charm of Greed",
+    "done": true
+   },
+   {
+    "t": "Keep Glowing Small Charm of Good Luck",
+    "done": true
+   },
+   {
+    "t": "Keep Small Charm of Vita",
+    "done": true
+   },
+   {
+    "t": "Keep Small Charm of Sustenance",
+    "done": true
+   },
+   {
+    "t": "Keep Arcing Grand Charm of Vita",
+    "done": true
+   },
+   {
+    "t": "Keep Small Charm of Life",
+    "done": true
+   },
+   {
+    "t": "Keep Small Charm of Balance",
+    "done": true
+   },
+   {
+    "t": "Keep Grand Charm of Sustenance",
+    "done": true
+   },
+   {
+    "t": "Keep Large Charm of Inertia",
+    "done": true
+   },
+   {
+    "t": "Keep Grand Charm of Inertia",
+    "done": true
+   },
+   {
+    "t": "To the shared box: Grand Charm of Dexterity - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Large Charm of Quality - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Crimson Large Charm of Craftmanship - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Flaming Large Charm - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Tangerine Large Charm - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Bronze Small Charm of Dexterity - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Ruby Small Charm - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Amber Small Charm of Dexterity - does nothing for her",
     "done": false
    }
   ]
