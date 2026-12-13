@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 49 sold for 227,862 gold (newest first)",
+  "when": "Sold log: 50 sold for 233,325 gold (newest first)",
   "items": [
+   {
+    "t": "1:03 PM  SOLD Scale Mail of the Giant for 5,463 gold - it had: +14 to Strength",
+    "done": true
+   },
+   {
+    "t": "1:03 PM  KEPT Lapis Mage Plate of the Mammoth (priced 30,000 or more) - +31 to Life, Cold Resist +14%",
+    "done": false
+   },
    {
     "t": "1:01 PM  SOLD Grim Scythe of Carnage for 5,945 gold - it had: +12 to Maximum Damage",
     "done": true
@@ -174,19 +182,11 @@
    {
     "t": "10:58 AM  SOLD Helm of the Mind for 838 gold - it had: +4 to Energy",
     "done": true
-   },
-   {
-    "t": "10:58 AM  SOLD Consecrated Kris for 1,090 gold - it had: +35% Damage to Undead, +51 to Attack Rating against Undead",
-    "done": true
-   },
-   {
-    "t": "10:57 AM  KEPT Francisca of Craftmanship (ethereal) - +1 to Maximum Damage, Ethereal (Cannot b",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "when": "Just found: 6 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:00 PM  Havoc Wrap Breast Plate (rare): kept in the shared box",
