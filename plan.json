@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:17 PM)",
+  "when": "Her numbers now (read by her own check at 6:21 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 92, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,13 +15,13 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:17 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:21 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 84 sold for 361,952 gold (newest first)",
+  "when": "Sold log: 82 sold for 358,826 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 9 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:22 PM  Pain Hand Heavy Gloves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:22 PM  Death Crest Crown (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:20 PM  Bramble Trample Light Plated Boots (rare): kept in the shared box",
     "done": false
@@ -198,6 +206,10 @@
    },
    {
     "t": "6:18 PM  Beast Needle Shadow Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:22 PM  Arctic Binding Light Belt (set): kept in the shared box",
     "done": false
    }
   ]
