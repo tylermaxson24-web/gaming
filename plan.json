@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:05 PM)",
+  "when": "Her numbers now (Dec 13, 12:07 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 6% magic find",
@@ -17,8 +17,12 @@
   ]
  },
  {
-  "when": "Sold log: 34 sold for 128,160 gold (newest first)",
+  "when": "Sold log: 35 sold for 129,474 gold (newest first)",
   "items": [
+   {
+    "t": "12:06 PM  SOLD Ocher Kite Shield for 1,314 gold - it had: Lightning Resist +11%",
+    "done": true
+   },
    {
     "t": "12:05 PM  SOLD Short Battle Bow of Gore for 615 gold - it had: +9 to Maximum Damage",
     "done": true
@@ -178,7 +182,7 @@
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 6 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "Nothing set, unique or rare among them yet",
@@ -190,15 +194,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, light +26, fire -16, gold +60, life -58, cold -2",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, gold +60, light +26, fire -16, life -58, cold -2",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: light -21, life -21, mf +23, mana -18",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, light -21, mf +23, life -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, fcr -20, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, fire +14, cold -5",
     "done": false
    }
   ]
