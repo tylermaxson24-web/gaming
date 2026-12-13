@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:31 PM)",
+  "when": "Her numbers now (read by her own check at 6:42 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,13 +15,13 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:31 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:42 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 81 sold for 334,294 gold (newest first)",
+  "when": "Sold log: 78 sold for 331,992 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 28 items since the last full inventory, scored as they came in",
+  "when": "Just found: 31 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:43 PM  Fiend Grinder Flanged Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:43 PM  Carrion Gyre Jared's Stone (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:33 PM  Pain Razor Battle Cestus (rare): kept in the shared box",
     "done": false
@@ -234,6 +242,10 @@
    },
    {
     "t": "6:22 PM  Arctic Binding Light Belt (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:43 PM  Culwen's Point War Sword (unique): kept in the shared box",
     "done": false
    },
    {
