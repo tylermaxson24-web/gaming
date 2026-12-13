@@ -1,17 +1,21 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:38 PM)",
+  "when": "Her numbers now (read by her own check at 12:35 PM)",
   "items": [
    {
-    "t": "+5 to all skills, 80% faster cast, 29% magic find",
+    "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 82, lightning 75, poison 25 (75 is the cap)",
+    "t": "Resistances in Hell: fire 84, cold 82, lightning 75 (75 is the floor she must keep)",
     "done": true
    },
    {
     "t": "Life 879, mana 445, about 18 mana back per second",
+    "done": true
+   },
+   {
+    "t": "Vital signs at 12:35 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
