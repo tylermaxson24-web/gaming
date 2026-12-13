@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 85 sold for 359,699 gold (newest first)",
+  "when": "Sold log: 86 sold for 361,745 gold (newest first)",
   "items": [
+   {
+    "t": "3:31 PM  SOLD Bearded Axe of Storms for 2,046 gold - it had: Adds 1-50 lightning damage",
+    "done": true
+   },
    {
     "t": "3:27 PM  SOLD Pike of Frost for 2,376 gold - it had: +1 cold damage",
     "done": true
@@ -178,19 +182,19 @@
    {
     "t": "1:04 PM  SOLD Battle Sword of Regeneration for 4,631 gold - it had: Replenish Life +4",
     "done": true
-   },
-   {
-    "t": "1:04 PM  KEPT Godly Tigulated Mail of the Giant (priced 30,000 or more) - +115% Enhanced Defense, +13 to Strength",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "Nothing set, unique or rare among them yet",
-    "done": true
+    "t": "3:31 PM  Skull Horn Spirit Mask (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:30 PM  Carrion Stake Lochaber Axe (rare): kept in the shared box",
+    "done": false
    }
   ]
  },
