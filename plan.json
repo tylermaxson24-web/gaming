@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 1:55 PM)",
+  "when": "Her numbers now (read by her own check at 2:59 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 82, lightning 75 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 84, cold 82, lightning 75 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 1:55 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 2:59 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 71 sold for 295,682 gold (newest first)",
+  "when": "Sold log: 72 sold for 297,221 gold (newest first)",
   "items": [
+   {
+    "t": "1:58 PM  SOLD Voulge of the Locust for 1,539 gold - it had: 7% Life stolen per hit",
+    "done": true
+   },
    {
     "t": "1:57 PM  SOLD Fuscina of Pestilence for 9,074 gold - it had: +50 poison damage over 5 seconds",
     "done": true
@@ -178,27 +182,6 @@
    {
     "t": "12:17 PM  SOLD Lapis Helm for 998 gold - it had: Cold Resist +13%",
     "done": true
-   },
-   {
-    "t": "12:16 PM  KEPT Raging Scythe (skill bonus) - +2 to Masteries (Barbarian Only)",
-    "done": false
-   }
-  ]
- },
- {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "1:56 PM  Bitter Bite Blade Talons (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:56 PM  Bone Scratch Claws (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:55 PM  Guillaume's Face Winged Helm (set): best in the stash for: Zeal / Smite Paladin, Whirlwind / Frenzy Barbarian, Shapeshift Druid",
-    "done": false
    }
   ]
  },
@@ -215,7 +198,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +5.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +2.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -273,11 +256,11 @@
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +10.2% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +10.3% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +7.4% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +10.2% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -289,7 +272,7 @@
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +4.7% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +4.6% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -298,6 +281,10 @@
    },
    {
     "t": "Gull (unique, Dagger): +2.0% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Tarnhelm (unique, Skull Cap): +1.2% better. +75% Gold Find, +25-50% Magic Find, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -310,7 +297,7 @@
     "done": true
    },
    {
-    "t": "Swap his helm: Undead Crown Crown for Guillaume's Face Winged Helm",
+    "t": "Swap his helm: Undead Crown Crown for Hwanin's Splendor Grand Crown",
     "done": false
    },
    {
@@ -334,6 +321,10 @@
     "done": false
    },
    {
+    "t": "Hunt for him: Guillaume's Face (Winged Helm): +120% Enhanced Defense, +30% Faster Hit Recovery, 35% Crushing Blow, 15% Deadly Strike, +15 Strength",
+    "done": false
+   },
+   {
     "t": "Hunt for him: Crown of Ages (Corona): +30% Faster Hit Recovery, All Resistances +20-30, +1 All Skills, +100-150 Defense, Damage Reduced by 10-15%, +",
     "done": false
    },
@@ -344,10 +335,6 @@
    {
     "t": "Hunt for him: Rockstopper (Sallet): Lightning Resist +20-40%, Damage Reduced by 10%, +30% Faster Hit Recovery, +160-220% Enhanced Defense, Fire Re",
     "done": false
-   },
-   {
-    "t": "Hunt for him: Vampiregaze (Grim Helm): 6-8% Mana Stolen per Hit, 6-8% Life Stolen per Hit, Damage Reduced by 15-20%, Magic Damage Reduced by 10-15, +",
-    "done": false
    }
   ]
  },
@@ -355,23 +342,23 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (217 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); armor Hawkmail Scale Mail (cannot be frozen); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (217 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Shapeshift Druid: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
-    "t": "Zeal / Smite Paladin: weapon Cruel Executioner Sword (240 avg weapon damage, 279% damage); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Zeal / Smite Paladin: weapon Cruel Executioner Sword (240 avg weapon damage, 279% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
@@ -458,10 +445,6 @@
    {
     "t": "Keep Small Charm of Life",
     "done": true
-   },
-   {
-    "t": "To the shared box: Russet Large Charm - does nothing for her",
-    "done": false
    }
   ]
  },
