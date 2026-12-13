@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 4:24 PM)",
+  "when": "Her numbers now (read by her own check at 4:36 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 152, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 4:24 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 4:36 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 10 items since the last full inventory, scored as they came in",
+  "when": "Just found: 13 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "4:24 PM  M'avina's Icy Clutch Battle Gauntlets (set): kept in the shared box",
