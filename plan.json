@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 68 sold for 283,470 gold (newest first)",
+  "when": "Sold log: 69 sold for 284,158 gold (newest first)",
   "items": [
+   {
+    "t": "1:49 PM  SOLD Savage Short Battle Bow for 688 gold - it had: +80% Enhanced Damage",
+    "done": true
+   },
    {
     "t": "1:46 PM  SOLD Sturdy Scale Mail of Stability for 9,655 gold - it had: +24% Faster Hit Recovery, +13% Enhanced Defense",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "12:09 PM  KEPT Slayer's Mace (skill bonus) - +1 to Barbarian Skill Levels, +50% Damage to Undead",
     "done": false
-   },
-   {
-    "t": "12:09 PM  KEPT Saintly Serpentskin Armor of Swords (priced 30,000 or more) - +77% Enhanced Defense, Attacker Takes Damage of 20",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 25 items since the last full inventory, scored as they came in",
+  "when": "Just found: 26 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:47 PM  Doom Impaler Cutlass (rare): kept in the shared box",
