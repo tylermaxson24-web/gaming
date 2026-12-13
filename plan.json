@@ -186,11 +186,11 @@
   ]
  },
  {
-  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "Nothing set, unique or rare among them yet",
-    "done": true
+    "t": "4:47 PM  Wraith Pelt Gothic Plate (rare): kept in the shared box",
+    "done": false
    }
   ]
  },
