@@ -24,6 +24,10 @@
   "when": "Sold log: 61 sold for 258,004 gold (newest first)",
   "items": [
    {
+    "t": "1:28 PM  KEPT Holy Field Plate of the Giant (priced 30,000 or more) - +90% Enhanced Defense, +13 to Strength",
+    "done": false
+   },
+   {
     "t": "1:27 PM  SOLD Weird Voulge of Bashing for 2,173 gold - it had: +425 to Attack Rating, Level 5 Bash (8/32 Charges)",
     "done": true
    },
@@ -178,9 +182,14 @@
    {
     "t": "11:45 AM  SOLD Sabre of Excellence for 322 gold - it had: +5 to Minimum Damage",
     "done": true
-   },
+   }
+  ]
+ },
+ {
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "items": [
    {
-    "t": "11:34 AM  SOLD Hurlbat of the Leech for 7,096 gold - it had: 4% Life stolen per hit",
+    "t": "Nothing set, unique or rare among them yet",
     "done": true
    }
   ]
