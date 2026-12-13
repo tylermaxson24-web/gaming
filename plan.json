@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 10:54 AM)",
+  "when": "Her numbers now (Dec 13, 10:57 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -94,27 +94,18 @@
   ]
  },
  {
-  "when": "Just found: 6 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "Nothing set, unique or rare among them yet",
-    "done": true
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: light +26, life -58, cold -2, poison -2, gold +60, fire -16",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, poison -2, light +26, gold +60, life -58, cold -2",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, light -21, life -21, mf +23",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, light -21, mf +23, life -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
     "done": false
    }
   ]
@@ -222,12 +213,8 @@
   "when": "Her mercenary (Act 2, Holy Freeze aura + Meditation from Insight)",
   "items": [
    {
-    "t": "He wears Smoke Field Plate, Undead Crown Crown, Insight War Scythe",
+    "t": "He wears ",
     "done": true
-   },
-   {
-    "t": "Swap his helm: Undead Crown Crown for Hwanin's Splendor Grand Crown",
-    "done": false
    },
    {
     "t": "Make Treachery (Shael Thul Lem) in a 3-socket body armor: Fade: resistances and damage reduction for him, +45% attack speed (more hits = more life leech) She has the runes.",
@@ -246,11 +233,11 @@
     "done": false
    },
    {
-    "t": "Hunt for him: Andariel's Visage (Demonhead): +100-150% Enhanced Defense, Poison Resist +70%, +2 All Skills, +10% Maximum Poison Resist, +20% Attack Speed, ",
+    "t": "Hunt for him: Kira's Guardian (Tiara): +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery",
     "done": false
    },
    {
-    "t": "Hunt for him: Guillaume's Face (Winged Helm): +120% Enhanced Defense, +30% Faster Hit Recovery, 35% Crushing Blow, 15% Deadly Strike, +15 Strength",
+    "t": "Hunt for him: Goldskin (Full Plate Mail): +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find",
     "done": false
    },
    {
@@ -258,11 +245,11 @@
     "done": false
    },
    {
-    "t": "Hunt for him: Harlequin Crest (Shako): +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy",
+    "t": "Hunt for him: Rockstopper (Sallet): Lightning Resist +20-40%, Damage Reduced by 10%, +30% Faster Hit Recovery, +160-220% Enhanced Defense, Fire Re",
     "done": false
    },
    {
-    "t": "Hunt for him: Rockstopper (Sallet): Lightning Resist +20-40%, Damage Reduced by 10%, +30% Faster Hit Recovery, +160-220% Enhanced Defense, Fire Re",
+    "t": "Hunt for him: Duriel's Shell (Cuirass): +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Re",
     "done": false
    }
   ]
