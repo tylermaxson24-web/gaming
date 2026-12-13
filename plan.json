@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:17 PM)",
+  "when": "Her numbers now (Dec 13, 12:18 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 6% magic find",
@@ -17,8 +17,20 @@
   ]
  },
  {
-  "when": "Sold log: 36 sold for 138,108 gold (newest first)",
+  "when": "Sold log: 39 sold for 145,935 gold (newest first)",
   "items": [
+   {
+    "t": "12:17 PM  SOLD Massive Balanced Axe of Vileness for 2,402 gold - it had: +59% Enhanced Damage, Prevent Monster Heal",
+    "done": true
+   },
+   {
+    "t": "12:17 PM  SOLD Astral Flamberge for 4,427 gold - it had: +133% Damage to Demons, +164 to Attack Rating against Demons",
+    "done": true
+   },
+   {
+    "t": "12:17 PM  SOLD Lapis Helm for 998 gold - it had: Cold Resist +13%",
+    "done": true
+   },
    {
     "t": "12:16 PM  KEPT Raging Scythe (skill bonus) - +2 to Masteries (Barbarian Only)",
     "done": false
@@ -166,23 +178,11 @@
    {
     "t": "10:07 AM  SOLD Vicious Giant Sword of the Vampire for 3,880 gold - it had: +35% Enhanced Damage, 9% Mana stolen per hit",
     "done": true
-   },
-   {
-    "t": "10:05 AM  SOLD Meteoric Stiletto of Lightning for 6,605 gold - it had: +123 to Attack Rating, Adds 1-15 lightning damage",
-    "done": true
-   },
-   {
-    "t": "10:04 AM  SOLD Tangerine Maul for 1,003 gold - it had: Lightning Resist +9%, +50% Damage to Undead",
-    "done": true
-   },
-   {
-    "t": "9:48 AM  KEPT Bone Helm of Sorcery (ethereal) - +11 to Energy, Ethereal (Cannot be Repaired)",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 16 items since the last full inventory, scored as they came in",
+  "when": "Just found: 18 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "Nothing set, unique or rare among them yet",
@@ -194,15 +194,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, cold -2, gold +60, light +26, life -58, poison -2",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, gold +60, life -58, light +26, poison -2, fire -16",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mf +23, light -21, life -21, mana -18",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mf +23, life -21, light -21, mana -18",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fcr -20, fire +14",
     "done": false
    }
   ]
