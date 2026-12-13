@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 78 sold for 331,992 gold (newest first)",
+  "when": "Sold log: 77 sold for 329,776 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 31 items since the last full inventory, scored as they came in",
+  "when": "Just found: 34 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:44 PM  Shadow Stinger Long War Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:43 PM  Fiend Grinder Flanged Mace (rare): kept in the shared box",
     "done": false
