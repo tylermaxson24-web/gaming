@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 9:47 AM)",
+  "when": "Her numbers now (Dec 13, 9:56 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -19,6 +19,10 @@
  {
   "when": "Sold log: 3 sold for 2,803 gold (newest first)",
   "items": [
+   {
+    "t": "9:48 AM  KEPT Bone Helm of Sorcery (ethereal) - +11 to Energy, Ethereal (Cannot be Repaired)",
+    "done": false
+   },
    {
     "t": "9:39 AM  SOLD Iron Dirk of Performance for 499 gold - it had: +13 to Minimum Damage, +31 to Attack Rating",
     "done": true
@@ -41,15 +45,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, life -58, light +26, fire -16, gold +60, poison -2",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, fire -16, light +26, gold +60, poison -2, life -58",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, life -21, light -21, mf +23",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: light -21, mf +23, mana -18, life -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, mf +8, fcr -20",
     "done": false
    }
   ]
@@ -226,15 +230,15 @@
     "done": false
    },
    {
+    "t": "Fire Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Shadow Mark Amulet (+2 skills, all resists +11); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "done": false
+   },
+   {
     "t": "Lightning Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Bone Talisman Amulet (+2 skills, 11% magic find, resists up to +25); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
     "t": "Blizzard Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
-    "done": false
-   },
-   {
-    "t": "Fire Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
     "done": false
    },
    {
