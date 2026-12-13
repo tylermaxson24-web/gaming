@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "when": "Just found: 14 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:11 PM  Bitter Bolt Gothic Bow (rare): kept in the shared box",
@@ -485,7 +485,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x8, Emerald x4, Flawed Emerald x6, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x8, Emerald x4, Flawed Emerald x6, Flawed Ruby x4, Flawed Sapphire x5, Flawed Skull x3: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
