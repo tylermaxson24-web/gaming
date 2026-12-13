@@ -86,7 +86,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
 <section class="tab on" id="t-party">
 <div class="card">
 <div class="herohead"><div class="orb"><b id="lvl">13</b><small>level</small></div>
-<div><h2 style="margin:0" id="heroName">The Javazon</h2><div class="mute" id="heroBuild">Amazon · Lightning javelin build</div>
+<div><h2 style="margin:0" id="heroName">The Sorceress</h2><div class="mute" id="heroBuild">Sorceress · Blizzard and Fire Ball build</div>
 <div class="pill" id="where">Act 1 · Normal</div></div></div>
 <div class="statgrid" id="stats"></div>
 <p class="mute small" style="margin:8px 0 0" id="upd">Waiting for her first gear report from the game (every 10 minutes in town once the Gaming connector is installed).</p>
@@ -94,15 +94,6 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
 <div class="card"><h2>Claude's log</h2><div id="clog" class="small"><p class="mute">What Claude is thinking and deciding for the team.</p></div></div>
 <div class="card"><h2>Wearing</h2><div id="gear"><p class="mute small">Her equipped items show up here with every stat line. Tap an item to see its stats.</p></div></div>
 <div class="card" id="shotcard" hidden><h2>Inventory and stats screen</h2><img id="shotinv" class="shot" alt="Her character and inventory screen, from the game"></div>
-<div class="card">
-<h2>Act 1 quests</h2>
-<div class="row"><span>Den of Evil</span><b style="color:#4fd160">done</b></div>
-<div class="row"><span>Blood Raven</span><b style="color:#4fd160">done</b></div>
-<div class="row"><span>Tristram</span><b style="color:#4fd160">done</b></div>
-<div class="row"><span>Countess</span><b style="color:#4fd160">done</b></div>
-<div class="row"><span>Smith (Tools of the Trade)</span><b style="color:#4fd160">done</b></div>
-<div class="row"><span>Andariel</span><b class="mute">next</b></div>
-</div>
 </section>
 <section class="tab" id="t-skills">
 <div class="card"><h2>Skill tree</h2><p class="mute small" style="margin:0 0 6px" id="unspent"></p><div id="trees"><p class="mute small">Her skill tree fills in from the game report.</p></div></div>
@@ -157,16 +148,47 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
 
   // Amazon skill trees: [id, name, row (0 = level 1 ... 5 = level 30), column], and what each skill needs first.
   const LAYOUT = {
-    'Bow': { title: 'Bow and Crossbow', skills: [[6,'Magic Arrow',0,1],[7,'Fire Arrow',0,2],[11,'Cold Arrow',1,0],[12,'Multiple Shot',1,1],[16,'Exploding Arrow',2,2],[21,'Ice Arrow',3,0],[22,'Guided Arrow',3,1],[26,'Strafe',4,1],[27,'Immolation Arrow',4,2],[31,'Freezing Arrow',5,0]],
-      needs: {11:[6],12:[6],16:[12,7],21:[11],22:[11,12],26:[22],27:[16],31:[21]} },
-    'Passive': { title: 'Passive and Magic', skills: [[8,'Inner Sight',0,0],[9,'Critical Strike',0,2],[13,'Dodge',1,1],[17,'Slow Missiles',2,0],[18,'Avoid',2,1],[23,'Penetrate',3,2],[28,'Decoy',4,0],[29,'Evade',4,1],[32,'Valkyrie',5,0],[33,'Pierce',5,2]],
-      needs: {17:[8],18:[13],23:[9],28:[17],29:[18],32:[28,29],33:[23]} },
-    'Javelin': { title: 'Javelin and Spear', skills: [[10,'Jab',0,0],[14,'Power Strike',1,1],[15,'Poison Javelin',1,2],[19,'Impale',2,0],[20,'Lightning Bolt',2,2],[24,'Charged Strike',3,1],[25,'Plague Javelin',3,2],[30,'Fend',4,0],[34,'Lightning Strike',5,1],[35,'Lightning Fury',5,2]],
-      needs: {14:[10],19:[10],20:[15],24:[14,20],25:[20],30:[19],34:[24],35:[25]} }
+    'Cold': { title: 'Cold Spells', skills: [[39,'Ice Bolt',0,1],[40,'Frozen Armor',0,2],[44,'Frost Nova',1,0],[45,'Ice Blast',1,1],[50,'Shiver Armor',2,2],[55,'Glacial Spike',3,1],[59,'Blizzard',4,0],[60,'Chilling Armor',4,2],[64,'Frozen Orb',5,0],[65,'Cold Mastery',5,1]],
+      needs: {45:[39],50:[45,40],55:[45],59:[44,55],60:[50],64:[59]} },
+    'Fire': { title: 'Fire Spells', skills: [[36,'Fire Bolt',0,1],[37,'Warmth',0,2],[41,'Inferno',1,0],[46,'Blaze',2,0],[47,'Fire Ball',2,1],[51,'Fire Wall',3,0],[52,'Enchant',3,2],[56,'Meteor',4,1],[61,'Fire Mastery',5,1],[62,'Hydra',5,2]],
+      needs: {46:[41],47:[36],51:[46],52:[37],56:[51,47],62:[52]} },
+    'Lightning': { title: 'Lightning Spells', skills: [[38,'Charged Bolt',0,1],[42,'Static Field',1,0],[43,'Telekinesis',1,2],[48,'Nova',2,0],[49,'Lightning',2,1],[53,'Chain Lightning',3,1],[54,'Teleport',3,2],[57,'Thunder Storm',4,0],[58,'Energy Shield',4,2],[63,'Lightning Mastery',5,1]],
+      needs: {48:[42],49:[38],53:[49],54:[43],57:[48,53],58:[53,54]} }
   };
 
   // What each skill does and which other skills boost it (Arreat Summit, LoD 1.10+ synergies; boosts count hard points only).
   const INFO = {
+    39:["A bolt of ice that chills one enemy.",[]],
+    40:["Ice armor that raises her defense and freezes melee attackers.",[]],
+    44:["A ring of frost that chills everything around her.",[]],
+    45:["A heavy ice shard that freezes its target solid. Her filler spell between Blizzards.",[]],
+    50:["Stronger ice armor that also hurts attackers.",[]],
+    55:["An ice spike that freezes a whole group around its target.",[]],
+    59:["Her main attack: a storm of ice shards over an area for several seconds.",[]],
+    60:["Ice armor that fires an ice bolt back at ranged attackers.",[]],
+    64:["A slow orb that sprays ice bolts in every direction.",[]],
+    65:["Lowers enemy cold resistance, so all her cold spells hit harder.",[]],
+    36:["A small bolt of fire. Boosts Fire Ball and Meteor.",[]],
+    37:["Speeds up how fast her mana refills.",[]],
+    41:["A short-range stream of flame.",[]],
+    46:["Leaves a trail of fire behind her as she runs.",[]],
+    47:["Her second attack: an exploding ball of fire, used on cold-immune monsters.",[]],
+    51:["A wall of flame across the ground.",[]],
+    52:["Adds fire damage to a weapon for a while.",[]],
+    56:["Calls a meteor down on a spot; slow but heavy.",[]],
+    61:["Raises all her fire damage.",[]],
+    62:["Summons a three-headed fire turret.",[]],
+    38:["A spray of small lightning bolts.",[]],
+    42:["Takes a quarter of the current life off everything nearby. Used on bosses.",[]],
+    43:["Picks up or pushes things from a distance.",[]],
+    48:["A ring of lightning around her.",[]],
+    49:["A long bolt of lightning in a line.",[]],
+    53:["Lightning that jumps from enemy to enemy.",[]],
+    54:["Instant travel to a spot she can see. How she moves between areas.",[]],
+    57:["A storm cloud that strikes nearby enemies by itself.",[]],
+    58:["Takes part of the damage she receives out of mana instead of life.",[]],
+    63:["Raises all her lightning damage.",[]],
+
     6:['Fires an arrow made of mana, starting at normal arrow damage and growing with training.',[]],
     7:['Adds fire damage to her arrows.',[]],
     11:['Adds cold damage and slows enemies.',[[21,12,'cold damage']]],
@@ -221,8 +243,9 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
     </div>`;
   }
   const LV = [1, 6, 12, 18, 24, 30];
-  let curTree = 'Javelin';
-  try { curTree = localStorage.getItem('tree') || 'Javelin'; } catch (e) {}
+  let curTree = 'Cold';
+  try { curTree = localStorage.getItem('tree') || 'Cold'; } catch (e) {}
+  if (!LAYOUT[curTree]) curTree = 'Cold';
   function drawTree() {
     const by = window.__skillsBy || {}; const T = LAYOUT[curTree]; if (!T) return;
     const W = 320, RH = 66, BW = 88, BH = 48, X0 = 28;
@@ -255,7 +278,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
       el.addEventListener('click', go); el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } }); });
     document.querySelectorAll('.tsw button').forEach(b => b.onclick = () => { curTree = b.dataset.tree; try { localStorage.setItem('tree', curTree); } catch (e) {} drawTree(); });
   }
-  const TREES = [['Bow and Crossbow',[6,7,11,12,16,21,22,26,27,31]],['Passive and Magic',[8,9,13,17,18,23,28,29,32,33]],['Javelin and Spear',[10,14,15,19,20,24,25,30,34,35]]];
+  const TREES = [['Cold Spells',[39,40,44,45,50,55,59,60,64,65]],['Fire Spells',[36,37,41,46,47,51,52,56,61,62]],['Lightning Spells',[38,42,43,48,49,53,54,57,58,63]]];
   const stat = (k, v) => (v === undefined || v === null || v === '' || String(v) === 'undefined%') ? '' : `<div class="stat"><b>${esc(v)}</b><span>${k}</span></div>`;
   // Gaming app pushes status.json every ~2 min; read it fresh from GitHub (Pages can lag), refresh every 90 s and when the app is reopened
   const loadStatus = () => fetch('https://api.github.com/repos/tylermaxson24-web/gaming/contents/status.json', { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } }).then(r => r.ok ? r.json() : fetch('status.json', { cache: 'no-store' }).then(r2 => r2.ok ? r2.json() : null)).catch(() => fetch('status.json', { cache: 'no-store' }).then(r2 => r2.ok ? r2.json() : null)).then(s => {
@@ -285,8 +308,7 @@ details.item ul{margin:6px 0 0;padding:0;list-style:none;text-align:center;font-
     document.getElementById('plan').innerHTML = p.map(g => `<div class="ph">${esc(g.when)}</div>` + g.items.map(i => `<div class="pi ${i.done ? 'done' : ''}"><b>${i.done ? '✓' : '○'}</b><span>${esc(i.t)}</span></div>`).join('')).join('');
   }).catch(() => {});
   const img = (id, card, src) => { const el = document.getElementById(id); el.onload = () => document.getElementById(card).hidden = false; el.src = src + '?t=' + Date.now(); };
-  img('shotinv', 'shotcard', 'shots/inventory.jpg');
-  img('shottree', 'treecard', 'shots/skills.jpg');
+  
 }
 </script>
 </body>
