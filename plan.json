@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 75 items since the last full inventory, scored as they came in",
+  "when": "Just found: 79 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:59 PM  Fiend Visage Spired Helm (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:58 PM  Blood Smasher Jagged Star (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:55 PM  Demon Finger Demonhide Gloves (rare): kept in the shared box",
     "done": false
@@ -250,10 +258,6 @@
    },
    {
     "t": "5:22 PM  Shadow Mark Crown Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:22 PM  Storm Splitter Axe (rare): kept in the shared box",
     "done": false
    }
   ]
