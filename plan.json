@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 9:30 AM)",
+  "when": "Her numbers now (Dec 13, 9:47 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -17,8 +17,20 @@
   ]
  },
  {
-  "when": "Sold log: 0 sold for 0 gold (newest first)",
+  "when": "Sold log: 3 sold for 2,803 gold (newest first)",
   "items": [
+   {
+    "t": "9:39 AM  SOLD Iron Dirk of Performance for 499 gold - it had: +13 to Minimum Damage, +31 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "9:39 AM  SOLD Iron Voulge of Flame for 452 gold - it had: +37 to Attack Rating, Adds 1-4 fire damage",
+    "done": true
+   },
+   {
+    "t": "9:33 AM  SOLD Meteoric Razor Bow of Evisceration for 1,852 gold - it had: +41 to Maximum Damage, +126 to Attack Rating",
+    "done": true
+   },
    {
     "t": "9:18 AM  KEPT Jagged Glaive of Transcendence (ethereal) - +12% Enhanced Damage, +18 to Minimu",
     "done": false
@@ -29,15 +41,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, cold -2, life -58, light +26, fire -16, gold +60",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, life -58, light +26, fire -16, gold +60, poison -2",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: life -21, mf +23, light -21, mana -18",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, life -21, light -21, mf +23",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, cold -5, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
     "done": false
    }
   ]
