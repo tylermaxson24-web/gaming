@@ -186,6 +186,19 @@
   ]
  },
  {
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "6:19 PM  Death Pale Scythe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:18 PM  Beast Needle Shadow Bow (rare): kept in the shared box",
+    "done": false
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
