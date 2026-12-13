@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 24 items since the last full inventory, scored as they came in",
+  "when": "Just found: 28 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:37 PM  Cruel Executioner Sword (magic): best in the stash for: Zeal / Smite Paladin",
@@ -484,7 +484,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x17, Ith x16, Nef x8, Ort x21, Ral x14, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x17, Ith x16, Nef x8, Ort x22, Ral x14, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
