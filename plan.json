@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 4:45 PM)",
+  "when": "Her numbers now (read by her own check at 4:57 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 92, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 4:45 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 4:57 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,10 +186,22 @@
   ]
  },
  {
-  "when": "Just found: 11 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
    {
+    "t": "4:58 PM  Bone Lash Belt (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:58 PM  Death Flange Ghost Armor (rare): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "4:47 PM  Wraith Pelt Gothic Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:58 PM  The Tannr Gorerod Pike (unique): kept in the shared box",
     "done": false
    }
   ]
