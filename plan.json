@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 95 sold for 386,721 gold (newest first)",
+  "when": "Sold log: 93 sold for 385,770 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 60 items since the last full inventory, scored as they came in",
+  "when": "Just found: 65 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:48 PM  Pain Shell Tiara (rare): kept in the shared box",
@@ -250,26 +250,6 @@
    },
    {
     "t": "5:11 PM  Bitter Bolt Gothic Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:10 PM  Infernal Torch Grim Wand (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:39 PM  Soulflay Claymore (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:39 PM  The Meat Scraper Lochaber Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:29 PM  The Chieftain Battle Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:23 PM  Heart Carver Rondel (unique): kept in the shared box",
     "done": false
    }
   ]
