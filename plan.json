@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 53 items since the last full inventory, scored as they came in",
+  "when": "Just found: 55 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:43 PM  Soul Circlet Horned Helm (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:43 PM  Stone Knell Flail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:42 PM  Wraith Smasher Morning Star (rare): kept in the shared box",
     "done": false
