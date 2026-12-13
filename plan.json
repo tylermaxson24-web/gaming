@@ -11,7 +11,7 @@
     "done": true
    },
    {
-    "t": "Life 879, mana 445, about 18 mana back per second",
+    "t": "Life 879, mana 452, about 19 mana back per second",
     "done": true
    },
    {
@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 83 sold for 350,301 gold (newest first)",
+  "when": "Sold log: 85 sold for 359,699 gold (newest first)",
   "items": [
+   {
+    "t": "3:27 PM  SOLD Pike of Frost for 2,376 gold - it had: +1 cold damage",
+    "done": true
+   },
+   {
+    "t": "3:26 PM  SOLD Breast Plate of the Tiger for 7,022 gold - it had: +21 to Life",
+    "done": true
+   },
    {
     "t": "3:25 PM  SOLD Merciless Pike of the Leech for 4,197 gold - it had: +100% Enhanced Damage, 5% Life stolen per hit",
     "done": true
@@ -174,39 +182,6 @@
    {
     "t": "1:04 PM  KEPT Godly Tigulated Mail of the Giant (priced 30,000 or more) - +115% Enhanced Defense, +13 to Strength",
     "done": false
-   },
-   {
-    "t": "1:03 PM  SOLD Scale Mail of the Giant for 5,463 gold - it had: +14 to Strength",
-    "done": true
-   },
-   {
-    "t": "1:03 PM  KEPT Lapis Mage Plate of the Mammoth (priced 30,000 or more) - +31 to Life, Cold Resist +14%",
-    "done": false
-   }
-  ]
- },
- {
-  "when": "Just found: 26 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "3:22 PM  Shadow Guard Bloodlord Skull (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:14 PM  Demon Claw Claws (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:13 PM  Ghoul Gyre Smoked Sphere (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:00 PM  Wraith Carapace Sharktooth Armor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:00 PM  Grim's Burning Dead Grim Scythe (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -223,7 +198,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +2.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +2.4% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -277,7 +252,7 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +18.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +18.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -285,7 +260,7 @@
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +10.2% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +10.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -297,7 +272,7 @@
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +4.6% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +4.5% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -305,7 +280,7 @@
     "done": false
    },
    {
-    "t": "Gull (unique, Dagger): +2.0% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Gull (unique, Dagger): +2.1% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -470,6 +445,10 @@
    {
     "t": "Keep Small Charm of Life",
     "done": true
+   },
+   {
+    "t": "To the shared box: Lizard's Grand Charm of Strength - weakest per bag cell - room for loot matters more",
+    "done": false
    }
   ]
  },
