@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 7:03 AM)",
+  "when": "Her numbers now (Dec 13, 7:11 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -20,15 +20,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, fire -16, gold +60, light +26, cold -2, life -58",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: fire -16, cold -2, light +26, gold +60, poison -2, life -58",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mf +23, light -21, mana -18, life -21",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mf +23, mana -18, light -21, life -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fcr -20, fire +14, cold -5",
     "done": false
    }
   ]
@@ -219,6 +219,10 @@
    {
     "t": "Keep Large Charm of Life",
     "done": true
+   },
+   {
+    "t": "To the shared box: Small Charm of Flame - does nothing for her",
+    "done": false
    }
   ]
  },
@@ -246,7 +250,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x3, Emerald x3, Flawed Emerald x4, Flawed Ruby x3, Flawed Sapphire x4, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x3, Emerald x4, Flawed Emerald x4, Flawed Ruby x3, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
