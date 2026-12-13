@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 27 items since the last full inventory, scored as they came in",
+  "when": "Just found: 28 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:51 PM  Storm Shield Heater (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:50 PM  Brimstone Bite Wrist Blade (rare): kept in the shared box",
     "done": false
