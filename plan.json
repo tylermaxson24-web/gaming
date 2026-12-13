@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 65 items since the last full inventory, scored as they came in",
+  "when": "Just found: 68 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:48 PM  Pain Shell Tiara (rare): kept in the shared box",
@@ -246,10 +246,6 @@
    },
    {
     "t": "5:22 PM  Storm Splitter Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:11 PM  Bitter Bolt Gothic Bow (rare): kept in the shared box",
     "done": false
    }
   ]
