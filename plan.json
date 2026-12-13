@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 70 sold for 286,608 gold (newest first)",
+  "when": "Sold log: 71 sold for 295,682 gold (newest first)",
   "items": [
+   {
+    "t": "1:57 PM  SOLD Fuscina of Pestilence for 9,074 gold - it had: +50 poison damage over 5 seconds",
+    "done": true
+   },
    {
     "t": "1:56 PM  SOLD Master's Battle Axe for 2,450 gold - it had: +150% Enhanced Damage, +200 to Attack Rating",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "12:16 PM  KEPT Raging Scythe (skill bonus) - +2 to Masteries (Barbarian Only)",
     "done": false
-   },
-   {
-    "t": "12:13 PM  SOLD Ancient Sword of Blight for 8,634 gold - it had: +7 poison damage over 3 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 2 items since the last full inventory, scored as they came in",
+  "when": "Just found: 7 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:56 PM  Bitter Bite Blade Talons (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:56 PM  Bone Scratch Claws (rare): kept in the shared box",
     "done": false
