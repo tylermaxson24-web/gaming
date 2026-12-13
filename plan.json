@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 20 items since the last full inventory, scored as they came in",
+  "when": "Just found: 22 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:26 PM  Pain Whorl Smoked Sphere (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:26 PM  Havoc Shell Protector Shield (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:25 PM  Shadow Gutter Fuscina (rare): kept in the shared box",
     "done": false
