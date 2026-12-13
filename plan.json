@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 3:41 PM)",
+  "when": "Her numbers now (read by her own check at 3:48 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 132, lightning 75 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 84, cold 92, lightning 75 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 3:41 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 3:48 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 22 items since the last full inventory, scored as they came in",
+  "when": "Just found: 24 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:49 PM  Havoc Bite Wrist Spike (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:42 PM  Bramble Gnash Decapitator (rare): kept in the shared box",
     "done": false
