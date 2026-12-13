@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 3:21 AM)",
+  "when": "Her numbers now (Dec 13, 4:09 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
@@ -11,7 +11,7 @@
     "done": true
    },
    {
-    "t": "Life 922, mana 355, about 15 mana back per second",
+    "t": "Life 922, mana 389, about 16 mana back per second",
     "done": true
    }
   ]
@@ -20,23 +20,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, life -58, light +26, gold +60, poison -2, fire -16",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: gold +60, fire -16, cold -2, poison -2, light +26, life -58",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Dread Touch Ring: mana +6, life -21, fcr +10, light -21, str +1, fire +22",
+    "t": "Swap Ghoul Finger Ring for Dread Touch Ring: mana +6, fire +22, fcr +10, light -21, str +1, life -21",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Goldwrap Heavy Belt: mf +30, light -31, gold +76, str -25, fire -28",
+    "t": "Swap Immortal King's Detail War Belt for Goldwrap Heavy Belt: gold +76, fire -28, light -31, str -25, mf +30",
     "done": false
    },
    {
-    "t": "Swap Seraph's Hymn Amulet for Coral Amulet of Fortune: skills -2, mf +16, light +29",
+    "t": "Swap Seraph's Hymn Amulet for Coral Amulet of Fortune: light +29, skills -2, mf +16",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, fcr -20, mf +8",
     "done": false
    }
   ]
@@ -90,39 +90,39 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +23.8% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +23.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +22.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +22.1% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +11.2% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +10.9% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +10.5% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +10.1% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Gull (unique, Dagger): +9.4% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Gull (unique, Dagger): +9.5% better. +1 Minimum Damage, +15 Maximum Damage, +100% Magic Find, +-5 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +9.4% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +9.1% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +5.2% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +5.0% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +4.5% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +4.6% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Fire-Spun Cloth (set piece, Mesh Belt): +2.4% better. Requirements -20%, +30 Mana, +20 Dexterity, +10-15% Magic Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Fire-Spun Cloth (set piece, Mesh Belt): +2.1% better. Requirements -20%, +30 Mana, +20 Dexterity, +10-15% Magic Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -177,7 +177,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (17 cells left free for loot)",
+  "when": "Charms in her bag (16 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -185,6 +185,10 @@
    },
    {
     "t": "Keep Glowing Small Charm of Good Luck",
+    "done": true
+   },
+   {
+    "t": "Keep Snake's Grand Charm of Greed",
     "done": true
    },
    {
@@ -216,7 +220,7 @@
     "done": true
    },
    {
-    "t": "Keep Large Charm of Inertia",
+    "t": "Keep Burly Grand Charm of Balance",
     "done": true
    },
    {
@@ -224,19 +228,15 @@
     "done": true
    },
    {
-    "t": "Keep Grand Charm of Inertia",
-    "done": true
-   },
-   {
-    "t": "To the shared box: Lion Branded Grand Charm of Strength - does nothing for her",
+    "t": "To the shared box: Small Charm of Pestilence - does nothing for her",
     "done": false
    },
    {
-    "t": "To the shared box: Grand Charm of Craftmanship - does nothing for her",
+    "t": "To the shared box: Grand Charm of Inertia - weakest per bag cell - room for loot matters more",
     "done": false
    },
    {
-    "t": "To the shared box: Large Charm of Frost - does nothing for her",
+    "t": "To the shared box: Large Charm of Inertia - weakest per bag cell - room for loot matters more",
     "done": false
    }
   ]
