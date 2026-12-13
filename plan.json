@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 94 sold for 385,336 gold (newest first)",
+  "when": "Sold log: 96 sold for 388,573 gold (newest first)",
   "items": [
+   {
+    "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
+    "done": true
+   },
+   {
+    "t": "4:48 PM  SOLD Broad Sword of Slaughter for 714 gold - it had: +19 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "4:46 PM  SOLD Bastard Sword of Amplify Damage for 1,547 gold - it had: 5% Chance to cast level 1 Amplify Damage on striking",
     "done": true
@@ -174,19 +182,11 @@
    {
     "t": "1:30 PM  SOLD Sturdy Crown for 4,481 gold - it had: +12% Enhanced Defense",
     "done": true
-   },
-   {
-    "t": "1:28 PM  KEPT Holy Field Plate of the Giant (priced 30,000 or more) - +90% Enhanced Defense, +13 to Strength",
-    "done": false
-   },
-   {
-    "t": "1:27 PM  SOLD Weird Voulge of Bashing for 2,173 gold - it had: +425 to Attack Rating, Level 5 Bash (8/32 Charges)",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "when": "Just found: 6 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "4:47 PM  Wraith Pelt Gothic Plate (rare): kept in the shared box",
