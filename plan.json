@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 86 sold for 361,745 gold (newest first)",
+  "when": "Sold log: 87 sold for 362,584 gold (newest first)",
   "items": [
+   {
+    "t": "3:35 PM  SOLD Long Battle Bow of Shock for 839 gold - it had: Adds 1-6 lightning damage",
+    "done": true
+   },
    {
     "t": "3:31 PM  SOLD Bearded Axe of Storms for 2,046 gold - it had: Adds 1-50 lightning damage",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "1:06 PM  SOLD Blade of Maiming for 970 gold - it had: +3 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "1:04 PM  SOLD Battle Sword of Regeneration for 4,631 gold - it had: Replenish Life +4",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:31 PM  Skull Horn Spirit Mask (rare): kept in the shared box",
