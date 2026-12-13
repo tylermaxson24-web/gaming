@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 88 sold for 371,098 gold (newest first)",
+  "when": "Sold log: 87 sold for 370,256 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 84 items since the last full inventory, scored as they came in",
+  "when": "Just found: 86 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:03 PM  Gale Slippers Demonhide Boots (rare): kept in the shared box",
@@ -254,14 +254,6 @@
    },
    {
     "t": "5:30 PM  Hailstone Cleaver Gladius (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:27 PM  Demon Wood Elder Staff (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:26 PM  Pain Whorl Smoked Sphere (rare): kept in the shared box",
     "done": false
    }
   ]
