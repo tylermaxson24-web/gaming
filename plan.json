@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:35 PM)",
+  "when": "Her numbers now (read by her own check at 12:44 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:35 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:44 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 44 sold for 181,980 gold (newest first)",
+  "when": "Sold log: 45 sold for 192,670 gold (newest first)",
   "items": [
+   {
+    "t": "12:47 PM  SOLD Massive Martel de Fer of Maiming for 10,690 gold - it had: +57% Enhanced Damage, +3 to Maximum Damage, +50% Damage to Undead",
+    "done": true
+   },
    {
     "t": "12:39 PM  SOLD Grinding Executioner Sword of the Wraith for 24,585 gold - it had: +64 to Maximum Damage (Based on Characte",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "10:37 AM  SOLD Short Sword of Performance for 107 gold - it had: +12 to Minimum Damage",
     "done": true
-   },
-   {
-    "t": "10:32 AM  SOLD Fine Heavy Crossbow of Frost for 6,202 gold - it had: +27% Enhanced Damage, +35 to Attack Rating, Adds 1-2 cold damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 18 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:37 PM  Cruel Executioner Sword (magic): best in the stash for: Zeal / Smite Paladin",
@@ -480,7 +480,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x5, Emerald x4, Flawed Emerald x5, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x5, Emerald x4, Flawed Emerald x6, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
