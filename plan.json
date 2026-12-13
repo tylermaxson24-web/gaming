@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 9:56 AM)",
+  "when": "Her numbers now (Dec 13, 10:03 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 30% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 82, lightning 79, poison 25 (75 is the cap)",
+    "t": "Resistances in Hell: fire 84, cold 82, lightning 79, poison 29 (75 is the cap)",
     "done": true
    },
    {
@@ -45,15 +45,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: cold -2, fire -16, light +26, gold +60, poison -2, life -58",
+    "t": "Swap Bramble Cowl Circlet for Shadow Casque Coronet: poison -2, cold -2, gold +60, fire -16, light +26, life -58",
     "done": false
    },
    {
-    "t": "Swap Ghoul Finger Ring for Ring of Fortune: light -21, mf +23, mana -18, life -21",
+    "t": "Swap Ghoul Finger Ring for Ring of Fortune: mana -18, mf +23, light -21, life -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, mf +8, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
     "done": false
    }
   ]
@@ -124,7 +124,7 @@
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +11.7% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +11.6% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -264,7 +264,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (17 cells left free for loot)",
+  "when": "Charms in her bag (16 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -288,6 +288,10 @@
    },
    {
     "t": "Keep Small Charm of Vita",
+    "done": true
+   },
+   {
+    "t": "Keep Beryl Small Charm of Balance",
     "done": true
    },
    {
