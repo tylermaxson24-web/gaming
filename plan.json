@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (Dec 13, 12:37 PM)",
+  "when": "Her numbers now (Dec 13, 12:38 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 29% magic find",
@@ -17,8 +17,12 @@
   ]
  },
  {
-  "when": "Sold log: 42 sold for 154,835 gold (newest first)",
+  "when": "Sold log: 43 sold for 157,395 gold (newest first)",
   "items": [
+   {
+    "t": "12:37 PM  SOLD Steel Crystal Sword of the Giant for 2,560 gold - it had: +55 to Attack Rating, +15 to Strength",
+    "done": true
+   },
    {
     "t": "12:36 PM  SOLD Composite Bow of Readiness for 1,438 gold - it had: +10% Increased Attack Speed",
     "done": true
@@ -174,15 +178,11 @@
    {
     "t": "10:32 AM  SOLD Bearded Axe of Evisceration for 1,995 gold - it had: +41 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "10:14 AM  SOLD Military Pick of Lightning for 842 gold - it had: Adds 1-16 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 14 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:37 PM  Cruel Executioner Sword (magic): best in the stash for: Zeal / Smite Paladin",
