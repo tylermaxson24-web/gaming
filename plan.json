@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 19 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:27 PM  Imp Dart Crossbow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:26 PM  Hailstone Rock Gothic Shield (rare): kept in the shared box",
     "done": false
