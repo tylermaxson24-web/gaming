@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 55 sold for 241,432 gold (newest first)",
+  "when": "Sold log: 56 sold for 243,638 gold (newest first)",
   "items": [
+   {
+    "t": "1:17 PM  SOLD Victorious Balanced Axe for 2,206 gold - it had: +2 to Mana after each Kill",
+    "done": true
+   },
    {
     "t": "1:14 PM  SOLD Tangerine Hunter's Bow of Carnage for 276 gold - it had: +11 to Maximum Damage, Lightning Resist +5%",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "11:22 AM  SOLD Consecrated War Sword for 2,186 gold - it had: +65% Damage to Undead, +62 to Attack Rating against Undead",
     "done": true
-   },
-   {
-    "t": "11:13 AM  SOLD Helm of the Jackal for 837 gold - it had: +2 to Life",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 22 items since the last full inventory, scored as they came in",
+  "when": "Just found: 23 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:16 PM  Viper Jack Scale Mail (rare): kept in the shared box",
