@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 87 items since the last full inventory, scored as they came in",
+  "when": "Just found: 90 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:03 PM  Gale Slippers Demonhide Boots (rare): kept in the shared box",
@@ -488,35 +488,35 @@
     "done": true
    },
    {
-    "t": "Keep Snake's Grand Charm of Greed",
+    "t": "Keep Small Charm of Vita",
     "done": true
    },
    {
-    "t": "Keep Snake's Grand Charm of Blight",
+    "t": "Keep Small Charm of Vita",
     "done": true
    },
    {
-    "t": "To the shared box: Small Charm of Life - weakest per bag cell - room for loot matters more",
-    "done": false
+    "t": "Keep Small Charm of Sustenance",
+    "done": true
    },
    {
-    "t": "To the shared box: Arcing Grand Charm of Vita - weakest per bag cell - room for loot matters more",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Small Charm of Sustenance - weakest per bag cell - room for loot matters more",
-    "done": false
+    "t": "Keep Arcing Grand Charm of Vita",
+    "done": true
    },
    {
     "t": "To the shared box: Jade Small Charm - weakest per bag cell - room for loot matters more",
     "done": false
    },
    {
-    "t": "To the shared box: Small Charm of Vita - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Small Charm of Life - weakest per bag cell - room for loot matters more",
     "done": false
    },
    {
-    "t": "To the shared box: Small Charm of Vita - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Snake's Grand Charm of Blight - weakest per bag cell - room for loot matters more",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Snake's Grand Charm of Greed - weakest per bag cell - room for loot matters more",
     "done": false
    }
   ]
