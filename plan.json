@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 90 sold for 376,836 gold (newest first)",
+  "when": "Sold log: 92 sold for 382,363 gold (newest first)",
   "items": [
+   {
+    "t": "4:37 PM  SOLD Bone Shield of Frost Shield for 2,448 gold - it had: 5% Chance to cast level 3 Frost Nova when struck",
+    "done": true
+   },
+   {
+    "t": "4:36 PM  SOLD Long War Bow of the Sun for 3,079 gold - it had: 5% Bonus to Attack Rating, +5 to Light Radius",
+    "done": true
+   },
    {
     "t": "4:24 PM  SOLD Balanced Axe of the Lamprey for 2,430 gold - it had: 8% Life stolen per hit",
     "done": true
@@ -174,20 +182,20 @@
    {
     "t": "1:19 PM  SOLD Double Axe of the Wraith for 2,043 gold - it had: 7% Mana stolen per hit",
     "done": true
-   },
-   {
-    "t": "1:18 PM  SOLD Grinding Kris of the Giant for 1,765 gold - it had: +64 to Maximum Damage (Based on Character Level), +10 to Strength",
-    "done": true
-   },
-   {
-    "t": "1:17 PM  SOLD Victorious Balanced Axe for 2,206 gold - it had: +2 to Mana after each Kill",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:37 PM  Brimstone Spike Short Spear (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:37 PM  Aldur's Rhythm Jagged Star (set): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:24 PM  M'avina's Icy Clutch Battle Gauntlets (set): kept in the shared box",
     "done": false
