@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 2:59 PM)",
+  "when": "Her numbers now (read by her own check at 3:12 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,14 +15,22 @@
     "done": true
    },
    {
-    "t": "Vital signs at 2:59 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 3:12 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 77 sold for 308,446 gold (newest first)",
+  "when": "Sold log: 79 sold for 314,089 gold (newest first)",
   "items": [
+   {
+    "t": "3:13 PM  SOLD Consecrated Partizan for 4,807 gold - it had: +51% Damage to Undead, +26 to Attack Rating against Undead",
+    "done": true
+   },
+   {
+    "t": "3:13 PM  SOLD Tangerine Giant Sword for 836 gold - it had: Lightning Resist +6%",
+    "done": true
+   },
    {
     "t": "3:10 PM  SOLD Beryl Cudgel of the Locust for 1,222 gold - it had: 7% Life stolen per hit, Poison Resist +5%, +50% Damage to Undead",
     "done": true
@@ -174,20 +182,16 @@
    {
     "t": "12:47 PM  SOLD Massive Martel de Fer of Maiming for 10,690 gold - it had: +57% Enhanced Damage, +3 to Maximum Damage, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "12:39 PM  SOLD Grinding Executioner Sword of the Wraith for 24,585 gold - it had: +64 to Maximum Damage (Based on Characte",
-    "done": true
-   },
-   {
-    "t": "12:37 PM  SOLD Steel Crystal Sword of the Giant for 2,560 gold - it had: +55 to Attack Rating, +15 to Strength",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 11 items since the last full inventory, scored as they came in",
+  "when": "Just found: 13 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:13 PM  Ghoul Gyre Smoked Sphere (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:00 PM  Wraith Carapace Sharktooth Armor (rare): kept in the shared box",
     "done": false
