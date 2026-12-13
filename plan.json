@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 1:26 PM)",
+  "when": "Her numbers now (read by her own check at 1:43 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 82, lightning 75 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 82, lightning 75 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 1:26 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 1:43 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 66 sold for 270,820 gold (newest first)",
+  "when": "Sold log: 67 sold for 273,815 gold (newest first)",
   "items": [
+   {
+    "t": "1:44 PM  SOLD Brutal Brandistock of the Lamprey for 2,995 gold - it had: +42% Enhanced Damage, 9% Life stolen per hit",
+    "done": true
+   },
    {
     "t": "1:41 PM  SOLD Merciless Claymore of Quality for 1,294 gold - it had: +85% Enhanced Damage, +2 to Maximum Damage",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "12:06 PM  SOLD Ocher Kite Shield for 1,314 gold - it had: Lightning Resist +11%",
     "done": true
-   },
-   {
-    "t": "12:05 PM  SOLD Short Battle Bow of Gore for 615 gold - it had: +9 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 17 items since the last full inventory, scored as they came in",
+  "when": "Just found: 19 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:41 PM  Raven Edge War Axe (rare): kept in the shared box",
@@ -198,6 +198,10 @@
    },
    {
     "t": "1:29 PM  Cleglaw's Tooth Long Sword (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:44 PM  Duskdeep Full Helm (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -489,7 +493,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x5, Emerald x4, Flawed Emerald x6, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x6, Emerald x4, Flawed Emerald x6, Flawed Ruby x4, Flawed Sapphire x5, Flawed Topaz x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
