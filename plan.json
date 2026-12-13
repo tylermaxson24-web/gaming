@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 69 sold for 284,158 gold (newest first)",
+  "when": "Sold log: 70 sold for 286,608 gold (newest first)",
   "items": [
+   {
+    "t": "1:56 PM  SOLD Master's Battle Axe for 2,450 gold - it had: +150% Enhanced Damage, +200 to Attack Rating",
+    "done": true
+   },
    {
     "t": "1:49 PM  SOLD Savage Short Battle Bow for 688 gold - it had: +80% Enhanced Damage",
     "done": true
@@ -178,9 +182,18 @@
    {
     "t": "12:13 PM  SOLD Ancient Sword of Blight for 8,634 gold - it had: +7 poison damage over 3 seconds",
     "done": true
+   }
+  ]
+ },
+ {
+  "when": "Just found: 2 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "1:56 PM  Bone Scratch Claws (rare): kept in the shared box",
+    "done": false
    },
    {
-    "t": "12:09 PM  KEPT Slayer's Mace (skill bonus) - +1 to Barbarian Skill Levels, +50% Damage to Undead",
+    "t": "1:55 PM  Guillaume's Face Winged Helm (set): best in the stash for: Zeal / Smite Paladin, Whirlwind / Frenzy Barbarian, Shapeshift Druid",
     "done": false
    }
   ]
@@ -293,7 +306,7 @@
     "done": true
    },
    {
-    "t": "Swap his helm: Undead Crown Crown for Hwanin's Splendor Grand Crown",
+    "t": "Swap his helm: Undead Crown Crown for Guillaume's Face Winged Helm",
     "done": false
    },
    {
@@ -317,10 +330,6 @@
     "done": false
    },
    {
-    "t": "Hunt for him: Guillaume's Face (Winged Helm): +120% Enhanced Defense, +30% Faster Hit Recovery, 35% Crushing Blow, 15% Deadly Strike, +15 Strength",
-    "done": false
-   },
-   {
     "t": "Hunt for him: Crown of Ages (Corona): +30% Faster Hit Recovery, All Resistances +20-30, +1 All Skills, +100-150 Defense, Damage Reduced by 10-15%, +",
     "done": false
    },
@@ -331,6 +340,10 @@
    {
     "t": "Hunt for him: Rockstopper (Sallet): Lightning Resist +20-40%, Damage Reduced by 10%, +30% Faster Hit Recovery, +160-220% Enhanced Defense, Fire Re",
     "done": false
+   },
+   {
+    "t": "Hunt for him: Vampiregaze (Grim Helm): 6-8% Mana Stolen per Hit, 6-8% Life Stolen per Hit, Damage Reduced by 15-20%, Magic Damage Reduced by 10-15, +",
+    "done": false
    }
   ]
  },
@@ -338,23 +351,23 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (217 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (217 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); armor Hawkmail Scale Mail (cannot be frozen); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Shapeshift Druid: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
-    "t": "Zeal / Smite Paladin: weapon Cruel Executioner Sword (240 avg weapon damage, 279% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Zeal / Smite Paladin: weapon Cruel Executioner Sword (240 avg weapon damage, 279% damage); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); helm Guillaume's Face Winged Helm (35% crushing blow, 15% deadly strike, 30% hit recovery); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
