@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 76 sold for 325,718 gold (newest first)",
+  "when": "Sold log: 74 sold for 317,243 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 37 items since the last full inventory, scored as they came in",
+  "when": "Just found: 39 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:44 PM  Shadow Stinger Long War Bow (rare): kept in the shared box",
@@ -242,6 +242,10 @@
    },
    {
     "t": "6:18 PM  Beast Needle Shadow Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:48 PM  Death's Touch War Sword (set): kept in the shared box",
     "done": false
    },
    {
@@ -582,15 +586,15 @@
     "done": false
    },
    {
+    "t": "Death's Disguise 2/3 - missing Death's Hand",
+    "done": false
+   },
+   {
     "t": "Iratha's Finery 2/4 - missing Iratha's Cuff, Iratha's Coil",
     "done": false
    },
    {
     "t": "Isenhart's Armory 2/4 - missing Isenhart's Parry, Isenhart's Horns",
-    "done": false
-   },
-   {
-    "t": "Vidala's Rig 2/4 - missing Vidala's Ambush, Vidala's Snare",
     "done": false
    }
   ]
