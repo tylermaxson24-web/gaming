@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:24 PM)",
+  "when": "Her numbers now (read by her own check at 10:26 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:24 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:26 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 42 items since the last full inventory, scored as they came in",
+  "when": "Just found: 47 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:26 PM  Death Bludgeon Thunder Maul (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:26 PM  Hailstone Loom Long Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:26 PM  Dread Fist Scissors Katar (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:24 PM  Imp Aegis Aerin Shield (rare): kept in the shared box",
     "done": false
@@ -274,18 +286,6 @@
    },
    {
     "t": "10:07 PM  Corpse Bite Thresher (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:07 PM  Demon Quill Large Siege Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:07 PM  Spirit Rock Large Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:14 PM  Hwanin's Justice Bill (set): kept in the shared box",
     "done": false
    }
   ]
