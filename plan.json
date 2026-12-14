@@ -1,13 +1,13 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:14 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:17 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
     "done": false
    },
    {
-    "t": "magic find 65 (was 105)",
+    "t": "magic find 89 (was 105)",
     "done": false
    },
    {
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:14 PM)",
+  "when": "Her numbers now (Dec 14, 4:18 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -199,8 +199,12 @@
   ]
  },
  {
-  "when": "Just found: 49 items since the last full inventory, scored as they came in",
+  "when": "Just found: 53 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:16 PM  Skull Gutter Bone Knife (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:13 PM  Wraith Scratch Lochaber Axe (rare): kept in the shared box",
     "done": false
@@ -296,10 +300,6 @@
    {
     "t": "3:54 PM  Skystrike Edge Bow (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:51 PM  Venom Ward Breast Plate (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, fire +14, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, light +10, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, poison -10, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
