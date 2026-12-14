@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:56 AM)",
+  "when": "Her numbers now (read by her own check at 6:58 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:56 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:58 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 50 items since the last full inventory, scored as they came in",
+  "when": "Just found: 55 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:58 AM  Stone Mangler Flail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:58 AM  Stone Branch Long Battle Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:58 AM  Soul Cowl Full Helm (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:57 AM  Shadow Wrap Cuirass (rare): kept in the shared box",
     "done": false
@@ -273,16 +285,8 @@
     "done": false
    },
    {
-    "t": "6:52 AM  Suicide Branch Burnt Wand (unique): best in the stash for: Summon Necromancer, Bone Necromancer",
+    "t": "6:58 AM  Sander's Taboo Heavy Gloves (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:46 AM  Goldwrap Heavy Belt (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:29 AM  Frostburn Gauntlets (unique): an upgrade for her - in her best outfit",
-    "done": true
    }
   ]
  },
@@ -290,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    }
   ]
