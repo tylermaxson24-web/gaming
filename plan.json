@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 130 sold for 537,584 gold (newest first)",
+  "when": "Sold log: 131 sold for 558,487 gold (newest first)",
   "items": [
+   {
+    "t": "6:50 AM  SOLD Light Plate of the Sentinel for 20,903 gold - it had: Magic Damage Reduced by 2",
+    "done": true
+   },
+   {
+    "t": "6:50 AM  KEPT Ocher Chaos Armor of Amicae (priced 30,000 or more) - Lightning Resist +18%, Damage Reduced by 15",
+    "done": false
+   },
    {
     "t": "6:49 AM  SOLD Bronze Double Axe for 490 gold - it had: +11 to Attack Rating",
     "done": true
@@ -174,19 +182,11 @@
    {
     "t": "12:46 AM  SOLD Pilum of the Ox for 464 gold - it had: +8 to Strength",
     "done": true
-   },
-   {
-    "t": "12:45 AM  SOLD Grim Scythe of Frost for 12,670 gold - it had: Adds 1-2 cold damage",
-    "done": true
-   },
-   {
-    "t": "12:45 AM  KEPT Lion Branded Claymore (skill bonus) - +1 to Combat Skills (Paladin Only)",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 31 items since the last full inventory, scored as they came in",
+  "when": "Just found: 33 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:46 AM  Skull Casque Skull Cap (rare): kept in the shared box",
