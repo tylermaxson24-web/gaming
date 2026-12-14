@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:46 AM)",
+  "when": "Her numbers now (Dec 14, 9:48 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 172 sold for 766,661 gold (newest first)",
+  "when": "Sold log: 173 sold for 767,636 gold (newest first)",
   "items": [
+   {
+    "t": "9:47 AM  SOLD Iron Cleaver for 975 gold - it had: +29 to Attack Rating",
+    "done": true
+   },
    {
     "t": "9:45 AM  SOLD Sallet of Light for 10,142 gold - it had: +15 to Attack Rating, +1 to Light Radius",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "7:29 AM  SOLD Arcadian Brandistock of Performance for 1,378 gold - it had: +11 to Minimum Damage, +47% Damage to Demons, +8",
     "done": true
-   },
-   {
-    "t": "7:29 AM  SOLD Fiery Bec-de-Corbin of Excellence for 6,875 gold - it had: +5 to Minimum Damage, Adds 22-34 fire damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 19 items since the last full inventory, scored as they came in",
+  "when": "Just found: 22 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:47 AM  Skull Hand Gauntlets (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:47 AM  Bitter Star Grand Scepter (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:45 AM  Storm Edge Large Axe (rare): kept in the shared box",
     "done": false
@@ -271,11 +279,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    }
   ]
