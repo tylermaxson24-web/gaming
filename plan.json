@@ -1,9 +1,9 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:07 AM)",
+  "when": "Her numbers now (read by her own check at 7:12 AM)",
   "items": [
    {
-    "t": "+5 to all skills, 90% faster cast, 83% magic find",
+    "t": "+5 to all skills, 80% faster cast, 96% magic find",
     "done": true
    },
    {
@@ -11,11 +11,11 @@
     "done": true
    },
    {
-    "t": "Life 1042, mana 367, about 15 mana back per second",
+    "t": "Life 1003, mana 324, about 14 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 7:07 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:12 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,115 +186,14 @@
   ]
  },
  {
-  "when": "Just found: 84 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "7:09 AM  Loath Grinder Grand Scepter (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:09 AM  Pain Fang Mancatcher (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:09 AM  Soul Visage Hunter's Guise (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:06 AM  Fiend Saw Hydra Edge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:06 AM  Plague Song Throwing Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:05 AM  Bitter Bite Balanced Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:05 AM  Rune Flight Short War Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:04 AM  Imp Spire Long Staff (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:03 AM  Bramble Bolt Light Crossbow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:03 AM  Storm Cleaver War Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:03 AM  Corpse Bite Thresher (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:02 AM  Hailstone Hide Chain Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:02 AM  Demon Hew Feral Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:01 AM  Bitter Scratch Hatchet Hands (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:01 AM  Beast Bite Scissors Katar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:01 AM  Soul Impaler Balanced Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:00 AM  Brimstone Lance Maiden Pike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:00 AM  Fiend Blazer Chain Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:58 AM  Stone Mangler Flail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:58 AM  Stone Branch Long Battle Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:58 AM  Soul Cowl Full Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:57 AM  Shadow Wrap Cuirass (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:57 AM  Cruel Razor Tabar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:57 AM  Shadow Touch Heavy Gloves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:55 AM  Blood Sever Double Axe (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, cold -30, fcr -20, mf +31",
+    "done": false
+   },
+   {
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -13",
     "done": false
    }
   ]
@@ -303,7 +202,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +11.0% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +10.0% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -357,35 +256,35 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +19.4% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +14.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +8.1% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +5.5% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +5.8% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +5.1% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.9% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Frostburn (unique, Gauntlets): +4.7% better. +30 Defense, +5% Enhanced Damage, +40% Maximum Mana, +10-20% Enhanced Defense Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +3.5% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +4.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +2.9% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.3% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Eye of Etlich (unique, Amulet): +2.8% better. +10-40 Defense vs. Missile, +1-5 Light Radius, +1 All Skills, 3-7% Life Stolen per Hit Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +2.6% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Highlord's Wrath (unique, Amulet): +2.8% better. Lightning Resist +35%, +20% Attack Speed, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +1.1% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -479,19 +378,19 @@
     "done": false
    },
    {
-    "t": "Summon Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
-    "t": "Bone Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
-    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); weapon Spectral Shard Blade (50% cast, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
     "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
+    "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
+    "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
+    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    }
   ]
@@ -524,16 +423,12 @@
     "done": true
    },
    {
-    "t": "Keep Small Charm of Sustenance",
-    "done": true
-   },
-   {
     "t": "Keep Serpent's Small Charm",
     "done": true
    },
    {
-    "t": "To the shared box: Arcing Grand Charm of Vita - weakest per bag cell - room for loot matters more",
-    "done": false
+    "t": "Keep Small Charm of Sustenance",
+    "done": true
    }
   ]
  },
