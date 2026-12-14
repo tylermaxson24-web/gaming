@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:18 AM)",
+  "when": "Her numbers now (Dec 14, 10:20 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -195,7 +195,7 @@
   ]
  },
  {
-  "when": "Just found: 60 items since the last full inventory, scored as they came in",
+  "when": "Just found: 61 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "10:16 AM  Pain Splitter Hatchet (rare): kept in the shared box",
@@ -303,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, cold -1, fire -14, life +6, mf +15, light +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, poison -14, life +6, cold -1, light +15, mf +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, mana +24, str +1, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, fcr +10, str +1, mana +24, mf -19",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, cold +3, fire -2, str +10, light -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, poison -2, cold +3, light -2, str +10",
     "done": false
    }
   ]
