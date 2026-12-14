@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:39 AM)",
+  "when": "Her numbers now (Dec 14, 10:41 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -32,6 +32,10 @@
  {
   "when": "Sold log: 188 sold for 813,729 gold (newest first)",
   "items": [
+   {
+    "t": "10:40 AM  KEPT Artisan's Yari of Shock (3 or more sockets) - Adds 1-6 lightning damage, Socketed (3)",
+    "done": false
+   },
    {
     "t": "10:39 AM  SOLD Artisan's Field Plate of the Tiger for 17,824 gold - it had: +26 to Life, Socketed (2)",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "8:39 AM  SOLD Siege Crossbow of Venom for 17,077 gold - it had: +21 poison damage over 4 seconds",
     "done": true
-   },
-   {
-    "t": "8:34 AM  SOLD Basinet of Remedy for 17,024 gold - it had: Poison Length Reduced by 25%",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 35 items since the last full inventory, scored as they came in",
+  "when": "Just found: 39 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:40 AM  Cruel Horn Hunter's Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:40 AM  Grim Flange Splint Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:39 AM  Armageddon Brow Antlers (rare): kept in the shared box",
     "done": false
@@ -286,15 +294,7 @@
     "done": false
    },
    {
-    "t": "10:36 AM  Guardian Naga Naga (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:34 AM  Gleamscythe Falchion (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:25 AM  Heavenly Garb Light Plate (unique): kept in the shared box",
+    "t": "10:40 AM  Blackbog's Sharp Cinquedeas (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    }
   ]
