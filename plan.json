@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:56 PM)",
+  "when": "Her numbers now (read by her own check at 9:59 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 9:56 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 9:59 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 87 items since the last full inventory, scored as they came in",
+  "when": "Just found: 91 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:00 PM  Storm Jack Ornate Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:00 PM  Imp Sever Sabre (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:00 PM  Bone Scratch Scissors Quhab (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:58 PM  Death Dart Gorgon Crossbow (rare): kept in the shared box",
     "done": false
@@ -275,18 +287,6 @@
    {
     "t": "9:29 PM  Dire Bolt Pilum (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:29 PM  Bramble Stinger Spetum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:27 PM  Skull Bar Flail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:26 PM  Storm Splitter Devil Star (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -17, mana +43",
     "done": false
    }
   ]
