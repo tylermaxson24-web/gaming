@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 68 items since the last full inventory, scored as they came in",
+  "when": "Just found: 69 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:09 PM  Demon Song Bill (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:07 PM  Imp Visor Horned Helm (rare): kept in the shared box",
     "done": false
@@ -274,10 +278,6 @@
    },
    {
     "t": "6:19 PM  Death Pale Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:18 PM  Beast Needle Shadow Bow (rare): kept in the shared box",
     "done": false
    }
   ]
