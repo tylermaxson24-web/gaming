@@ -1,15 +1,19 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:31 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:38 AM)",
   "items": [
    {
     "t": "mercenary dead, revive 50000 not affordable",
+    "done": false
+   },
+   {
+    "t": "belt has 0 healing potions",
     "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:35 AM)",
+  "when": "Her numbers now (Dec 14, 8:38 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -263,11 +267,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, fcr -20, mf +31, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, cold -30, mf +31, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
     "done": false
    }
   ]
