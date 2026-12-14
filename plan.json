@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:01 AM)",
+  "when": "Her numbers now (Dec 14, 12:03 AM)",
   "items": [
    {
     "t": "+3 to all skills, 70% faster cast, 116% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:01 AM  Eagle Cudgel Cudgel (rare): kept in the shared box",
@@ -211,7 +211,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: light -5, mana +38, mf -10, cold -5, fire -5, poison +33",
+    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: mana +38, light -5, fire -5, cold -5, mf -10, poison +33",
     "done": false
    }
   ]
