@@ -186,103 +186,10 @@
   ]
  },
  {
-  "when": "Just found: 44 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "9:33 PM  Raven Hood Horned Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:33 PM  Carrion Scythe Thresher (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:31 PM  Soul Bite Battle Dart (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:31 PM  Glyph Thirst Mithril Point (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:29 PM  Dire Bolt Pilum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:29 PM  Bramble Stinger Spetum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:27 PM  Skull Bar Flail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:26 PM  Storm Splitter Devil Star (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:26 PM  Shadow Sever Giant Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:26 PM  Stone Horn Blade Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:21 PM  Armageddon Crest Bone Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:11 PM  Wraith Goad Bec-de-Corbin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:09 PM  Wraith Thirst Grim Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:09 PM  Cruel Quill Blade Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:06 PM  Shadow Mangler Martel de Fer (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:31 PM  Sigon's Sabot Greaves (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:29 PM  Vidala's Fetlock Light Plated Boots (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:26 PM  Sigon's Wrap Plated Belt (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:09 PM  Sigon's Guard Tower Shield (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:03 PM  Trang-Oul's Claws Heavy Bracers (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "9:08 PM  Bladebone Double Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:04 PM  Razorswitch Jo Staff (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -17",
     "done": false
    }
   ]
@@ -459,19 +366,11 @@
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Shadow Mark Amulet (+2 skills, all resists +11); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Fire Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Shadow Mark Amulet (+2 skills, all resists +11); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Gaean Amulet (+3 skills); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
-    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Bone Talisman Amulet (+2 skills, 11% magic find, resists up to +25); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
-    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Lightning Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Bone Talisman Amulet (+2 skills, 11% magic find, resists up to +25); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
@@ -483,11 +382,19 @@
     "done": false
    },
    {
+    "t": "Blizzard Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "done": false
+   },
+   {
     "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
     "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "done": false
+   },
+   {
+    "t": "Wind Druid: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Gaean Amulet (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    }
   ]
@@ -529,7 +436,7 @@
   "when": "Cube recipes (permanent, the owner decides)",
   "items": [
    {
-    "t": "Sockets in a plain shield - she owns 1 plain Monarch: 1 to 4 sockets at random - on a Monarch about a 1 in 2 chance of the 4 that Spirit needs Missing: Perfect Ruby.",
+    "t": "Sockets in a plain shield - she owns 0 plain Monarchs: 1 to 4 sockets at random - on a Monarch about a 1 in 2 chance of the 4 that Spirit needs Missing: Perfect Ruby.",
     "done": false
    },
    {
