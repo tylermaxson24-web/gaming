@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:19 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 11:22 AM)",
   "items": [
    {
     "t": "a worn piece is at 6% durability",
@@ -13,11 +13,15 @@
    {
     "t": "magic find 72 (was 105)",
     "done": false
+   },
+   {
+    "t": "mercenary dead, revive 50000 not affordable",
+    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:21 AM)",
+  "when": "Her numbers now (Dec 14, 11:22 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 72% magic find",
@@ -34,8 +38,12 @@
   ]
  },
  {
-  "when": "Sold log: 198 sold for 879,382 gold (newest first)",
+  "when": "Sold log: 199 sold for 880,836 gold (newest first)",
   "items": [
+   {
+    "t": "11:21 AM  SOLD Pike of the Ox for 1,454 gold - it had: +7 to Strength",
+    "done": true
+   },
    {
     "t": "11:19 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Voulge of the Leech (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 4% Life stolen per hit",
     "done": false
@@ -191,16 +199,20 @@
    {
     "t": "9:05 AM  SOLD Jagged War Hammer of Slaughter for 1,598 gold - it had: +18% Enhanced Damage, +18 to Maximum Damage, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "9:05 AM  KEPT Strong Light Plate of Life (ethereal) - +36% Enhanced Defense, Damage Reduced by 5, Ethereal (Cannot be Repaired)",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 21 items since the last full inventory, scored as they came in",
+  "when": "Just found: 26 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:21 AM  Raven Rock Cantor Trophy (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:21 AM  Carrion Bludgeon Grave Wand (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:19 AM  Beast Hood Skull Cap (rare): kept in the shared box",
     "done": false
@@ -251,19 +263,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: poison +5, fire +5, light +5, cold +5, mf +33, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: fire +5, cold +5, light +5, skills -2, mf +33, poison +5",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +10, fire +10, cold +10, mf +24, light +10, skills +1, fcr +30",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, poison +10, fcr +30, cold +10, light +10, skills +1, mf +24",
     "done": false
    }
   ]
