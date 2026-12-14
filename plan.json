@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:35 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:38 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:37 PM)",
+  "when": "Her numbers now (Dec 14, 4:38 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 241 sold for 1,196,289 gold (newest first)",
+  "when": "Sold log: 242 sold for 1,197,772 gold (newest first)",
   "items": [
+   {
+    "t": "4:37 PM  SOLD Platinum Military Axe for 1,483 gold - it had: +120 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "4:37 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Halberd of Quickness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +40% Increased Attack Speed",
+    "done": false
+   },
    {
     "t": "4:36 PM  SOLD Field Plate of the Tiger for 18,111 gold - it had: +28 to Life",
     "done": true
@@ -187,19 +195,11 @@
    {
     "t": "1:30 PM  SOLD Soldier's Axe for 477 gold - it had: +44% Enhanced Damage, +73 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "1:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Ferocious Mace (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +137% Enhanced Damage, +50% Damage to Undead",
-    "done": false
-   },
-   {
-    "t": "1:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Cruel War Javelin of Excellence (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +210% Enhanced Damage, +8 to Minim",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "when": "Just found: 2 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "Nothing set, unique or rare among them yet",
@@ -211,19 +211,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fcr -20, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, fire +14, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, light +10, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
