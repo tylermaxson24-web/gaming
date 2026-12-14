@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:06 AM)",
+  "when": "Her numbers now (read by her own check at 6:15 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -11,11 +11,11 @@
     "done": true
    },
    {
-    "t": "Life 1007, mana 513, about 21 mana back per second",
+    "t": "Life 1007, mana 525, about 22 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 6:06 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:15 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,111 +186,6 @@
   ]
  },
  {
-  "when": "Just found: 111 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "6:08 AM  Bramble Scythe War Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:06 AM  Glyph Harp Pellet Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:06 AM  Imp Rend Flying Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:05 AM  Loath Quill Stiletto (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:05 AM  Bitter Thirst Tomahawk (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:04 AM  Rune Stake Hyperion Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:04 AM  Spirit Hold Vambraces (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:03 AM  Stone Edge Gothic Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:02 AM  Raven Mangler Flying Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:02 AM  Plague Barb Scissors Quhab (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:02 AM  Soul Prod Bec-de-Corbin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:59 AM  Soul Bolt Matriarchal Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:59 AM  Skull Crusher Cudgel (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:58 AM  Hailstone Spike Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:55 AM  Wraith Bludgeon Mace (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:55 AM  Blood Wrap Embossed Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:54 AM  Beast Jack Ghost Armor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:54 AM  Dread Barb Dimensional Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:53 AM  Carrion Hide Diamond Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:50 AM  Stone Stinger Rondel (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:50 AM  Bitter Razor Poignard (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:48 AM  Blood Razor Ettin Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:48 AM  Spirit Shield Grim Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:48 AM  Armageddon Stinger Dimensional Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:46 AM  Raven Mangler Naga (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
@@ -303,7 +198,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +2.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +2.4% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -357,19 +252,19 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +14.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +14.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +5.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +5.6% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +5.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +5.3% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.1% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.0% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -518,6 +413,18 @@
    {
     "t": "Keep Arcing Grand Charm of Vita",
     "done": true
+   },
+   {
+    "t": "To the shared box: Bronze Small Charm - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Static Large Charm of Balance - weakest per bag cell - room for loot matters more",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Snake's Small Charm of Strength - weakest per bag cell - room for loot matters more",
+    "done": false
    }
   ]
  },
