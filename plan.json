@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:52 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:58 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:53 PM)",
+  "when": "Her numbers now (Dec 14, 1:59 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -199,127 +199,22 @@
   ]
  },
  {
-  "when": "Just found: 67 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "1:53 PM  Storm Bite Scissors Katar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:53 PM  Skull Gutter Long Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:53 PM  Bitter Fletch Diamond Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:51 PM  Wraith Dart Composite Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:51 PM  Imp Shell Plate Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:51 PM  Hailstone Ward Spiked Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:51 PM  Havoc Bite Falchion (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:49 PM  Blood Stinger Pellet Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:45 PM  Skull Gutter Cutlass (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:40 PM  Ghoul Mar Scimitar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:40 PM  Blood Impaler Great Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:40 PM  Stone Clasp Demonhide Sash (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:40 PM  Storm Cord Light Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:34 PM  Cruel Impaler Highland Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:30 PM  Eagle Bar Hyperion Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:28 PM  Imp Hew Balanced Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:28 PM  Bone Clutches Light Gauntlets (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:28 PM  Storm Cleaver Tomahawk (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:27 PM  Demon Aegis Overseer Skull (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:23 PM  Storm Scarab Amulet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:23 PM  Glyph Fist Scissors Katar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:21 PM  Rune Cleaver Falchion (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:21 PM  Beast Flange Breast Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:19 PM  Hailstone Gutter Crystal Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:18 PM  Fiend Wrap Breast Plate (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fire +14, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, light +10, fire -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, cold +8, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
@@ -443,7 +338,7 @@
     "done": true
    },
    {
-    "t": "Swap his helm: Undead Crown Crown for Tal Rasha's Horadric Crest Death Mask",
+    "t": "Swap his helm: Undead Crown Crown for Hwanin's Splendor Grand Crown",
     "done": false
    },
    {
@@ -488,23 +383,23 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Zeal / Smite Paladin: weapon Ethereal Edge Silver-edged Axe (341 avg weapon damage, 165% damage, 25% attack speed); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Zeal / Smite Paladin: weapon Ethereal Edge Silver-edged Axe (341 avg weapon damage, 165% damage, 25% attack speed); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
@@ -524,7 +419,7 @@
     "done": false
    },
    {
-    "t": "Summon Necromancer: weapon Carin Shard Petrified Wand (+3 skills, 108 life, 30% hit recovery, 10% cast); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Summon Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
@@ -616,7 +511,7 @@
   ]
  },
  {
-  "when": "Sets: 29 started, all 32 known",
+  "when": "Sets: 28 started, all 32 known",
   "items": [
    {
     "t": "Sigon's Complete Steel 6/6 - complete",
