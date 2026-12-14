@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:30 PM)",
+  "when": "Her numbers now (Dec 14, 1:31 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -30,8 +30,24 @@
   ]
  },
  {
-  "when": "Sold log: 217 sold for 1,021,562 gold (newest first)",
+  "when": "Sold log: 219 sold for 1,022,774 gold (newest first)",
   "items": [
+   {
+    "t": "1:30 PM  SOLD Cudgel of Firebolts for 735 gold - it had: 5% Chance to cast level 3 Fire Bolt on attack, +50% Damage to Undead",
+    "done": true
+   },
+   {
+    "t": "1:30 PM  SOLD Soldier's Axe for 477 gold - it had: +44% Enhanced Damage, +73 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "1:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Ferocious Mace (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +137% Enhanced Damage, +50% Damage to Undead",
+    "done": false
+   },
+   {
+    "t": "1:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Cruel War Javelin of Excellence (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +210% Enhanced Damage, +8 to Minim",
+    "done": false
+   },
    {
     "t": "1:27 PM  SOLD Wailing Balanced Knife for 1,073 gold - it had: Hit Causes Monster to Flee 100%",
     "done": true
@@ -175,28 +191,16 @@
    {
     "t": "10:44 AM  SOLD Cruel Bastard Sword of the Lamprey for 7,164 gold - it had: +274% Enhanced Damage, 8% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "10:43 AM  SOLD Knight's Great Axe for 2,087 gold - it had: +54% Enhanced Damage, +87 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "10:41 AM  SOLD Lochaber Axe of Carnage for 723 gold - it had: +12 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "10:40 AM  KEPT Artisan's Yari of Shock (3 or more sockets) - Adds 1-6 lightning damage, Socketed (3)",
-    "done": false
-   },
-   {
-    "t": "10:39 AM  SOLD Artisan's Field Plate of the Tiger for 17,824 gold - it had: +26 to Life, Socketed (2)",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 34 items since the last full inventory, scored as they came in",
+  "when": "Just found: 37 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:30 PM  Eagle Bar Hyperion Spear (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:28 PM  Imp Hew Balanced Axe (rare): kept in the shared box",
     "done": false
@@ -299,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, cold -5, mf +8, fire +14",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, poison -10, light +10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, cold +8, light +10, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    }
   ]
