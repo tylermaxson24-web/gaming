@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:09 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:11 AM)",
   "items": [
    {
     "t": "magic find 83 (was 116)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:10 AM)",
+  "when": "Her numbers now (Dec 14, 12:12 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 10 items since the last full inventory, scored as they came in",
+  "when": "Just found: 11 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:11 AM  Ghoul Wrap Templar Coat (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:10 AM  Brimstone Spike Broad Sword (rare): kept in the shared box",
     "done": false
