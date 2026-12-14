@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:32 AM)",
+  "when": "Her numbers now (Dec 14, 8:33 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 153 sold for 639,141 gold (newest first)",
+  "when": "Sold log: 154 sold for 644,621 gold (newest first)",
   "items": [
+   {
+    "t": "8:33 AM  SOLD Savage Dacian Falx of the Ox for 5,480 gold - it had: +67% Enhanced Damage, +7 to Strength",
+    "done": true
+   },
    {
     "t": "8:25 AM  SOLD Russet Crown of Sorcery for 4,884 gold - it had: +11 to Energy, Fire Resist +17%",
     "done": true
@@ -183,16 +187,20 @@
    {
     "t": "5:40 AM  SOLD Rune Bow of Blight for 10,695 gold - it had: +7 poison damage over 3 seconds",
     "done": true
-   },
-   {
-    "t": "5:37 AM  SOLD Stiletto of Performance for 3,471 gold - it had: +9 to Minimum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 16 items since the last full inventory, scored as they came in",
+  "when": "Just found: 19 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:33 AM  Storm Call War Scepter (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:33 AM  Imp Aegis Gargoyle Head (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:31 AM  Demon Hew Feral Axe (rare): kept in the shared box",
     "done": false
@@ -222,6 +230,10 @@
     "done": false
    },
    {
+    "t": "8:33 AM  Natalya's Totem Grim Helm (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "8:31 AM  Sigon's Wrap Plated Belt (set): kept in the shared box",
     "done": false
    },
@@ -247,11 +259,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, fcr -20, gold +200, mf +31",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, cold -30, fcr -20, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -13, dex +11",
     "done": false
    }
   ]
