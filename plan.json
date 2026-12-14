@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 103 sold for 416,024 gold (newest first)",
+  "when": "Sold log: 104 sold for 416,970 gold (newest first)",
   "items": [
+   {
+    "t": "1:04 AM  SOLD Cedar Bow of Worth for 946 gold - it had: +1 to Minimum Damage",
+    "done": true
+   },
    {
     "t": "1:02 AM  SOLD Brandistock of Strength for 674 gold - it had: +1 to Strength",
     "done": true
@@ -178,16 +182,20 @@
    {
     "t": "1:58 PM  SOLD Voulge of the Locust for 1,539 gold - it had: 7% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "1:57 PM  SOLD Fuscina of Pestilence for 9,074 gold - it had: +50 poison damage over 5 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 109 items since the last full inventory, scored as they came in",
+  "when": "Just found: 111 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:04 AM  Stone Brogues Boots (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:04 AM  Dread Suit Boneweave (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:02 AM  Dread Sever Silver-edged Axe (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "12:32 AM  Cruel Mangler Flail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:31 AM  Skull Impaler Thresher (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:29 AM  Dread Fletch Short Siege Bow (rare): kept in the shared box",
     "done": false
    }
   ]
