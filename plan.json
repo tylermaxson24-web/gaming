@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 1:05 AM)",
+  "when": "Her numbers now (read by her own check at 5:12 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 1:05 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:12 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,106 +186,26 @@
   ]
  },
  {
-  "when": "Just found: 116 items since the last full inventory, scored as they came in",
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "1:06 AM  Raven Impaler Giant Sword (rare): kept in the shared box",
+    "t": "5:12 AM  Raven Skewer Throwing Spear (rare): kept in the shared box",
     "done": false
    },
    {
-    "t": "1:06 AM  Blood Song Blade Talons (rare): kept in the shared box",
+    "t": "5:12 AM  Ghoul Shroud Breast Plate (rare): kept in the shared box",
     "done": false
    },
    {
-    "t": "1:04 AM  Stone Brogues Boots (rare): kept in the shared box",
+    "t": "5:12 AM  Bramble Slippers War Boots (rare): kept in the shared box",
     "done": false
    },
    {
-    "t": "1:04 AM  Dread Suit Boneweave (rare): kept in the shared box",
+    "t": "5:12 AM  Eagle Prod Balrog Spear (rare): kept in the shared box",
     "done": false
    },
    {
-    "t": "1:02 AM  Dread Sever Silver-edged Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:59 AM  Shadow Eye Ring (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:59 AM  Plague Ward Gothic Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:57 AM  Skull Scythe Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:55 AM  Pain Brow Coronet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:54 AM  Stone Horn Bone Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:52 AM  Raven Pelt Splint Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:46 AM  Beast Shell Pavise (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:44 AM  Demon Edge Claymore (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:44 AM  Cruel Spur Chain Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:44 AM  Raven Wrap Chain Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:42 AM  Skull Horn Short Battle Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:41 AM  Hailstone Impaler Crystal Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:41 AM  Bitter Stinger Hydra Edge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:38 AM  Eagle Dart Pike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:38 AM  Wraith Suit Scale Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:38 AM  Gale Tower Bone Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:35 AM  Carrion Stinger Kris (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:35 AM  Gale Emblem Gargoyle Head (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:34 AM  Demon Barb Wrist Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:34 AM  Glyph Scratch Blade Talons (rare): kept in the shared box",
+    "t": "5:12 AM  Soulflay Claymore (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -303,7 +223,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +3.2% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +2.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
