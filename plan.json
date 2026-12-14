@@ -186,10 +186,27 @@
   ]
  },
  {
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "10:07 PM  Corpse Bite Thresher (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:07 PM  Demon Quill Large Siege Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:07 PM  Spirit Rock Large Shield (rare): kept in the shared box",
+    "done": false
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -17, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
