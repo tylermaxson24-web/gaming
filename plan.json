@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:27 PM)",
+  "when": "Her numbers now (read by her own check at 11:29 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 11:27 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:29 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 33 items since the last full inventory, scored as they came in",
+  "when": "Just found: 35 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:28 PM  Shadow Veil War Hat (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:26 PM  Grim Goad Lance (rare): kept in the shared box",
     "done": false
@@ -269,6 +273,10 @@
     "done": false
    },
    {
+    "t": "11:28 PM  Toothrow Sharktooth Armor (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "11:24 PM  The General's Tan Do Li Ga Flail (unique): kept in the shared box",
     "done": false
    },
@@ -286,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
     "done": false
    }
   ]
