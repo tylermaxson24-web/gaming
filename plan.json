@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 25 items since the last full inventory, scored as they came in",
+  "when": "Just found: 27 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:21 PM  Armageddon Crest Bone Helm (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:11 PM  Wraith Goad Bec-de-Corbin (rare): kept in the shared box",
     "done": false
@@ -226,7 +230,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -17, dex +11",
     "done": false
    }
   ]
@@ -473,7 +477,7 @@
   "when": "Cube recipes (permanent, the owner decides)",
   "items": [
    {
-    "t": "Sockets in a plain shield - she owns 0 plain Monarchs: 1 to 4 sockets at random - on a Monarch about a 1 in 2 chance of the 4 that Spirit needs Missing: Perfect Ruby.",
+    "t": "Sockets in a plain shield - she owns 1 plain Monarch: 1 to 4 sockets at random - on a Monarch about a 1 in 2 chance of the 4 that Spirit needs Missing: Perfect Ruby.",
     "done": false
    },
    {
