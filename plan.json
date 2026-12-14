@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:23 PM)",
+  "when": "Her numbers now (Dec 14, 4:25 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -199,8 +199,12 @@
   ]
  },
  {
-  "when": "Just found: 63 items since the last full inventory, scored as they came in",
+  "when": "Just found: 67 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:24 PM  Storm Crack Flail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:22 PM  Bramble Sever Axe (rare): kept in the shared box",
     "done": false
@@ -296,10 +300,6 @@
    {
     "t": "3:33 PM  Doom Scalpel Battle Dart (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:33 PM  Raven Shield Gargoyle Head (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, fire +14, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, cold +8, poison -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    }
   ]
@@ -426,11 +426,11 @@
     "done": false
    },
    {
-    "t": "Goldskin (unique, Full Plate Mail): +33.2% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +35.8% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +33.0% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Goldskin (unique, Full Plate Mail): +33.2% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
