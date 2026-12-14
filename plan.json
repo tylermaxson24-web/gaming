@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:01 AM)",
+  "when": "Her numbers now (Dec 14, 9:02 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 165 sold for 711,153 gold (newest first)",
+  "when": "Sold log: 166 sold for 711,498 gold (newest first)",
   "items": [
+   {
+    "t": "9:01 AM  SOLD Edge Bow of Craftmanship for 345 gold - it had: +1 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "8:59 AM  SOLD Iron Composite Bow for 502 gold - it had: +37 to Attack Rating",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "6:49 AM  SOLD Bronze Double Axe for 490 gold - it had: +11 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "6:43 AM  SOLD Spiked Shield of Health for 906 gold - it had: Damage Reduced by 1",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 40 items since the last full inventory, scored as they came in",
+  "when": "Just found: 42 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:01 AM  Grim Hold Demonhide Gloves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:01 AM  Shadow Pale Stygian Pike (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:00 AM  Wraith Song Reinforced Mace (rare): kept in the shared box",
     "done": false
@@ -288,14 +296,6 @@
    {
     "t": "8:23 AM  Arctic Horn Short War Bow (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "8:16 AM  Berserker's Hatchet Double Axe (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:59 AM  Razortail Sharkskin Belt (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, fcr -20, mf +31, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, gold +200, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
     "done": false
    }
   ]
