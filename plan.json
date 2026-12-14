@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 125 sold for 532,643 gold (newest first)",
+  "when": "Sold log: 126 sold for 534,413 gold (newest first)",
   "items": [
+   {
+    "t": "6:38 AM  SOLD Balanced Axe of Lightning for 1,770 gold - it had: Adds 1-9 lightning damage",
+    "done": true
+   },
    {
     "t": "6:37 AM  SOLD Glaive of Shock for 652 gold - it had: Adds 1-8 lightning damage",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "4:46 PM  KEPT Priest's Pavise of the Colossus (skill bonus) - +2 to Paladin Skill Levels, +45 to Life",
     "done": false
-   },
-   {
-    "t": "4:37 PM  SOLD Bone Shield of Frost Shield for 2,448 gold - it had: 5% Chance to cast level 3 Frost Nova when struck",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "when": "Just found: 14 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:39 AM  Dread Stinger Flamberge (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:29 AM  Eagle Scythe Claymore (rare): kept in the shared box",
     "done": false
