@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:43 AM)",
+  "when": "Her numbers now (read by her own check at 12:45 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:43 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:45 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 73 items since the last full inventory, scored as they came in",
+  "when": "Just found: 77 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:44 AM  Demon Edge Claymore (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:44 AM  Cruel Spur Chain Boots (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:44 AM  Raven Wrap Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:42 AM  Skull Horn Short Battle Bow (rare): kept in the shared box",
     "done": false
@@ -274,18 +286,6 @@
    },
    {
     "t": "12:26 AM  Fiend Stinger Reflex Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:25 AM  Death Skewer Stygian Pike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:25 AM  Skull Horn Wolf Head (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:23 AM  Hailstone Shell Breast Plate (rare): kept in the shared box",
     "done": false
    }
   ]
