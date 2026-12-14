@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:54 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:56 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:56 PM)",
+  "when": "Her numbers now (Dec 14, 12:58 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 210 sold for 966,887 gold (newest first)",
+  "when": "Sold log: 212 sold for 1,006,537 gold (newest first)",
   "items": [
+   {
+    "t": "12:57 PM  SOLD War Scythe of Blight for 4,650 gold - it had: +7 poison damage over 3 seconds",
+    "done": true
+   },
+   {
+    "t": "12:57 PM  SOLD Hydraskull of the Tiger for 35,000 gold - it had: +27 to Life",
+    "done": true
+   },
    {
     "t": "12:55 PM  SOLD Great Pilum of Might for 3,136 gold - it had: +5 to Strength",
     "done": true
@@ -187,20 +195,20 @@
    {
     "t": "10:11 AM  SOLD Pilum of Burning for 406 gold - it had: Adds 6-11 fire damage",
     "done": true
-   },
-   {
-    "t": "10:08 AM  SOLD Brutal Short Siege Bow for 2,173 gold - it had: +45% Enhanced Damage",
-    "done": true
-   },
-   {
-    "t": "10:06 AM  SOLD Bearded Axe of the Icicle for 4,569 gold - it had: Adds 1-4 cold damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:58 PM  Rune Prod Colossus Voulge (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:57 PM  Loath Scalpel Great Sword (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:55 PM  Ghoul Horn Ceremonial Bow (rare): kept in the shared box",
     "done": false
@@ -212,6 +220,18 @@
    {
     "t": "12:55 PM  Corpse Flange Scale Mail (rare): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "12:58 PM  Isenhart's Lightbrand Broad Sword (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:58 PM  Blacktongue Bastard Sword (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:57 PM  The Tannr Gorerod Pike (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -219,19 +239,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, fcr -20, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, fire -10, light +10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, fire -10, light +10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    }
   ]
