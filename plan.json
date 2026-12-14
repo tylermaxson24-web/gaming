@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:51 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:00 AM)",
   "items": [
    {
     "t": "skill bonus +3 (was +5)",
@@ -9,10 +9,10 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 13, 11:55 PM)",
+  "when": "Her numbers now (Dec 14, 12:00 AM)",
   "items": [
    {
-    "t": "+3 to all skills, 60% faster cast, 133% magic find",
+    "t": "+3 to all skills, 70% faster cast, 116% magic find",
     "done": true
    },
    {
@@ -20,7 +20,7 @@
     "done": true
    },
    {
-    "t": "Life 1007, mana 453, about 19 mana back per second",
+    "t": "Life 1007, mana 513, about 21 mana back per second",
     "done": true
    }
   ]
@@ -191,43 +191,10 @@
   ]
  },
  {
-  "when": "Just found: 6 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "11:55 PM  Dire Scratch Stiletto (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:55 PM  Dire Hew Espandon (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:55 PM  Skull Touch Ring (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:55 PM  Stone Song Great Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:55 PM  Rune Master Ettin Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:55 PM  Seraph's Hymn Amulet (unique): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, fcr +10, mana +43",
-    "done": false
-   },
-   {
-    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: cold -5, mf -10, light -5, poison +33, mana +38, fire -5",
+    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: mf -10, poison +33, light -5, cold -5, fire -5, mana +38",
     "done": false
    }
   ]
@@ -281,39 +248,19 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +16.0% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +11.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +7.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +3.3% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +7.2% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +2.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +4.7% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Saracen's Chance (unique, Amulet): +4.0% better. All Resistances +15-25, +12 Strength, +12 Dexterity, +12 Energy, +12 Vitality Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Metalgrid (unique, Amulet): +3.6% better. +300-350 Defense, All Resistances +25-35, +400-450 Attack Rating Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "The Stone of Jordan (unique, Ring): +3.0% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Telling of Beads (set piece, Amulet): +2.7% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +2.6% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +1.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -440,15 +387,15 @@
     "done": true
    },
    {
+    "t": "Keep Glowing Small Charm of Good Luck",
+    "done": true
+   },
+   {
     "t": "Keep Small Charm of Vita",
     "done": true
    },
    {
     "t": "Keep Serpent's Small Charm",
-    "done": true
-   },
-   {
-    "t": "Keep Glowing Small Charm of Good Luck",
     "done": true
    },
    {
