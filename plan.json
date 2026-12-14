@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 26 sold for 101,965 gold (newest first)",
+  "when": "Sold log: 25 sold for 92,891 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -142,15 +142,11 @@
    {
     "t": "1:58 PM  SOLD Voulge of the Locust for 1,539 gold - it had: 7% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "1:57 PM  SOLD Fuscina of Pestilence for 9,074 gold - it had: +50 poison damage over 5 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 20 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "9:11 PM  Wraith Goad Bec-de-Corbin (rare): kept in the shared box",
@@ -190,7 +186,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
     "done": false
    }
   ]
