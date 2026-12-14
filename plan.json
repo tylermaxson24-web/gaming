@@ -29,7 +29,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:39 AM)",
+  "when": "Her numbers now (Dec 14, 11:41 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 72% magic find",
@@ -46,8 +46,12 @@
   ]
  },
  {
-  "when": "Sold log: 200 sold for 884,560 gold (newest first)",
+  "when": "Sold log: 201 sold for 885,355 gold (newest first)",
   "items": [
+   {
+    "t": "11:40 AM  SOLD Static Broad Sword for 795 gold - it had: Adds 1-52 lightning damage",
+    "done": true
+   },
    {
     "t": "11:35 AM  KEPT Holy Embossed Plate (priced 30,000 or more) - +100% Enhanced Defense",
     "done": false
@@ -203,16 +207,20 @@
    {
     "t": "9:38 AM  SOLD Splint Mail of the Squid for 18,166 gold - it had: +74 to Life",
     "done": true
-   },
-   {
-    "t": "9:34 AM  SOLD Ferocious Great Sword of the Giant for 6,589 gold - it had: +138% Enhanced Damage, +14 to Strength",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 39 items since the last full inventory, scored as they came in",
+  "when": "Just found: 42 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:40 AM  Corpse Gyre Heavenly Stone (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:40 AM  Grim Dart Stag Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:25 AM  Corpse Saw Hydra Edge (rare): kept in the shared box",
     "done": false
@@ -303,19 +311,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: light +5, poison +5, fire +5, cold +5, mf +33, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: light +5, cold +5, mf +33, skills -2, poison +5, fire +5",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, mf +24, poison +10, fire +10, cold +10, fcr +30, skills +1",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, cold +10, fcr +30, poison +10, mf +24, skills +1, fire +10",
     "done": false
    }
   ]
