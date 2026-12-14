@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:22 AM)",
+  "when": "Her numbers now (read by her own check at 6:23 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:22 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:23 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 21 items since the last full inventory, scored as they came in",
+  "when": "Just found: 24 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:23 AM  Gale Coat Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:23 AM  Gale Picket Stygian Pilum (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:23 AM  Armageddon Scythe Bearded Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:21 AM  Bramble Shank Heavy Boots (rare): kept in the shared box",
     "done": false
