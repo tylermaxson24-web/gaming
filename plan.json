@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 61 sold for 259,099 gold (newest first)",
+  "when": "Sold log: 60 sold for 250,465 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:41 PM  Cruel Bludgeon Battle Staff (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:40 PM  Milabrega's Rod War Scepter (set): kept in the shared box",
     "done": false
@@ -206,11 +210,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fire +14, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, mana +43, dex +11",
     "done": false
    }
   ]
