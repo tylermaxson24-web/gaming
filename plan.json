@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:28 AM)",
+  "when": "Her numbers now (read by her own check at 12:30 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:28 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:30 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 49 items since the last full inventory, scored as they came in",
+  "when": "Just found: 51 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:29 AM  Dread Fletch Short Siege Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:29 AM  Imp Crest Jawbone Visor (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:28 AM  Bitter Chain War Belt (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "12:13 AM  Raven Thirst Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:12 AM  Death Song Kris (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:12 AM  Havoc Bludgeon Battle Hammer (rare): kept in the shared box",
     "done": false
    }
   ]
