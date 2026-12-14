@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 97 items since the last full inventory, scored as they came in",
+  "when": "Just found: 99 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:03 AM  Stone Edge Gothic Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:02 AM  Raven Mangler Flying Axe (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "5:33 AM  Fiend Razor Suwayyah (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:31 AM  Beast Scratch Wrist Sword (rare): kept in the shared box",
     "done": false
    }
   ]
