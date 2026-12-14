@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:42 PM)",
+  "when": "Her numbers now (read by her own check at 7:57 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 100% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 90, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 140, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:42 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:57 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 23 items since the last full inventory, scored as they came in",
+  "when": "Just found: 27 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:58 PM  Bramble Song Hyperion Javelin (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:58 PM  Soul Veil Savage Helmet (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:43 PM  Doom Needle Long Sword (rare): kept in the shared box",
     "done": false
@@ -202,6 +210,10 @@
    },
    {
     "t": "7:41 PM  Cruel Bludgeon Battle Staff (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:58 PM  Hsarus' Iron Heel Chain Boots (set): kept in the shared box",
     "done": false
    },
    {
@@ -226,11 +238,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, mf +8, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -17, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, dex +11, fcr +10",
     "done": false
    }
   ]
