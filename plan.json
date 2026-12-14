@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 84 items since the last full inventory, scored as they came in",
+  "when": "Just found: 88 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:48 PM  Dread Branch Edge Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:48 PM  Skull Barb Crystal Sword (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:46 PM  Corpse Suit Diamond Mail (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "11:32 PM  Carrion Pelt Splint Mail (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:32 PM  Pain Flange Flanged Mace (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:30 PM  Stone Emblem Blade Barrier (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, mana +43, dex +11",
     "done": false
    }
   ]
