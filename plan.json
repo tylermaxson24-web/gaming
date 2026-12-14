@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:01 PM)",
+  "when": "Her numbers now (read by her own check at 10:06 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:01 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:06 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,115 +186,10 @@
   ]
  },
  {
-  "when": "Just found: 96 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "10:03 PM  Shadow Mar Rondel (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:02 PM  Fiend Quill Dirk (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:02 PM  Dread Needle Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:00 PM  Storm Jack Ornate Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:00 PM  Imp Sever Sabre (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:00 PM  Bone Scratch Scissors Quhab (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:58 PM  Death Dart Gorgon Crossbow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:58 PM  Wraith Flight Pilum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:58 PM  Doom Pelt Chain Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:57 PM  Vampirefang Belt of the Whale (magic): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "9:57 PM  Ghoul Hew Balanced Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:54 PM  Death Suit Scale Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:53 PM  Cruel Splitter Flanged Mace (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:51 PM  Havoc Thirst Kris (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:51 PM  Dread Skewer Cutlass (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:51 PM  Grim Bite Wrist Spike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:51 PM  Stone Shell Luna (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:49 PM  Carrion Scratch Bardiche (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:47 PM  Corpse Visage Jawbone Visor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:45 PM  Beast Stinger Balanced Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:45 PM  Stone Song Quhab (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:42 PM  Viper Shell Shako (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:38 PM  Bone Scratch Trident (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:33 PM  Raven Hood Horned Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:33 PM  Carrion Scythe Thresher (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -17, mana +43, dex +11",
     "done": false
    }
   ]
@@ -534,6 +429,14 @@
    {
     "t": "Keep Arcing Grand Charm of Vita",
     "done": true
+   },
+   {
+    "t": "To the shared box: Stout Grand Charm - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Grand Charm of Greed - weakest per bag cell - room for loot matters more",
+    "done": false
    }
   ]
  },
