@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:59 PM)",
+  "when": "Her numbers now (read by her own check at 7:06 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 92, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:59 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:06 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 63 items since the last full inventory, scored as they came in",
+  "when": "Just found: 66 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:00 PM  Corpse Suit Ring Mail (rare): kept in the shared box",
@@ -282,10 +282,6 @@
    },
    {
     "t": "6:48 PM  Death's Touch War Sword (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:47 PM  Isenhart's Case Breast Plate (set): kept in the shared box",
     "done": false
    }
   ]
