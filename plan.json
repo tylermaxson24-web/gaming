@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:05 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:06 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:06 AM)",
+  "when": "Her numbers now (Dec 14, 9:09 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -32,6 +32,10 @@
  {
   "when": "Sold log: 167 sold for 713,096 gold (newest first)",
   "items": [
+   {
+    "t": "9:08 AM  KEPT Holy Russet Armor of Might (priced 30,000 or more) - +96% Enhanced Defense, +4 to Strength",
+    "done": false
+   },
    {
     "t": "9:05 AM  SOLD Jagged War Hammer of Slaughter for 1,598 gold - it had: +18% Enhanced Damage, +18 to Maximum Damage, +50% Damage to Undead",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "6:53 AM  SOLD Master's Edge Bow of the Leech for 2,260 gold - it had: +134% Enhanced Damage, +249 to Attack Rating, 5% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "6:50 AM  SOLD Light Plate of the Sentinel for 20,903 gold - it had: Magic Damage Reduced by 2",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 44 items since the last full inventory, scored as they came in",
+  "when": "Just found: 49 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:08 AM  Brimstone Brow Avenger Guard (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:08 AM  Bitter Circlet Cap (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:05 AM  Hailstone Quill Short Battle Bow (rare): kept in the shared box",
     "done": false
@@ -288,14 +296,6 @@
    {
     "t": "8:16 AM  Demon Horn Coronet (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "8:33 AM  Natalya's Totem Grim Helm (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:31 AM  Sigon's Wrap Plated Belt (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, fcr -20, mf +31",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, mf +31, fcr -20, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
     "done": false
    }
   ]
