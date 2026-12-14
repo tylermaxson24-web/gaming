@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 61 items since the last full inventory, scored as they came in",
+  "when": "Just found: 66 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:38 AM  Eagle Dart Pike (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:38 AM  Wraith Suit Scale Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:38 AM  Gale Tower Bone Shield (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:35 AM  Carrion Stinger Kris (rare): kept in the shared box",
     "done": false
@@ -274,18 +286,6 @@
    },
    {
     "t": "12:20 AM  Pain Tower Kite Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:20 AM  Eagle Skewer War Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:20 AM  Bramble Mar Cinquedeas (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:19 AM  Cruel Coat Ghost Armor (rare): kept in the shared box",
     "done": false
    }
   ]
@@ -586,6 +586,10 @@
     "done": false
    },
    {
+    "t": "Isenhart's Armory 3/4 - missing Isenhart's Horns",
+    "done": false
+   },
+   {
     "t": "Milabrega's Regalia 3/4 - missing Milabrega's Diadem",
     "done": false
    },
@@ -595,10 +599,6 @@
    },
    {
     "t": "Cleglaw's Brace 2/3 - missing Cleglaw's Claw",
-    "done": false
-   },
-   {
-    "t": "Death's Disguise 2/3 - missing Death's Hand",
     "done": false
    }
   ]
