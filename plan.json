@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:53 AM)",
+  "when": "Her numbers now (read by her own check at 5:55 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:53 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:55 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 84 items since the last full inventory, scored as they came in",
+  "when": "Just found: 88 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:55 AM  Wraith Bludgeon Mace (rare): kept in the shared box",
@@ -545,7 +545,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x8, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x9, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
