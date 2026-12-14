@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:56 AM)",
+  "when": "Her numbers now (read by her own check at 8:00 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:56 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 8:00 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 144 sold for 613,042 gold (newest first)",
+  "when": "Sold log: 145 sold for 618,954 gold (newest first)",
   "items": [
+   {
+    "t": "7:59 AM  SOLD Long Sword of Quickness for 5,912 gold - it had: +40% Increased Attack Speed",
+    "done": true
+   },
    {
     "t": "7:57 AM  SOLD Francisca of Strength for 4,816 gold - it had: +2 to Strength",
     "done": true
@@ -178,16 +182,20 @@
    {
     "t": "5:29 AM  SOLD Hatchet of Swiftness for 2,776 gold - it had: +30% Increased Attack Speed",
     "done": true
-   },
-   {
-    "t": "5:21 AM  SOLD Composite Bow of Ease for 617 gold - it had: Requirements -20%",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 65 items since the last full inventory, scored as they came in",
+  "when": "Just found: 69 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:00 AM  Rune Barb Suwayyah (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:00 AM  Blood Cleaver Double Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:57 AM  Eagle Nock Light Crossbow (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "7:33 AM  Rune Shell Assault Helmet (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "7:33 AM  Eagle Thirst Halberd (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:33 AM  Havoc Dart Stygian Pike (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,11 +294,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, gold +200, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, cold -30, gold +200, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -13, dex +11",
     "done": false
    }
   ]
