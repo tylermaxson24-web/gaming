@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 64 sold for 262,500 gold (newest first)",
+  "when": "Sold log: 63 sold for 261,028 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 85 items since the last full inventory, scored as they came in",
+  "when": "Just found: 87 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:27 PM  Imp Pale War Fork (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:16 PM  Storm Scratch Grim Scythe (rare): kept in the shared box",
     "done": false
@@ -271,10 +275,6 @@
    {
     "t": "6:32 PM  Raven Spur Light Plated Boots (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:27 PM  Imp Dart Crossbow (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -282,7 +282,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Sigon's Sabot Greaves for Rune Trample Chain Boots: mf +23, cold -2",
+    "t": "Swap Sigon's Sabot Greaves for Rune Trample Chain Boots: cold -2, mf +23",
     "done": false
    }
   ]
