@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 104 items since the last full inventory, scored as they came in",
+  "when": "Just found: 107 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:06 AM  Glyph Harp Pellet Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:06 AM  Imp Rend Flying Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:05 AM  Loath Quill Stiletto (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "5:46 AM  Gale Crusher Mace (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:46 AM  Cruel Sever Hydra Edge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:46 AM  Plague Rock Gargoyle Head (rare): kept in the shared box",
     "done": false
    }
   ]
