@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:29 PM)",
+  "when": "Her numbers now (read by her own check at 11:31 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 11:29 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:31 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 40 items since the last full inventory, scored as they came in",
+  "when": "Just found: 48 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:32 PM  Carrion Pelt Splint Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:32 PM  Pain Flange Flanged Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:30 PM  Stone Emblem Blade Barrier (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:30 PM  Havoc Needle Shamshir (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:30 PM  Storm Mar Dirk (rare): kept in the shared box",
     "done": false
@@ -271,22 +287,6 @@
    {
     "t": "11:22 PM  Isenhart's Case Breast Plate (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:20 PM  Cleglaw's Pincers Chain Gloves (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:12 PM  Sigon's Wrap Plated Belt (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:10 PM  Hwanin's Refuge Tigulated Mail (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:28 PM  Toothrow Sharktooth Armor (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
