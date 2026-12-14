@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:15 AM)",
+  "when": "Her numbers now (Dec 14, 11:17 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 72% magic find",
@@ -36,6 +36,10 @@
  {
   "when": "Sold log: 198 sold for 879,382 gold (newest first)",
   "items": [
+   {
+    "t": "11:16 AM  KEPT Scale Mail of Skill (skill bonus) - +4 to Dexterity",
+    "done": false
+   },
    {
     "t": "11:15 AM  SOLD Dusk Shroud of the Ox for 35,000 gold - it had: +7 to Strength",
     "done": true
@@ -191,16 +195,16 @@
    {
     "t": "9:05 AM  KEPT Strong Light Plate of Life (ethereal) - +36% Enhanced Defense, Damage Reduced by 5, Ethereal (Cannot be Repaired)",
     "done": false
-   },
-   {
-    "t": "9:01 AM  SOLD Edge Bow of Craftmanship for 345 gold - it had: +1 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:15 AM  Plague Brow Skull Cap (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:14 AM  Fiend Thirst Hydra Edge (rare): kept in the shared box",
     "done": false
@@ -222,6 +226,10 @@
     "done": false
    },
    {
+    "t": "11:15 AM  Magewrath Rune Bow (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "11:12 AM  Axe of Fechmar Large Axe (unique): kept in the shared box",
     "done": false
    },
@@ -235,19 +243,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: light +5, mf +33, poison +5, skills -2, cold +5, fire +5",
+    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: fire +5, poison +5, mf +33, skills -2, cold +5, light +5",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, mf +24, fcr +30, cold +10, poison +10, skills +1, fire +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, skills +1, fcr +30, poison +10, mf +24, cold +10, light +10",
     "done": false
    }
   ]
