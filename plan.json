@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:51 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:55 AM)",
   "items": [
    {
     "t": "fire resistance 74 (needs 75)",
@@ -23,17 +23,13 @@
     "done": false
    },
    {
-    "t": "belt has 0 healing potions",
-    "done": false
-   },
-   {
     "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
     "done": true
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:55 AM)",
+  "when": "Her numbers now (Dec 14, 10:56 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -323,11 +319,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    }
   ]
