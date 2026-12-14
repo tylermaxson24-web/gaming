@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 25 sold for 92,891 gold (newest first)",
+  "when": "Sold log: 96 sold for 388,573 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -142,11 +142,51 @@
    {
     "t": "1:58 PM  SOLD Voulge of the Locust for 1,539 gold - it had: 7% Life stolen per hit",
     "done": true
+   },
+   {
+    "t": "1:57 PM  SOLD Fuscina of Pestilence for 9,074 gold - it had: +50 poison damage over 5 seconds",
+    "done": true
+   },
+   {
+    "t": "1:56 PM  SOLD Master's Battle Axe for 2,450 gold - it had: +150% Enhanced Damage, +200 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "1:49 PM  SOLD Savage Short Battle Bow for 688 gold - it had: +80% Enhanced Damage",
+    "done": true
+   },
+   {
+    "t": "1:46 PM  SOLD Sturdy Scale Mail of Stability for 9,655 gold - it had: +24% Faster Hit Recovery, +13% Enhanced Defense",
+    "done": true
+   },
+   {
+    "t": "1:44 PM  SOLD Brutal Brandistock of the Lamprey for 2,995 gold - it had: +42% Enhanced Damage, 9% Life stolen per hit",
+    "done": true
+   },
+   {
+    "t": "1:41 PM  SOLD Merciless Claymore of Quality for 1,294 gold - it had: +85% Enhanced Damage, +2 to Maximum Damage",
+    "done": true
+   },
+   {
+    "t": "1:39 PM  SOLD Falchion of Worth for 419 gold - it had: +2 to Minimum Damage",
+    "done": true
+   },
+   {
+    "t": "1:35 PM  SOLD Lord's Mace of Quickness for 2,557 gold - it had: +40% Increased Attack Speed, +67% Enhanced Damage, +109 to Attack Rating, +50% D",
+    "done": true
+   },
+   {
+    "t": "1:32 PM  SOLD Pure Shamshir of Blight for 4,065 gold - it had: +106% Damage to Undead, +114 to Attack Rating against Undead",
+    "done": true
+   },
+   {
+    "t": "1:30 PM  SOLD Sturdy Crown for 4,481 gold - it had: +12% Enhanced Defense",
+    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 20 items since the last full inventory, scored as they came in",
+  "when": "Just found: 23 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "9:11 PM  Wraith Goad Bec-de-Corbin (rare): kept in the shared box",
@@ -186,7 +226,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -17",
     "done": false
    }
   ]
