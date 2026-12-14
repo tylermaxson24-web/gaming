@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:11 AM)",
+  "when": "Her numbers now (Dec 14, 11:13 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 72% magic find",
@@ -199,22 +199,47 @@
   ]
  },
  {
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "11:12 AM  Demon Needle Great Pilum (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:11 AM  Plague Knell Yew Wand (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:12 AM  Cleglaw's Tooth Long Sword (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:12 AM  Axe of Fechmar Large Axe (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:11 AM  Skin of the Vipermagi Serpentskin Armor (unique): an upgrade for her - in her best outfit",
+    "done": true
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: fire +5, light +5, skills -2, poison +5, mf +33, cold +5",
+    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: mf +33, light +5, poison +5, fire +5, cold +5, skills -2",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, mf +24, cold +10, fcr +30, fire +10, light +10, poison +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, light +10, poison +10, fire +10, cold +10, skills +1, fcr +30",
     "done": false
    }
   ]
