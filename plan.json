@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:51 PM)",
+  "when": "Her numbers now (read by her own check at 10:53 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:51 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:53 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 100 items since the last full inventory, scored as they came in",
+  "when": "Just found: 105 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:53 PM  Plague Thirst Kris (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:53 PM  Shadow Trample War Boots (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:53 PM  Gale Edge Balanced Knife (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:53 PM  Corpse Flight Light Crossbow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:51 PM  Hailstone Shield Unraveller Head (rare): kept in the shared box",
     "done": false
@@ -271,22 +287,6 @@
    {
     "t": "10:31 PM  Stone Harp Long War Bow (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:31 PM  Bone Bite Claws (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:31 PM  Beast Smasher Reinforced Mace (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:30 PM  Plague Rend Great Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:30 PM  Storm Razor Cestus (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -17, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -17",
     "done": false
    }
   ]
