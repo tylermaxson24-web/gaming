@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:12 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:14 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:13 PM)",
+  "when": "Her numbers now (Dec 14, 4:14 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -36,6 +36,10 @@
  {
   "when": "Sold log: 237 sold for 1,157,133 gold (newest first)",
   "items": [
+   {
+    "t": "4:13 PM  KEPT Repeating Crossbow of Skill (skill bonus) - +3 to Dexterity",
+    "done": false
+   },
    {
     "t": "4:11 PM  SOLD Blessed Ghost Armor for 26,395 gold - it had: +62% Enhanced Defense",
     "done": true
@@ -191,16 +195,28 @@
    {
     "t": "12:57 PM  SOLD War Scythe of Blight for 4,650 gold - it had: +7 poison damage over 3 seconds",
     "done": true
-   },
-   {
-    "t": "12:57 PM  SOLD Hydraskull of the Tiger for 35,000 gold - it had: +27 to Life",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 43 items since the last full inventory, scored as they came in",
+  "when": "Just found: 49 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:13 PM  Wraith Scratch Lochaber Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:13 PM  Doom Mask Hawk Helm (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:13 PM  Glyph Smasher Cudgel (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:13 PM  Dire Shell Sharktooth Armor (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:10 PM  Shadow Smasher Devil Star (rare): kept in the shared box",
     "done": false
@@ -258,6 +274,10 @@
     "done": false
    },
    {
+    "t": "4:13 PM  Cathan's Visage Mask (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "4:11 PM  Hwanin's Justice Bill (set): kept in the shared box",
     "done": false
    },
@@ -280,10 +300,6 @@
    {
     "t": "3:51 PM  Venom Ward Breast Plate (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:43 PM  Rainbow Facet Jewel (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -291,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, fire +14, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, poison -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, light +10, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    }
   ]
@@ -414,7 +430,7 @@
     "done": false
    },
    {
-    "t": "Highlord's Wrath (unique, Amulet): +30.7% better. Lightning Resist +35%, +20% Attack Speed, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +33.0% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
