@@ -21,8 +21,24 @@
   ]
  },
  {
-  "when": "Sold log: 114 sold for 456,982 gold (newest first)",
+  "when": "Sold log: 118 sold for 470,294 gold (newest first)",
   "items": [
+   {
+    "t": "5:37 AM  SOLD Stiletto of Performance for 3,471 gold - it had: +9 to Minimum Damage",
+    "done": true
+   },
+   {
+    "t": "5:36 AM  SOLD Halberd of Measure for 1,480 gold - it had: +4 to Minimum Damage",
+    "done": true
+   },
+   {
+    "t": "5:36 AM  SOLD Divine Cleaver of Slaughter for 6,098 gold - it had: +20 to Maximum Damage, +338% Damage to Undead, +400 to Attack Rating against Unde",
+    "done": true
+   },
+   {
+    "t": "5:36 AM  SOLD Septic Brandistock of the Giant for 2,263 gold - it had: +6 poison damage over 2 seconds, +13 to Strength",
+    "done": true
+   },
    {
     "t": "5:32 AM  SOLD Kris of Performance for 884 gold - it had: +14 to Minimum Damage",
     "done": true
@@ -166,27 +182,11 @@
    {
     "t": "3:27 PM  SOLD Pike of Frost for 2,376 gold - it had: +1 cold damage",
     "done": true
-   },
-   {
-    "t": "3:26 PM  SOLD Breast Plate of the Tiger for 7,022 gold - it had: +21 to Life",
-    "done": true
-   },
-   {
-    "t": "3:25 PM  SOLD Merciless Pike of the Leech for 4,197 gold - it had: +100% Enhanced Damage, 5% Life stolen per hit",
-    "done": true
-   },
-   {
-    "t": "3:23 PM  KEPT Chaos Armor of Equilibrium (priced 30,000 or more) - +17% Faster Hit Recovery",
-    "done": false
-   },
-   {
-    "t": "3:19 PM  SOLD Plate Mail of Regeneration for 28,227 gold - it had: Replenish Life +4",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 46 items since the last full inventory, scored as they came in",
+  "when": "Just found: 47 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:33 AM  Fiend Razor Suwayyah (rare): kept in the shared box",
@@ -549,7 +549,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x23, Ral x18, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x24, Ral x18, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
