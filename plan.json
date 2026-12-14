@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:32 PM)",
+  "when": "Her numbers now (read by her own check at 9:44 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 9:32 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 9:44 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 53 items since the last full inventory, scored as they came in",
+  "when": "Just found: 57 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:45 PM  Beast Stinger Balanced Knife (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:45 PM  Stone Song Quhab (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:42 PM  Viper Shell Shako (rare): kept in the shared box",
     "done": false
@@ -277,11 +285,7 @@
     "done": false
    },
    {
-    "t": "9:08 PM  Bladebone Double Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:04 PM  Razorswitch Jo Staff (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "t": "9:45 PM  Chance Guards Chain Gloves (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -290,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -17, mana +43",
     "done": false
    }
   ]
