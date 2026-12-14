@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:23 AM)",
+  "when": "Her numbers now (read by her own check at 5:25 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:23 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:25 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 30 items since the last full inventory, scored as they came in",
+  "when": "Just found: 33 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:26 AM  Skull Cleaver Broad Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:24 AM  Bramble Stake Harpoon (rare): kept in the shared box",
     "done": false
@@ -262,6 +266,14 @@
    },
    {
     "t": "5:19 AM  Vidala's Fetlock Light Plated Boots (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:26 AM  Nokozan Relic Amulet (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
+   {
+    "t": "5:26 AM  Bloodtree Stump War Club (unique): best in the stash for: Whirlwind / Frenzy Barbarian",
     "done": false
    },
    {
@@ -423,7 +435,7 @@
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
     "done": false
    },
    {
