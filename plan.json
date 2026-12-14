@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:55 AM)",
+  "when": "Her numbers now (read by her own check at 7:56 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:55 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:56 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 143 sold for 608,226 gold (newest first)",
+  "when": "Sold log: 144 sold for 613,042 gold (newest first)",
   "items": [
+   {
+    "t": "7:57 AM  SOLD Francisca of Strength for 4,816 gold - it had: +2 to Strength",
+    "done": true
+   },
    {
     "t": "7:45 AM  SOLD Ghost Armor of Protection for 19,883 gold - it had: Damage Reduced by 2",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "5:21 AM  SOLD Composite Bow of Ease for 617 gold - it had: Requirements -20%",
     "done": true
-   },
-   {
-    "t": "5:17 AM  SOLD Great Maul of the Bat for 4,873 gold - it had: 5% Mana stolen per hit, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 64 items since the last full inventory, scored as they came in",
+  "when": "Just found: 65 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:57 AM  Eagle Nock Light Crossbow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:56 AM  Gale Wrap Linked Mail (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "7:33 AM  Havoc Dart Stygian Pike (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "7:30 AM  Storm Song Greater Talons (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -298,7 +298,7 @@
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
     "done": false
    }
   ]
