@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:00 AM)",
+  "when": "Her numbers now (read by her own check at 7:02 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:00 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:02 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,28 @@
   ]
  },
  {
-  "when": "Just found: 60 items since the last full inventory, scored as they came in",
+  "when": "Just found: 66 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:02 AM  Hailstone Hide Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:02 AM  Demon Hew Feral Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:01 AM  Bitter Scratch Hatchet Hands (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:01 AM  Beast Bite Scissors Katar (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:01 AM  Soul Impaler Balanced Knife (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:00 AM  Brimstone Lance Maiden Pike (rare): kept in the shared box",
     "done": false
@@ -267,26 +287,6 @@
    {
     "t": "6:43 AM  Havoc Carapace Cuirass (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:43 AM  Corpse Horn Composite Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:43 AM  Brimstone Fringe Spiderweb Sash (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:42 AM  Pain Visage Assault Helmet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:42 AM  Pain Edge Great Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:39 AM  Dread Stinger Flamberge (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    }
   ]
