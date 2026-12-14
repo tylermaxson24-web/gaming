@@ -1,13 +1,13 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:06 PM)",
+  "when": "Her numbers now (read by her own check at 7:10 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 142, lightning 85 (75 is the floor she must keep)",
+    "t": "Resistances in Hell: fire 94, cold 92, lightning 85 (75 is the floor she must keep)",
     "done": true
    },
    {
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:06 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:10 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 69 items since the last full inventory, scored as they came in",
+  "when": "Just found: 72 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:11 PM  Demon Stinger Hyperion Javelin (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:09 PM  Demon Song Bill (rare): kept in the shared box",
     "done": false
@@ -270,14 +274,6 @@
    },
    {
     "t": "6:22 PM  Death Crest Crown (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:20 PM  Bramble Trample Light Plated Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:19 PM  Death Pale Scythe (rare): kept in the shared box",
     "done": false
    }
   ]
