@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:08 AM)",
+  "when": "Her numbers now (Dec 14, 12:09 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -191,8 +191,20 @@
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 7 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:08 AM  Bone Jack Ghost Armor (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:08 AM  Eagle Hew Great Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:08 AM  Raven Spur Light Plated Boots (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:07 AM  Ghoul Song Kris (rare): kept in the shared box",
     "done": false
