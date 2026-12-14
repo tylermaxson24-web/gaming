@@ -1,22 +1,22 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:00 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:05 AM)",
   "items": [
    {
-    "t": "skill bonus +3 (was +5)",
+    "t": "magic find 83 (was 116)",
     "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:03 AM)",
+  "when": "Her numbers now (Dec 14, 12:06 AM)",
   "items": [
    {
-    "t": "+3 to all skills, 70% faster cast, 116% magic find",
+    "t": "+5 to all skills, 70% faster cast, 83% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 89, cold 55, lightning 80, poison 22 (75 is the cap)",
+    "t": "Resistances in Hell: fire 84, cold 50, lightning 75, poison 17 (75 is the cap)",
     "done": true
    },
    {
@@ -191,27 +191,19 @@
   ]
  },
  {
-  "when": "Just found: 8 items since the last full inventory, scored as they came in",
+  "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "12:01 AM  Eagle Cudgel Cudgel (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:01 AM  Imp Crack Burnt Wand (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:01 AM  The Chieftain Battle Axe (unique): kept in the shared box",
-    "done": false
+    "t": "She is already wearing the best farming outfit her stash allows",
+    "done": true
    }
   ]
  },
  {
-  "when": "Best farming outfit from everything she owns",
+  "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: mana +38, light -5, fire -5, cold -5, mf -10, poison +33",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +3.2% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -265,19 +257,23 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +11.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +14.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +3.3% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +5.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +2.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +5.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +1.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.1% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Telling of Beads (set piece, Amulet): +1.1% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
