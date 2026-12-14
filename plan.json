@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:38 AM)",
+  "when": "Her numbers now (Dec 14, 8:40 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -30,8 +30,16 @@
   ]
  },
  {
-  "when": "Sold log: 155 sold for 661,645 gold (newest first)",
+  "when": "Sold log: 157 sold for 679,324 gold (newest first)",
   "items": [
+   {
+    "t": "8:39 AM  SOLD Bronze Throwing Axe for 602 gold - it had: +17 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "8:39 AM  SOLD Siege Crossbow of Venom for 17,077 gold - it had: +21 poison damage over 4 seconds",
+    "done": true
+   },
    {
     "t": "8:34 AM  SOLD Basinet of Remedy for 17,024 gold - it had: Poison Length Reduced by 25%",
     "done": true
@@ -183,20 +191,24 @@
    {
     "t": "6:34 AM  KEPT Field Plate of Skill (skill bonus) - +4 to Dexterity",
     "done": false
-   },
-   {
-    "t": "5:41 AM  SOLD Flamberge of Swiftness for 7,181 gold - it had: +30% Increased Attack Speed",
-    "done": true
-   },
-   {
-    "t": "5:41 AM  SOLD Steel Battle Hammer for 5,194 gold - it had: +60 to Attack Rating, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 22 items since the last full inventory, scored as they came in",
+  "when": "Just found: 26 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:39 AM  Havoc Chain Plated Belt (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:39 AM  Dire Scratch War Javelin (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:39 AM  Havoc Edge Rondel (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:34 AM  Imp Barb Sabre (rare): kept in the shared box",
     "done": false
@@ -267,11 +279,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, cold -30, mf +31, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, fcr -20, cold -30, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -13",
     "done": false
    }
   ]
