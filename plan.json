@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:55 AM)",
+  "when": "Her numbers now (read by her own check at 12:56 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,14 +15,22 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:55 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:56 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 100 sold for 409,211 gold (newest first)",
+  "when": "Sold log: 101 sold for 412,147 gold (newest first)",
   "items": [
+   {
+    "t": "12:56 AM  SOLD Large Siege Bow of Thunder for 2,936 gold - it had: Adds 1-18 lightning damage",
+    "done": true
+   },
+   {
+    "t": "12:56 AM  KEPT Mesh Armor of Nova Shield (priced 30,000 or more) - 12% Chance to cast level 4 Nova when struck",
+    "done": false
+   },
    {
     "t": "12:52 AM  SOLD Fool's Large Siege Bow of Quality for 6,172 gold - it had: +43 to Maximum Damage (Based on Character Level), +2 to Maximum Damage, +",
     "done": true
@@ -174,20 +182,16 @@
    {
     "t": "1:49 PM  SOLD Savage Short Battle Bow for 688 gold - it had: +80% Enhanced Damage",
     "done": true
-   },
-   {
-    "t": "1:46 PM  SOLD Sturdy Scale Mail of Stability for 9,655 gold - it had: +24% Faster Hit Recovery, +13% Enhanced Defense",
-    "done": true
-   },
-   {
-    "t": "1:44 PM  SOLD Brutal Brandistock of the Lamprey for 2,995 gold - it had: +42% Enhanced Damage, 9% Life stolen per hit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 92 items since the last full inventory, scored as they came in",
+  "when": "Just found: 97 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:55 AM  Pain Brow Coronet (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:54 AM  Stone Horn Bone Knife (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "12:28 AM  Havoc Emblem Minion Skull (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:26 AM  Ghoul Mangler War Hammer (rare): kept in the shared box",
     "done": false
    }
   ]
