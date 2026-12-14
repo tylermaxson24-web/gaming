@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:58 AM)",
+  "when": "Her numbers now (read by her own check at 7:00 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:58 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:00 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 58 items since the last full inventory, scored as they came in",
+  "when": "Just found: 60 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:00 AM  Brimstone Lance Maiden Pike (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:00 AM  Fiend Blazer Chain Boots (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:58 AM  Stone Mangler Flail (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "6:39 AM  Dread Stinger Flamberge (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:29 AM  Eagle Scythe Claymore (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:58 AM  Sander's Taboo Heavy Gloves (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    }
   ]
