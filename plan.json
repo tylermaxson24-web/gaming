@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:33 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:39 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:37 AM)",
+  "when": "Her numbers now (Dec 14, 9:39 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 169 sold for 733,812 gold (newest first)",
+  "when": "Sold log: 170 sold for 751,978 gold (newest first)",
   "items": [
+   {
+    "t": "9:38 AM  SOLD Splint Mail of the Squid for 18,166 gold - it had: +74 to Life",
+    "done": true
+   },
    {
     "t": "9:34 AM  SOLD Ferocious Great Sword of the Giant for 6,589 gold - it had: +138% Enhanced Damage, +14 to Strength",
     "done": true
@@ -187,16 +191,24 @@
    {
     "t": "7:23 AM  SOLD Septic Short Spear for 477 gold - it had: +6 poison damage over 2 seconds",
     "done": true
-   },
-   {
-    "t": "6:59 AM  SOLD Razor Bow of Burning for 808 gold - it had: Adds 5-13 fire damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 8 items since the last full inventory, scored as they came in",
+  "when": "Just found: 12 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:38 AM  Viper Hold Gauntlets (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:38 AM  Eagle Quarrel Long War Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:38 AM  Gale Stinger Hydra Edge (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:36 AM  Doom Wood Halberd (rare): kept in the shared box",
     "done": false
@@ -235,7 +247,7 @@
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    }
   ]
