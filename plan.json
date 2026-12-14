@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:39 AM)",
+  "when": "Her numbers now (Dec 14, 9:41 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 170 sold for 751,978 gold (newest first)",
+  "when": "Sold log: 171 sold for 756,519 gold (newest first)",
   "items": [
+   {
+    "t": "9:40 AM  SOLD Pure Great Maul for 4,541 gold - it had: +154% Damage to Undead, +88 to Attack Rating against Undead",
+    "done": true
+   },
    {
     "t": "9:38 AM  SOLD Splint Mail of the Squid for 18,166 gold - it had: +74 to Life",
     "done": true
@@ -187,16 +191,16 @@
    {
     "t": "7:26 AM  SOLD Razor Bow of Cold Arrow for 2,617 gold - it had: Level 7 Cold Arrow (36/56 Charges)",
     "done": true
-   },
-   {
-    "t": "7:23 AM  SOLD Septic Short Spear for 477 gold - it had: +6 poison damage over 2 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:40 AM  Beast Cleaver Bearded Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:38 AM  Viper Hold Gauntlets (rare): kept in the shared box",
     "done": false
@@ -234,7 +238,15 @@
     "done": false
    },
    {
+    "t": "9:40 AM  Sander's Superstition Bone Wand (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "9:32 AM  Dangoon's Teaching Reinforced Mace (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:40 AM  Nosferatu's Coil Vampirefang Belt (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -243,11 +255,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -13, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    }
   ]
