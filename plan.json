@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 56 items since the last full inventory, scored as they came in",
+  "when": "Just found: 58 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:43 AM  Viper Horn Arbalest (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:42 AM  Raven Scratch Balrog Blade (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "5:12 AM  Bramble Slippers War Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:12 AM  Eagle Prod Balrog Spear (rare): kept in the shared box",
     "done": false
    }
   ]
