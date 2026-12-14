@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:29 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:35 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,10 +17,10 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:34 PM)",
+  "when": "Her numbers now (Dec 14, 4:37 PM)",
   "items": [
    {
-    "t": "+4 to all skills, 50% faster cast, 65% magic find",
+    "t": "+4 to all skills, 50% faster cast, 89% magic find",
     "done": true
    },
    {
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 240 sold for 1,178,178 gold (newest first)",
+  "when": "Sold log: 241 sold for 1,196,289 gold (newest first)",
   "items": [
+   {
+    "t": "4:36 PM  SOLD Field Plate of the Tiger for 18,111 gold - it had: +28 to Life",
+    "done": true
+   },
+   {
+    "t": "4:36 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Balanced Axe of Quickness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +40% Increased Attack Speed",
+    "done": false
+   },
    {
     "t": "4:33 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Poleaxe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 6% Life stolen per hit",
     "done": false
@@ -187,119 +195,15 @@
    {
     "t": "1:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Cruel War Javelin of Excellence (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +210% Enhanced Damage, +8 to Minim",
     "done": false
-   },
-   {
-    "t": "1:27 PM  SOLD Wailing Balanced Knife for 1,073 gold - it had: Hit Causes Monster to Flee 100%",
-    "done": true
-   },
-   {
-    "t": "1:22 PM  SOLD Barbed Club of Measure for 584 gold - it had: +3 to Minimum Damage, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 77 items since the last full inventory, scored as they came in",
+  "when": "Just found: 1 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "4:31 PM  Ghoul Scratch Harpoon (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:30 PM  Storm Stinger Brandistock (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:28 PM  Cruel Guard Spiked Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:28 PM  Raven Goad Harpoon (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:26 PM  Storm Shell Mage Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:26 PM  Bramble Shroud Ring Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:24 PM  Storm Crack Flail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:22 PM  Bramble Sever Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:19 PM  Gale Shell Chain Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:19 PM  Storm Impaler Great Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:19 PM  Raven Mask Skull Cap (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:18 PM  Corpse Thirst Decapitator (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:18 PM  Wraith Shell Linked Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:18 PM  Bitter Horn Arbalest (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:16 PM  Skull Gutter Bone Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:13 PM  Wraith Scratch Lochaber Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:13 PM  Doom Mask Hawk Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:13 PM  Glyph Smasher Cudgel (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:13 PM  Dire Shell Sharktooth Armor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:10 PM  Shadow Smasher Devil Star (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:57 PM  Ghoul Scalpel Claymore (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:57 PM  Spirit Hood Basinet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:54 PM  Loath Jack Splint Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:53 PM  Spirit Crest Carnage Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:51 PM  Bramble Spike War Spear (rare): kept in the shared box",
-    "done": false
+    "t": "Nothing set, unique or rare among them yet",
+    "done": true
    }
   ]
  },
@@ -307,7 +211,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
     "done": false
    },
    {
@@ -315,11 +219,11 @@
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, light +10, poison -10, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, light +10, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    }
   ]
@@ -328,25 +232,25 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Wealth runeword (Lem Ko Tir): +41.5% better. NO BASE YET: needs a 3-socket armor",
+    "t": "Wealth runeword (Lem Ko Tir): +36.0% better. NO BASE YET: needs a 3-socket armor",
     "done": false
    },
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +35.2% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Duress runeword (Shael Um Thul): +32.5% better. NO BASE YET: needs a 3-socket armor",
     "done": false
    },
    {
-    "t": "Duress runeword (Shael Um Thul): +33.9% better. NO BASE YET: needs a 3-socket armor",
+    "t": "Prudence runeword (Mal Tir): +28.0% better. Make it in Field Plate @ shared p7 (4,3)",
     "done": false
    },
    {
-    "t": "Prudence runeword (Mal Tir): +31.7% better. Make it in Field Plate @ shared p7 (4,3)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +27.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
  },
  {
-  "when": "Runewords she can make today: 27 of 78 in the game",
+  "when": "Runewords she can make today: 26 of 78 in the game",
   "items": [
    {
     "t": "Ancient's Pledge (Ral Ort Tal)",
@@ -377,15 +281,15 @@
     "done": false
    },
    {
-    "t": "Delirium (Lem Ist Io)",
-    "done": false
-   },
-   {
     "t": "Spirit (Tal Thul Ort Amn)",
     "done": false
    },
    {
     "t": "Insight (Ral Tir Tal Sol)",
+    "done": false
+   },
+   {
+    "t": "Prudence (Mal Tir)",
     "done": false
    }
   ]
@@ -394,43 +298,43 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +53.5% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +47.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +46.9% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Wizardspike (unique, Bone Knife): +42.2% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Wizardspike (unique, Bone Knife): +46.2% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +40.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Skin of the Vipermagi (unique, Serpentskin Armor): +42.7% better. +120% Enhanced Defense, All Resistances +20-35, +30% Faster Cast Rate, Magic Damage Reduced by 9-13, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Skin of the Vipermagi (unique, Serpentskin Armor): +40.0% better. +120% Enhanced Defense, All Resistances +20-35, +30% Faster Cast Rate, Magic Damage Reduced by 9-13, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Duriel's Shell (unique, Cuirass): +40.4% better. +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Resist +50%, Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Duriel's Shell (unique, Cuirass): +38.0% better. +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Resist +50%, Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +38.6% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Que-Hegan's Wisdon (unique, Mage Plate): +33.9% better. +20% Faster Cast Rate, +3 Mana after each Kill, Magic Damage Reduced by 6-10, +15 Energy, +20% Faster Hit Recovery, +140 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Que-Hegan's Wisdon (unique, Mage Plate): +38.1% better. +20% Faster Cast Rate, +3 Mana after each Kill, Magic Damage Reduced by 6-10, +15 Energy, +20% Faster Hit Recovery, +140 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +32.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +36.8% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Goldskin (unique, Full Plate Mail): +31.4% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +35.8% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +31.4% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Goldskin (unique, Full Plate Mail): +33.2% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Metalgrid (unique, Amulet): +30.1% better. +300-350 Defense, All Resistances +25-35, +400-450 Attack Rating Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -459,7 +363,7 @@
     "done": false
    },
    {
-    "t": "Make Infinity (Ber Mal Ber Ist) in a 4-socket elite polearm (ethereal): Conviction aura: removes cold immunity so Blizzard works everywhere - the end-game weapon Missing runes: Ber x2.",
+    "t": "Make Infinity (Ber Mal Ber Ist) in a 4-socket elite polearm (ethereal): Conviction aura: removes cold immunity so Blizzard works everywhere - the end-game weapon Missing runes: Ber x2, Ist x1.",
     "done": false
    },
    {
@@ -542,7 +446,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (27 cells left free for loot)",
+  "when": "Charms in her bag (26 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -554,6 +458,10 @@
    },
    {
     "t": "Keep Tangerine Large Charm",
+    "done": true
+   },
+   {
+    "t": "Keep Gheed's Fortune Grand Charm",
     "done": true
    },
    {
@@ -569,12 +477,16 @@
     "done": true
    },
    {
-    "t": "Keep Serpent's Small Charm",
-    "done": true
+    "t": "To the shared box: Entrapping Grand Charm - does nothing for her",
+    "done": false
    },
    {
-    "t": "Keep Small Charm of Sustenance",
-    "done": true
+    "t": "To the shared box: Small Charm of Sustenance - weakest per bag cell - room for loot matters more",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Serpent's Small Charm - weakest per bag cell - room for loot matters more",
+    "done": false
    }
   ]
  },
@@ -602,7 +514,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x3, Chipped Ruby x4, Chipped Topaz x3, Diamond x10, Emerald x6, Flawed Amethyst x3, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x3, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
