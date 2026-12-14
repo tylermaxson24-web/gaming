@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 94 items since the last full inventory, scored as they came in",
+  "when": "Just found: 96 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:03 PM  Shadow Mar Rondel (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:02 PM  Fiend Quill Dirk (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "9:33 PM  Carrion Scythe Thresher (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:31 PM  Soul Bite Battle Dart (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -17, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
     "done": false
    }
   ]
