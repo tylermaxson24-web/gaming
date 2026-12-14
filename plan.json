@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 135 sold for 563,065 gold (newest first)",
+  "when": "Sold log: 136 sold for 565,682 gold (newest first)",
   "items": [
+   {
+    "t": "7:26 AM  SOLD Razor Bow of Cold Arrow for 2,617 gold - it had: Level 7 Cold Arrow (36/56 Charges)",
+    "done": true
+   },
    {
     "t": "7:23 AM  SOLD Septic Short Spear for 477 gold - it had: +6 poison damage over 2 seconds",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "12:57 AM  SOLD Smoking Crystal Sword for 3,203 gold - it had: Adds 75-130 fire damage",
     "done": true
-   },
-   {
-    "t": "12:56 AM  SOLD Large Siege Bow of Thunder for 2,936 gold - it had: Adds 1-18 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 17 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:26 AM  Storm Crest Savage Helmet (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:14 AM  Glyph Fang War Scythe (rare): kept in the shared box",
     "done": false
@@ -210,11 +214,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, gold +200, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, mf +31, cold -30, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
     "done": false
    }
   ]
