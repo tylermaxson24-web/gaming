@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:23 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:28 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:23 PM)",
+  "when": "Her numbers now (Dec 14, 1:28 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 216 sold for 1,020,489 gold (newest first)",
+  "when": "Sold log: 217 sold for 1,021,562 gold (newest first)",
   "items": [
+   {
+    "t": "1:27 PM  SOLD Wailing Balanced Knife for 1,073 gold - it had: Hit Causes Monster to Flee 100%",
+    "done": true
+   },
    {
     "t": "1:22 PM  SOLD Barbed Club of Measure for 584 gold - it had: +3 to Minimum Damage, +50% Damage to Undead",
     "done": true
@@ -187,16 +191,16 @@
    {
     "t": "10:39 AM  SOLD Artisan's Field Plate of the Tiger for 17,824 gold - it had: +26 to Life, Socketed (2)",
     "done": true
-   },
-   {
-    "t": "10:27 AM  SOLD Platinum War Axe for 2,164 gold - it had: +106 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 27 items since the last full inventory, scored as they came in",
+  "when": "Just found: 30 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:27 PM  Demon Aegis Overseer Skull (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:23 PM  Storm Scarab Amulet (rare): kept in the shared box",
     "done": false
@@ -258,6 +262,10 @@
     "done": false
    },
    {
+    "t": "1:27 PM  Carin Shard Petrified Wand (unique): best in the stash for: Summon Necromancer",
+    "done": false
+   },
+   {
     "t": "1:01 PM  Blood Crescent Scimitar (unique): kept in the shared box",
     "done": false
    },
@@ -279,15 +287,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, fcr -20, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, light +10, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, poison -10, light +10, cold +8",
     "done": false
    },
    {
@@ -496,7 +504,7 @@
     "done": false
    },
    {
-    "t": "Summon Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Summon Necromancer: weapon Carin Shard Petrified Wand (+3 skills, 108 life, 30% hit recovery, 10% cast); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
