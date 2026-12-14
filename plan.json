@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:04 PM)",
+  "when": "Her numbers now (read by her own check at 11:08 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -11,11 +11,11 @@
     "done": true
    },
    {
-    "t": "Life 1007, mana 435, about 18 mana back per second",
+    "t": "Life 1007, mana 453, about 19 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 11:04 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:08 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,115 +186,10 @@
   ]
  },
  {
-  "when": "Just found: 136 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "11:06 PM  Cruel Song Quhab (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:06 PM  Plague Emblem Heraldic Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:05 PM  Fiend Spell War Scepter (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:04 PM  Bone Greaves Scarabshell Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:04 PM  Storm Barb Double Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:02 PM  Grim Song War Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:01 PM  Dire Fletch Short Battle Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:01 PM  Bone Hood Mask (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:01 PM  Corpse Cry Cedar Staff (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:58 PM  Storm Razor Balanced Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:58 PM  Dread Gnash Battle Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:57 PM  Bone Slayer Military Pick (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:55 PM  Storm Wrack Simbilan (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:55 PM  Spirit Rock Gothic Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:54 PM  Ghoul Pale Short Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:54 PM  Grim Edge Balanced Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:53 PM  Plague Thirst Kris (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:53 PM  Shadow Trample War Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:53 PM  Gale Edge Balanced Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:53 PM  Corpse Flight Light Crossbow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:51 PM  Hailstone Shield Unraveller Head (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:46 PM  Grim Whorl Smoked Sphere (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:46 PM  Bitter Breaker Devil Star (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:46 PM  Corpse Shroud Templar Coat (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:46 PM  Gale Circlet Totemic Mask (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -17",
     "done": false
    }
   ]
@@ -303,7 +198,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +10.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +10.2% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -357,31 +252,35 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +18.8% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +18.5% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +9.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Wizardspike (unique, Bone Knife): +10.3% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +8.0% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +9.5% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +7.2% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +7.8% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +5.8% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +7.0% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +5.1% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +5.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +4.8% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +5.0% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Harlequin Crest (unique, Shako): +4.7% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -389,11 +288,7 @@
     "done": false
    },
    {
-    "t": "Arachnid Mesh (unique, Spiderweb Sash): +3.2% better. +90-120% Enhanced Defense, +20% Faster Cast Rate, +1 All Skills, Slows Target by 10%, +5% Maximum Mana Drops from: only champion and unique packs where she farms now, or act bosses.",
-    "done": false
-   },
-   {
-    "t": "Bul Katho's Wedding Band (unique, Ring): +3.0% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Arachnid Mesh (unique, Spiderweb Sash): +3.1% better. +90-120% Enhanced Defense, +20% Faster Cast Rate, +1 All Skills, Slows Target by 10%, +5% Maximum Mana Drops from: only champion and unique packs where she farms now, or act bosses.",
     "done": false
    }
   ]
@@ -505,7 +400,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (27 cells left free for loot)",
+  "when": "Charms in her bag (26 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -528,20 +423,16 @@
     "done": true
    },
    {
+    "t": "Keep Serpent's Small Charm",
+    "done": true
+   },
+   {
     "t": "Keep Small Charm of Sustenance",
     "done": true
    },
    {
     "t": "Keep Arcing Grand Charm of Vita",
     "done": true
-   },
-   {
-    "t": "To the shared box: Stout Grand Charm - does nothing for her",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Grand Charm of Greed - weakest per bag cell - room for loot matters more",
-    "done": false
    }
   ]
  },
