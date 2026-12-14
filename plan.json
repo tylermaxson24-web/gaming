@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 82 items since the last full inventory, scored as they came in",
+  "when": "Just found: 85 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:43 PM  Stone Impaler Scythe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:43 PM  Carrion Strap Belt (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:42 PM  Soul Pelt Hard Leather Armor (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "10:26 PM  Hailstone Loom Long Bow (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:26 PM  Dread Fist Scissors Katar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:24 PM  Imp Aegis Aerin Shield (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, mana +43, dex +11",
     "done": false
    }
   ]
