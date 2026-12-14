@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:18 AM)",
+  "when": "Her numbers now (read by her own check at 6:19 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:18 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:19 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:18 AM  Hailstone Nock Arbalest (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:15 AM  Bramble Shell Ornate Plate (rare): kept in the shared box",
     "done": false
@@ -210,6 +214,10 @@
    },
    {
     "t": "6:15 AM  Cathan's Seal Ring (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:18 AM  Venom Ward Breast Plate (unique): kept in the shared box",
     "done": false
    },
    {
