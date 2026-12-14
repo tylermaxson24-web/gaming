@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:19 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:31 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:20 AM)",
+  "when": "Her numbers now (Dec 14, 9:31 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 167 sold for 713,096 gold (newest first)",
+  "when": "Sold log: 168 sold for 727,223 gold (newest first)",
   "items": [
+   {
+    "t": "9:30 AM  SOLD Sturdy Plate Mail for 14,127 gold - it had: +23% Enhanced Defense",
+    "done": true
+   },
    {
     "t": "9:08 AM  KEPT Holy Russet Armor of Might (priced 30,000 or more) - +96% Enhanced Defense, +4 to Strength",
     "done": false
@@ -187,19 +191,23 @@
    {
     "t": "6:56 AM  SOLD Kris of Ease for 1,033 gold - it had: Requirements -20%",
     "done": true
-   },
-   {
-    "t": "6:53 AM  SOLD Master's Edge Bow of the Leech for 2,260 gold - it had: +134% Enhanced Damage, +249 to Attack Rating, 5% Life stolen per hit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "Nothing set, unique or rare among them yet",
-    "done": true
+    "t": "9:30 AM  Rune Strap Belt (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:30 AM  Hailstone Hide Mesh Armor (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:30 AM  Corpse Hide Ring Mail (rare): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -207,7 +215,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
     "done": false
    },
    {
