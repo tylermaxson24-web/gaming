@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 35 items since the last full inventory, scored as they came in",
+  "when": "Just found: 40 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:30 PM  Storm Mar Dirk (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:30 PM  Wraith Stinger Espandon (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:30 PM  Plague Pale Poleaxe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:28 PM  Shadow Veil War Hat (rare): kept in the shared box",
     "done": false
@@ -275,18 +287,6 @@
    {
     "t": "11:28 PM  Toothrow Sharktooth Armor (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:24 PM  The General's Tan Do Li Ga Flail (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:24 PM  Gleamscythe Falchion (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:12 PM  Humongous Giant Axe (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, mana +43, fcr +10",
     "done": false
    }
   ]
