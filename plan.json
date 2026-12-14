@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 25 items since the last full inventory, scored as they came in",
+  "when": "Just found: 29 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:17 PM  Bone Smasher Maul (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:17 PM  Dire Gnash Small Crescent (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:17 PM  Dire Scythe Ogre Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:16 PM  Cruel Shell Great Hauberk (rare): kept in the shared box",
     "done": false
@@ -258,7 +270,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -17, dex +11",
     "done": false
    }
   ]
@@ -533,7 +545,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x5, Flawed Diamond x3, Flawed Emerald x7, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x3, Flawed Emerald x7, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
