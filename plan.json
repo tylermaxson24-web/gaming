@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:00 PM)",
+  "when": "Her numbers now (read by her own check at 11:02 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 11:00 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:02 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 124 items since the last full inventory, scored as they came in",
+  "when": "Just found: 127 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:02 PM  Grim Song War Sword (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:01 PM  Dire Fletch Short Battle Bow (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "10:42 PM  Carrion Fist Cestus (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:40 PM  Doom Chain Plated Belt (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -17, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, fcr +10, dex +11",
     "done": false
    }
   ]
