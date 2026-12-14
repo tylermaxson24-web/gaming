@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:41 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:46 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:41 PM)",
+  "when": "Her numbers now (Dec 14, 1:47 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 223 sold for 1,029,216 gold (newest first)",
+  "when": "Sold log: 225 sold for 1,056,888 gold (newest first)",
   "items": [
+   {
+    "t": "1:45 PM  SOLD Francisca of the Ox for 5,652 gold - it had: +7 to Strength",
+    "done": true
+   },
+   {
+    "t": "1:45 PM  SOLD Sturdy Field Plate of the Giant for 22,020 gold - it had: +23% Enhanced Defense, +11 to Strength",
+    "done": true
+   },
    {
     "t": "1:36 PM  SOLD Hawkeye War Axe for 1,336 gold - it had: +522 to Attack Rating (Based on Character Level)",
     "done": true
@@ -187,20 +195,16 @@
    {
     "t": "11:15 AM  SOLD Dusk Shroud of the Ox for 35,000 gold - it had: +7 to Strength",
     "done": true
-   },
-   {
-    "t": "11:14 AM  KEPT Russet Armor of Protection (priced 30,000 or more) - Damage Reduced by 2",
-    "done": false
-   },
-   {
-    "t": "11:06 AM  SOLD Tangerine Crown of Nova Shield for 9,530 gold - it had: 14% Chance to cast level 5 Nova when struck, Lightning Resist +9%",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 51 items since the last full inventory, scored as they came in",
+  "when": "Just found: 54 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:45 PM  Skull Gutter Cutlass (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:40 PM  Ghoul Mar Scimitar (rare): kept in the shared box",
     "done": false
@@ -296,10 +300,6 @@
    {
     "t": "1:32 PM  Milabrega's Orb Kite Shield (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "1:21 PM  Tal Rasha's Horadric Crest Death Mask (set): best in the stash for: Zeal / Smite Paladin, Whirlwind / Frenzy Barbarian, Shapeshift Druid",
-    "done": false
    }
   ]
  },
@@ -307,15 +307,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, light +10, fire -10, cold +8",
     "done": false
    },
    {
