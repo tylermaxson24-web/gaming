@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 67 items since the last full inventory, scored as they came in",
+  "when": "Just found: 70 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:48 AM  Blood Razor Ettin Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:48 AM  Spirit Shield Grim Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:48 AM  Armageddon Stinger Dimensional Blade (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:46 AM  Raven Mangler Naga (rare): kept in the shared box",
     "done": false
@@ -274,18 +286,6 @@
    },
    {
     "t": "5:18 AM  Viper Scratch Kris (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:17 AM  Armageddon Splitter Battle Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:16 AM  Hailstone Stake Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:15 AM  Hailstone Picket Battle Scythe (rare): kept in the shared box",
     "done": false
    }
   ]
