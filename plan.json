@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:46 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:51 AM)",
   "items": [
    {
     "t": "fire resistance 74 (needs 75)",
@@ -33,7 +33,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:47 AM)",
+  "when": "Her numbers now (Dec 14, 10:52 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -215,8 +215,12 @@
   ]
  },
  {
-  "when": "Just found: 47 items since the last full inventory, scored as they came in",
+  "when": "Just found: 49 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:51 AM  Carrion Barb Colossus Voulge (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:46 AM  Carrion Barb Colossus Voulge (rare): kept in the shared box",
     "done": false
@@ -310,11 +314,7 @@
     "done": false
    },
    {
-    "t": "10:46 AM  Immortal King's Stone Crusher Ogre Maul (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:39 AM  Arcanna's Head Skull Cap (set): kept in the shared box",
+    "t": "10:51 AM  Immortal King's Stone Crusher Ogre Maul (set): kept in the shared box",
     "done": false
    }
   ]
@@ -323,11 +323,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, mana +43, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    }
   ]
