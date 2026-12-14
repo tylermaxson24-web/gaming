@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:42 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:43 AM)",
   "items": [
    {
     "t": "a worn piece is at 4% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:43 AM)",
+  "when": "Her numbers now (Dec 14, 10:45 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 190 sold for 816,539 gold (newest first)",
+  "when": "Sold log: 191 sold for 823,703 gold (newest first)",
   "items": [
+   {
+    "t": "10:44 AM  SOLD Cruel Bastard Sword of the Lamprey for 7,164 gold - it had: +274% Enhanced Damage, 8% Life stolen per hit",
+    "done": true
+   },
    {
     "t": "10:43 AM  SOLD Knight's Great Axe for 2,087 gold - it had: +54% Enhanced Damage, +87 to Attack Rating",
     "done": true
@@ -187,16 +191,16 @@
    {
     "t": "8:40 AM  SOLD Jagged Poleaxe of the Wraith for 3,269 gold - it had: +10% Enhanced Damage, 6% Mana stolen per hit",
     "done": true
-   },
-   {
-    "t": "8:40 AM  SOLD War Scythe of the Leech for 5,036 gold - it had: 5% Life stolen per hit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 42 items since the last full inventory, scored as they came in",
+  "when": "Just found: 45 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:44 AM  Wraith Wing Defender (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:43 AM  Shadow Branch Long War Bow (rare): kept in the shared box",
     "done": false
@@ -292,10 +296,6 @@
    {
     "t": "10:25 AM  Sigon's Guard Tower Shield (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:24 AM  Sigon's Visor Great Helm (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    }
   ]
@@ -574,7 +574,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x3, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x3, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x10: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
