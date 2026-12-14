@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:57 AM)",
+  "when": "Her numbers now (Dec 14, 12:03 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -203,8 +203,12 @@
   ]
  },
  {
-  "when": "Just found: 6 items since the last full inventory, scored as they came in",
+  "when": "Just found: 9 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:00 PM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
+    "done": true
+   },
    {
     "t": "11:56 AM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
     "done": true
@@ -212,6 +216,10 @@
    {
     "t": "11:53 AM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
     "done": true
+   },
+   {
+    "t": "12:00 PM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
+    "done": false
    },
    {
     "t": "11:56 AM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
@@ -227,19 +235,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fire +14, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, fire -10, light +10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, poison -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
