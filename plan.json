@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:26 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:29 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,15 +13,11 @@
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
-   },
-   {
-    "t": "belt has 0 healing potions",
-    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:28 PM)",
+  "when": "Her numbers now (Dec 14, 12:29 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -38,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 203 sold for 900,935 gold (newest first)",
+  "when": "Sold log: 204 sold for 935,935 gold (newest first)",
   "items": [
+   {
+    "t": "12:28 PM  SOLD Saintly Armet for 35,000 gold - it had: +69% Enhanced Defense",
+    "done": true
+   },
    {
     "t": "12:11 PM  SOLD Viridian Plate Mail for 14,019 gold - it had: Poison Resist +13%",
     "done": true
@@ -195,15 +195,11 @@
    {
     "t": "9:47 AM  SOLD Iron Cleaver for 975 gold - it had: +29 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "9:45 AM  SOLD Sallet of Light for 10,142 gold - it had: +15 to Attack Rating, +1 to Light Radius",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 29 items since the last full inventory, scored as they came in",
+  "when": "Just found: 31 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:24 PM  Storm Needle Large Siege Bow (rare): kept in the shared box",
@@ -270,6 +266,10 @@
     "done": false
    },
    {
+    "t": "12:28 PM  Demon Machine Chu-Ko-Nu (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "12:24 PM  Windhammer Ogre Maul (unique): best in the stash for: Shapeshift Druid",
     "done": false
    },
@@ -291,19 +291,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fcr -20, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, cold -5, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, cold +8, poison -10, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, poison -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    }
   ]
