@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:55 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:59 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 3:58 PM)",
+  "when": "Her numbers now (Dec 14, 4:00 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 233 sold for 1,103,921 gold (newest first)",
+  "when": "Sold log: 234 sold for 1,104,880 gold (newest first)",
   "items": [
+   {
+    "t": "3:59 PM  SOLD Broad Axe of Restoration for 959 gold - it had: Repairs 1 durability in 20 seconds",
+    "done": true
+   },
    {
     "t": "3:57 PM  SOLD Jade Skull Cap of Self-Repair for 510 gold - it had: Poison Resist +22%, Repairs 1 durability in 33 seconds",
     "done": true
@@ -191,15 +195,11 @@
    {
     "t": "12:44 PM  KEPT Lapis Tigulated Mail of Amicae (priced 30,000 or more) - Cold Resist +11%, Damage Reduced by 12",
     "done": false
-   },
-   {
-    "t": "12:43 PM  SOLD War Javelin of Lightning for 3,555 gold - it had: Adds 1-14 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 32 items since the last full inventory, scored as they came in",
+  "when": "Just found: 35 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:57 PM  Ghoul Scalpel Claymore (rare): kept in the shared box",
@@ -275,19 +275,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, mana +43, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, fire +14, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fire +14, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, cold +8, fire -10, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
