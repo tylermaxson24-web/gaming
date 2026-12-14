@@ -1,163 +1,47 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:07 PM)",
+  "when": "Her numbers now (Dec 13, 9:11 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 60, lightning 85 (her floors: fire and lightning 75, cold 50)",
+    "t": "Resistances in Hell: fire 84, cold 50, lightning 75, poison 17 (75 is the cap)",
     "done": true
    },
    {
     "t": "Life 1007, mana 435, about 18 mana back per second",
     "done": true
-   },
-   {
-    "t": "Vital signs at 9:07 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
-    "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 27 sold for 104,415 gold (newest first)",
+  "when": "Selling is on - nothing sold yet",
   "items": [
    {
-    "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
-    "done": true
-   },
-   {
-    "t": "4:48 PM  SOLD Broad Sword of Slaughter for 714 gold - it had: +19 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "4:46 PM  SOLD Bastard Sword of Amplify Damage for 1,547 gold - it had: 5% Chance to cast level 1 Amplify Damage on striking",
-    "done": true
-   },
-   {
-    "t": "4:46 PM  SOLD Static Giant Sword for 1,426 gold - it had: Adds 1-95 lightning damage",
-    "done": true
-   },
-   {
-    "t": "4:46 PM  KEPT Priest's Pavise of the Colossus (skill bonus) - +2 to Paladin Skill Levels, +45 to Life",
+    "t": "Only plain blue weapons and armor picked up that game can be sold. Every sale will be listed here with its stats.",
     "done": false
-   },
-   {
-    "t": "4:37 PM  SOLD Bone Shield of Frost Shield for 2,448 gold - it had: 5% Chance to cast level 3 Frost Nova when struck",
-    "done": true
-   },
-   {
-    "t": "4:36 PM  SOLD Long War Bow of the Sun for 3,079 gold - it had: 5% Bonus to Attack Rating, +5 to Light Radius",
-    "done": true
-   },
-   {
-    "t": "4:24 PM  SOLD Balanced Axe of the Lamprey for 2,430 gold - it had: 8% Life stolen per hit",
-    "done": true
-   },
-   {
-    "t": "4:24 PM  KEPT King's Poignard (ethereal) - +88% Enhanced Damage, +137 to Attack Rating, Ethereal (Cannot be Repaired)",
-    "done": false
-   },
-   {
-    "t": "4:14 PM  SOLD Gothic Shield of the Ox for 5,987 gold - it had: +9 to Strength",
-    "done": true
-   },
-   {
-    "t": "4:11 PM  SOLD Warrior's Crossbow of the Glacier for 5,835 gold - it had: +36% Enhanced Damage, +48 to Attack Rating, Adds 2-5 cold damage",
-    "done": true
-   },
-   {
-    "t": "3:35 PM  SOLD Long Battle Bow of Shock for 839 gold - it had: Adds 1-6 lightning damage",
-    "done": true
-   },
-   {
-    "t": "3:31 PM  SOLD Bearded Axe of Storms for 2,046 gold - it had: Adds 1-50 lightning damage",
-    "done": true
-   },
-   {
-    "t": "3:27 PM  SOLD Pike of Frost for 2,376 gold - it had: +1 cold damage",
-    "done": true
-   },
-   {
-    "t": "3:26 PM  SOLD Breast Plate of the Tiger for 7,022 gold - it had: +21 to Life",
-    "done": true
-   },
-   {
-    "t": "3:25 PM  SOLD Merciless Pike of the Leech for 4,197 gold - it had: +100% Enhanced Damage, 5% Life stolen per hit",
-    "done": true
-   },
-   {
-    "t": "3:23 PM  KEPT Chaos Armor of Equilibrium (priced 30,000 or more) - +17% Faster Hit Recovery",
-    "done": false
-   },
-   {
-    "t": "3:19 PM  SOLD Plate Mail of Regeneration for 28,227 gold - it had: Replenish Life +4",
-    "done": true
-   },
-   {
-    "t": "3:19 PM  SOLD Blessed Kite Shield for 1,252 gold - it had: +61% Enhanced Defense",
-    "done": true
-   },
-   {
-    "t": "3:16 PM  SOLD Strange Military Pick of Craftmanship for 2,536 gold - it had: +1 to Maximum Damage, +254 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "3:13 PM  SOLD Consecrated Partizan for 4,807 gold - it had: +51% Damage to Undead, +26 to Attack Rating against Undead",
-    "done": true
-   },
-   {
-    "t": "3:13 PM  SOLD Tangerine Giant Sword for 836 gold - it had: Lightning Resist +6%",
-    "done": true
-   },
-   {
-    "t": "3:10 PM  SOLD Beryl Cudgel of the Locust for 1,222 gold - it had: 7% Life stolen per hit, Poison Resist +5%, +50% Damage to Undead",
-    "done": true
-   },
-   {
-    "t": "3:06 PM  SOLD Tangerine Balanced Axe of Gore for 1,992 gold - it had: +10 to Maximum Damage, Lightning Resist +7%",
-    "done": true
-   },
-   {
-    "t": "3:03 PM  SOLD Massive Gladius for 439 gold - it had: +56% Enhanced Damage",
-    "done": true
-   },
-   {
-    "t": "3:03 PM  KEPT Artisan's Giant Axe (3 or more sockets) - Socketed (3)",
-    "done": false
-   },
-   {
-    "t": "3:02 PM  SOLD Strange Great Axe of the Leech for 4,837 gold - it had: +188 to Attack Rating, 5% Life stolen per hit",
-    "done": true
-   },
-   {
-    "t": "3:01 PM  KEPT Tigulated Mail of Might (priced 30,000 or more) - +3 to Strength",
-    "done": false
-   },
-   {
-    "t": "3:00 PM  SOLD Tower Shield of the Ox for 2,735 gold - it had: +8 to Strength",
-    "done": true
-   },
-   {
-    "t": "1:58 PM  SOLD Voulge of the Locust for 1,539 gold - it had: 7% Life stolen per hit",
-    "done": true
-   },
-   {
-    "t": "1:57 PM  SOLD Fuscina of Pestilence for 9,074 gold - it had: +50 poison damage over 5 seconds",
-    "done": true
-   },
-   {
-    "t": "1:56 PM  SOLD Master's Battle Axe for 2,450 gold - it had: +150% Enhanced Damage, +200 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 8 items since the last full inventory, scored as they came in",
+  "when": "Just found: 11 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:09 PM  Wraith Thirst Grim Scythe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:09 PM  Cruel Quill Blade Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:06 PM  Shadow Mangler Martel de Fer (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:09 PM  Sigon's Guard Tower Shield (set): kept in the shared box",
     "done": false
    },
    {
@@ -178,7 +62,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
     "done": false
    }
   ]
