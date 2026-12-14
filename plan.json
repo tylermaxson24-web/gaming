@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:35 PM)",
+  "when": "Her numbers now (Dec 14, 1:37 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 222 sold for 1,027,880 gold (newest first)",
+  "when": "Sold log: 223 sold for 1,029,216 gold (newest first)",
   "items": [
+   {
+    "t": "1:36 PM  SOLD Hawkeye War Axe for 1,336 gold - it had: +522 to Attack Rating (Based on Character Level)",
+    "done": true
+   },
    {
     "t": "1:34 PM  SOLD Hawkeye Throwing Spear for 1,716 gold - it had: +522 to Attack Rating (Based on Character Level)",
     "done": true
@@ -191,15 +195,11 @@
    {
     "t": "11:06 AM  SOLD Tangerine Crown of Nova Shield for 9,530 gold - it had: 14% Chance to cast level 5 Nova when struck, Lightning Resist +9%",
     "done": true
-   },
-   {
-    "t": "11:03 AM  SOLD Balanced Knife of Shock for 1,055 gold - it had: Adds 1-6 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 43 items since the last full inventory, scored as they came in",
+  "when": "Just found: 45 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:34 PM  Cruel Impaler Highland Blade (rare): kept in the shared box",
@@ -290,15 +290,15 @@
     "done": false
    },
    {
+    "t": "1:36 PM  Lance of Yaggai Spetum (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "1:27 PM  Carin Shard Petrified Wand (unique): best in the stash for: Summon Necromancer",
     "done": false
    },
    {
     "t": "1:01 PM  Blood Crescent Scimitar (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:01 PM  Butcher's Pupil Cleaver (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, cold -5, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, light +10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, fire -10, light +10, poison -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    }
   ]
