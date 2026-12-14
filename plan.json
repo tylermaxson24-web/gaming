@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:14 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:17 AM)",
   "items": [
    {
     "t": "a worn piece is at 4% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:17 AM)",
+  "when": "Her numbers now (Dec 14, 10:18 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 185 sold for 793,373 gold (newest first)",
+  "when": "Sold log: 186 sold for 793,741 gold (newest first)",
   "items": [
+   {
+    "t": "10:18 AM  SOLD Edge Bow of Gore for 368 gold - it had: +8 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "10:16 AM  SOLD Hatchet of Shock for 450 gold - it had: Adds 1-7 lightning damage",
     "done": true
@@ -187,15 +191,11 @@
    {
     "t": "8:23 AM  SOLD Shamshir of Vileness for 914 gold - it had: Prevent Monster Heal",
     "done": true
-   },
-   {
-    "t": "8:23 AM  SOLD War Scythe of Gore for 1,918 gold - it had: +10 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 56 items since the last full inventory, scored as they came in",
+  "when": "Just found: 60 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "10:16 AM  Pain Splitter Hatchet (rare): kept in the shared box",
@@ -303,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, poison -14, fire -14, light +15, mf +15, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, cold -1, fire -14, life +6, mf +15, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, str +1, mf -19, mana +24",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, mana +24, str +1, mf -19",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, fire -2, str +10, light -2, cold +3",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, cold +3, fire -2, str +10, light -2",
     "done": false
    }
   ]
