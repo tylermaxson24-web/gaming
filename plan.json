@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 48 items since the last full inventory, scored as they came in",
+  "when": "Just found: 49 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:38 PM  Bone Scratch Trident (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:33 PM  Raven Hood Horned Helm (rare): kept in the shared box",
     "done": false
@@ -282,7 +286,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -17, dex +11",
     "done": false
    }
   ]
