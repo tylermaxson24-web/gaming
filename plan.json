@@ -1,47 +1,15 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:51 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:53 AM)",
   "items": [
-   {
-    "t": "fire resistance -70 (needs 75)",
-    "done": false
-   },
-   {
-    "t": "cold resistance -70 (needs 50)",
-    "done": false
-   },
-   {
-    "t": "lightning resistance -43 (needs 75)",
-    "done": false
-   },
-   {
-    "t": "cast rate 0 (needs 37)",
-    "done": false
-   },
-   {
-    "t": "skill bonus +0 (was +5)",
-    "done": false
-   },
-   {
-    "t": "magic find 6 (was 105)",
-    "done": false
-   },
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
-   },
-   {
-    "t": "belt has 1 healing potions",
-    "done": false
-   },
-   {
-    "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
-    "done": true
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:52 AM)",
+  "when": "Her numbers now (Dec 14, 8:54 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -323,11 +291,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, cold -30, gold +200, mf +31",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, fcr -20, cold -30, mf +31",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -13, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    }
   ]
