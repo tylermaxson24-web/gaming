@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 59 sold for 249,467 gold (newest first)",
+  "when": "Sold log: 57 sold for 242,638 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 6 items since the last full inventory, scored as they came in",
+  "when": "Just found: 9 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:43 PM  Doom Needle Long Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:43 PM  Storm Nock Composite Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:43 PM  Raven Horn Full Helm (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:41 PM  Cruel Bludgeon Battle Staff (rare): kept in the shared box",
     "done": false
@@ -210,11 +222,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
