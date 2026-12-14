@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:16 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:18 AM)",
   "items": [
    {
     "t": "magic find 83 (was 116)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:16 AM)",
+  "when": "Her numbers now (Dec 14, 12:18 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 24 items since the last full inventory, scored as they came in",
+  "when": "Just found: 26 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:18 AM  Corpse Thirst Hurlbat (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:15 AM  Stone Shell Monarch (rare): kept in the shared box",
     "done": false
