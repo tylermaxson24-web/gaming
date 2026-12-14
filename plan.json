@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 33 sold for 122,023 gold (newest first)",
+  "when": "Sold log: 32 sold for 119,466 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -170,15 +170,11 @@
    {
     "t": "1:39 PM  SOLD Falchion of Worth for 419 gold - it had: +2 to Minimum Damage",
     "done": true
-   },
-   {
-    "t": "1:35 PM  SOLD Lord's Mace of Quickness for 2,557 gold - it had: +40% Increased Attack Speed, +67% Enhanced Damage, +109 to Attack Rating, +50% D",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 13 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "8:49 PM  Imp Razor Blade Talons (rare): kept in the shared box",
@@ -210,11 +206,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, mf +31, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, fcr -20, cold -30, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -17, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, fcr +10, mana +43",
     "done": false
    }
   ]
@@ -481,7 +477,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x5, Flawed Diamond x3, Flawed Emerald x7, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x5, Flawed Diamond x3, Flawed Emerald x7, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
