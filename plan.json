@@ -186,8 +186,28 @@
   ]
  },
  {
-  "when": "Just found: 80 items since the last full inventory, scored as they came in",
+  "when": "Just found: 87 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:58 PM  Death Dart Gorgon Crossbow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:58 PM  Wraith Flight Pilum (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:58 PM  Doom Pelt Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:57 PM  Vampirefang Belt of the Whale (magic): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
+   {
+    "t": "9:57 PM  Ghoul Hew Balanced Knife (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:54 PM  Death Suit Scale Mail (rare): kept in the shared box",
     "done": false
@@ -267,26 +287,6 @@
    {
     "t": "9:26 PM  Storm Splitter Devil Star (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:26 PM  Shadow Sever Giant Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:26 PM  Stone Horn Blade Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:21 PM  Armageddon Crest Bone Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:11 PM  Wraith Goad Bec-de-Corbin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:09 PM  Wraith Thirst Grim Scythe (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -17",
     "done": false
    }
   ]
@@ -578,6 +578,10 @@
   "when": "Sets: 27 started, all 32 known",
   "items": [
    {
+    "t": "Berserker's Arsenal 3/3 - complete",
+    "done": true
+   },
+   {
     "t": "Arctic Gear 4/4 - complete",
     "done": true
    },
@@ -603,10 +607,6 @@
    },
    {
     "t": "Infernal Tools 2/3 - missing Infernal Sign",
-    "done": false
-   },
-   {
-    "t": "Berserker's Arsenal 2/3 - missing Berserker's Hauberk",
     "done": false
    },
    {
