@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:41 AM)",
+  "when": "Her numbers now (read by her own check at 5:43 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:41 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:43 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 52 items since the last full inventory, scored as they came in",
+  "when": "Just found: 56 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:42 AM  Raven Scratch Balrog Blade (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:33 AM  Fiend Razor Suwayyah (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "5:12 AM  Eagle Prod Balrog Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:33 AM  Immortal King's Forge War Gauntlets (set): kept in the shared box",
     "done": false
    }
   ]
