@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:00 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:05 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:02 AM)",
+  "when": "Her numbers now (Dec 14, 9:06 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -30,8 +30,16 @@
   ]
  },
  {
-  "when": "Sold log: 166 sold for 711,498 gold (newest first)",
+  "when": "Sold log: 167 sold for 713,096 gold (newest first)",
   "items": [
+   {
+    "t": "9:05 AM  SOLD Jagged War Hammer of Slaughter for 1,598 gold - it had: +18% Enhanced Damage, +18 to Maximum Damage, +50% Damage to Undead",
+    "done": true
+   },
+   {
+    "t": "9:05 AM  KEPT Strong Light Plate of Life (ethereal) - +36% Enhanced Defense, Damage Reduced by 5, Ethereal (Cannot be Repaired)",
+    "done": false
+   },
    {
     "t": "9:01 AM  SOLD Edge Bow of Craftmanship for 345 gold - it had: +1 to Maximum Damage",
     "done": true
@@ -183,20 +191,16 @@
    {
     "t": "6:50 AM  SOLD Light Plate of the Sentinel for 20,903 gold - it had: Magic Damage Reduced by 2",
     "done": true
-   },
-   {
-    "t": "6:50 AM  KEPT Ocher Chaos Armor of Amicae (priced 30,000 or more) - Lightning Resist +18%, Damage Reduced by 15",
-    "done": false
-   },
-   {
-    "t": "6:49 AM  SOLD Bronze Double Axe for 490 gold - it had: +11 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 42 items since the last full inventory, scored as they came in",
+  "when": "Just found: 44 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:05 AM  Hailstone Quill Short Battle Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:01 AM  Grim Hold Demonhide Gloves (rare): kept in the shared box",
     "done": false
@@ -292,10 +296,6 @@
    {
     "t": "8:31 AM  Sigon's Wrap Plated Belt (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "8:23 AM  Arctic Horn Short War Bow (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, gold +200, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, fcr -20, mf +31",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
     "done": false
    }
   ]
