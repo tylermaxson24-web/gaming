@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 13, 11:51 PM)",
+  "when": "Her numbers now (Dec 13, 11:55 PM)",
   "items": [
    {
     "t": "+3 to all skills, 60% faster cast, 133% magic find",
@@ -191,14 +191,43 @@
   ]
  },
  {
-  "when": "Best farming outfit from everything she owns",
+  "when": "Just found: 6 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -17, fcr +10",
+    "t": "11:55 PM  Dire Scratch Stiletto (rare): kept in the shared box",
     "done": false
    },
    {
-    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: mana +38, poison +33, cold -5, mf -10, light -5, fire -5",
+    "t": "11:55 PM  Dire Hew Espandon (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:55 PM  Skull Touch Ring (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:55 PM  Stone Song Great Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:55 PM  Rune Master Ettin Axe (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:55 PM  Seraph's Hymn Amulet (unique): kept in the shared box",
+    "done": false
+   }
+  ]
+ },
+ {
+  "when": "Best farming outfit from everything she owns",
+  "items": [
+   {
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, fcr +10, mana +43",
+    "done": false
+   },
+   {
+    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: cold -5, mf -10, light -5, poison +33, mana +38, fire -5",
     "done": false
    }
   ]
