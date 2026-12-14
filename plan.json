@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:34 AM)",
+  "when": "Her numbers now (read by her own check at 5:41 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,14 +15,22 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:34 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:41 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 119 sold for 480,989 gold (newest first)",
+  "when": "Sold log: 121 sold for 493,364 gold (newest first)",
   "items": [
+   {
+    "t": "5:41 AM  SOLD Flamberge of Swiftness for 7,181 gold - it had: +30% Increased Attack Speed",
+    "done": true
+   },
+   {
+    "t": "5:41 AM  SOLD Steel Battle Hammer for 5,194 gold - it had: +60 to Attack Rating, +50% Damage to Undead",
+    "done": true
+   },
    {
     "t": "5:40 AM  SOLD Rune Bow of Blight for 10,695 gold - it had: +7 poison damage over 3 seconds",
     "done": true
@@ -174,19 +182,11 @@
    {
     "t": "4:11 PM  SOLD Warrior's Crossbow of the Glacier for 5,835 gold - it had: +36% Enhanced Damage, +48 to Attack Rating, Adds 2-5 cold damage",
     "done": true
-   },
-   {
-    "t": "3:35 PM  SOLD Long Battle Bow of Shock for 839 gold - it had: Adds 1-6 lightning damage",
-    "done": true
-   },
-   {
-    "t": "3:31 PM  SOLD Bearded Axe of Storms for 2,046 gold - it had: Adds 1-50 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 51 items since the last full inventory, scored as they came in",
+  "when": "Just found: 52 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:33 AM  Fiend Razor Suwayyah (rare): kept in the shared box",
