@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:39 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:42 AM)",
   "items": [
    {
     "t": "a worn piece is at 4% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:41 AM)",
+  "when": "Her numbers now (Dec 14, 10:42 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 188 sold for 813,729 gold (newest first)",
+  "when": "Sold log: 189 sold for 814,452 gold (newest first)",
   "items": [
+   {
+    "t": "10:41 AM  SOLD Lochaber Axe of Carnage for 723 gold - it had: +12 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "10:40 AM  KEPT Artisan's Yari of Shock (3 or more sockets) - Adds 1-6 lightning damage, Socketed (3)",
     "done": false
@@ -187,16 +191,16 @@
    {
     "t": "8:39 AM  SOLD Bronze Throwing Axe for 602 gold - it had: +17 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "8:39 AM  SOLD Siege Crossbow of Venom for 17,077 gold - it had: +21 poison damage over 4 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 39 items since the last full inventory, scored as they came in",
+  "when": "Just found: 40 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:41 AM  Beast Scratch Voulge (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:40 AM  Cruel Horn Hunter's Bow (rare): kept in the shared box",
     "done": false
@@ -292,10 +296,6 @@
    {
     "t": "10:22 AM  Immortal King's Detail War Belt (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
     "done": false
-   },
-   {
-    "t": "10:40 AM  Blackbog's Sharp Cinquedeas (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    }
   ]
