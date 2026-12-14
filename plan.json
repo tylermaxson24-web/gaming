@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 6:05 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 6:14 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 6:06 PM)",
+  "when": "Her numbers now (Dec 14, 6:14 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -202,19 +202,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, fire +14, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, light +10, fire -10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, cold +8, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    }
   ]
@@ -497,7 +497,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x25, Ral x18, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x25, Ral x16, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
