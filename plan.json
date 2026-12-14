@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:35 PM)",
+  "when": "Her numbers now (read by her own check at 10:38 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:35 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:38 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 71 items since the last full inventory, scored as they came in",
+  "when": "Just found: 76 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:38 PM  Corpse Wrack Throwing Spear (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:36 PM  Shadow Fang Glaive (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "10:22 PM  Brimstone Razor Blade (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:22 PM  Corpse Splitter Bearded Axe (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
