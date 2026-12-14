@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:46 PM)",
+  "when": "Her numbers now (read by her own check at 9:48 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 9:46 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 9:48 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 59 items since the last full inventory, scored as they came in",
+  "when": "Just found: 63 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:47 PM  Corpse Visage Jawbone Visor (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:45 PM  Beast Stinger Balanced Knife (rare): kept in the shared box",
     "done": false
@@ -265,6 +269,14 @@
     "done": false
    },
    {
+    "t": "9:47 PM  Angelic Mantle Ring Mail (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:47 PM  Trang-Oul's Claws Heavy Bracers (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
+   {
     "t": "9:31 PM  Sigon's Sabot Greaves (set): kept in the shared box",
     "done": false
    },
@@ -275,18 +287,6 @@
    {
     "t": "9:26 PM  Sigon's Wrap Plated Belt (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:09 PM  Sigon's Guard Tower Shield (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:03 PM  Trang-Oul's Claws Heavy Bracers (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "9:45 PM  Stone Crusher Legendary Mallet (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, dex +11, fcr +10",
     "done": false
    }
   ]
