@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:39 PM)",
+  "when": "Her numbers now (read by her own check at 7:42 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 100% magic find",
@@ -15,13 +15,13 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:39 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:42 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 60 sold for 250,465 gold (newest first)",
+  "when": "Sold log: 59 sold for 249,467 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "when": "Just found: 6 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:41 PM  Cruel Bludgeon Battle Staff (rare): kept in the shared box",
@@ -210,11 +210,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -17",
     "done": false
    }
   ]
@@ -465,7 +465,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Ruby x3, Chipped Topaz x3, Diamond x8, Emerald x5, Flawed Emerald x7, Flawed Ruby x4, Flawed Sapphire x5: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Ruby x3, Chipped Topaz x3, Diamond x9, Emerald x5, Flawed Emerald x7, Flawed Ruby x4, Flawed Sapphire x5: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
