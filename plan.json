@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:31 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:36 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 3:33 PM)",
+  "when": "Her numbers now (Dec 14, 3:38 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 228 sold for 1,061,410 gold (newest first)",
+  "when": "Sold log: 229 sold for 1,061,977 gold (newest first)",
   "items": [
+   {
+    "t": "3:37 PM  SOLD Short Spear of Butchery for 567 gold - it had: +29 to Maximum Damage",
+    "done": true
+   },
+   {
+    "t": "3:37 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Dimensional Blade of the Wraith (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 7% Mana stolen per hit",
+    "done": false
+   },
    {
     "t": "3:32 PM  SOLD Flail of the Tiger for 1,037 gold - it had: +22 to Life, +50% Damage to Undead",
     "done": true
@@ -187,20 +195,20 @@
    {
     "t": "12:28 PM  SOLD Saintly Armet for 35,000 gold - it had: +69% Enhanced Defense",
     "done": true
-   },
-   {
-    "t": "12:11 PM  SOLD Viridian Plate Mail for 14,019 gold - it had: Poison Resist +13%",
-    "done": true
-   },
-   {
-    "t": "11:46 AM  SOLD Azure Arbalest for 1,561 gold - it had: Cold Resist +7%",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 11 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:37 PM  Viper Grinder Jagged Star (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:37 PM  Bitter Stinger Dacian Falx (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:33 PM  Doom Scalpel Battle Dart (rare): kept in the shared box",
     "done": false
@@ -219,19 +227,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, cold -5, fire +14, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, cold +8, fire -10, light +10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, light +10, cold +8, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    }
   ]
