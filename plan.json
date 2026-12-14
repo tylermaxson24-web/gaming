@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:44 PM)",
+  "when": "Her numbers now (read by her own check at 9:46 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 9:44 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 9:46 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 57 items since the last full inventory, scored as they came in",
+  "when": "Just found: 59 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "9:45 PM  Beast Stinger Balanced Knife (rare): kept in the shared box",
@@ -285,7 +285,7 @@
     "done": false
    },
    {
-    "t": "9:45 PM  Chance Guards Chain Gloves (unique): kept in the shared box",
+    "t": "9:45 PM  Stone Crusher Legendary Mallet (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -17, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, mana +43, dex +11",
     "done": false
    }
   ]
