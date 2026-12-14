@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:30 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:32 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:31 PM)",
+  "when": "Her numbers now (Dec 14, 12:33 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 204 sold for 935,935 gold (newest first)",
+  "when": "Sold log: 205 sold for 941,896 gold (newest first)",
   "items": [
+   {
+    "t": "12:33 PM  SOLD Executioner Sword of Strength for 5,961 gold - it had: +2 to Strength",
+    "done": true
+   },
    {
     "t": "12:28 PM  SOLD Saintly Armet for 35,000 gold - it had: +69% Enhanced Defense",
     "done": true
@@ -191,16 +195,16 @@
    {
     "t": "9:51 AM  SOLD Howling Flail for 1,173 gold - it had: Hit Causes Monster to Flee 50%, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "9:47 AM  SOLD Iron Cleaver for 975 gold - it had: +29 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 36 items since the last full inventory, scored as they came in",
+  "when": "Just found: 38 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:33 PM  Bitter Razor Cestus (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:30 PM  Havoc Nock Gothic Bow (rare): kept in the shared box",
     "done": false
@@ -296,10 +300,6 @@
    {
     "t": "12:08 PM  Infernostride Demonhide Boots (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "12:08 PM  Spire of Honor Lance (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,15 +307,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -13, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, fcr -20, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, light +10, fire -10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, poison -10, light +10",
     "done": false
    },
    {
