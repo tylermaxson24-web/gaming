@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:23 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:24 AM)",
   "items": [
    {
     "t": "a worn piece is at 4% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:24 AM)",
+  "when": "Her numbers now (Dec 14, 10:25 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -32,6 +32,10 @@
  {
   "when": "Sold log: 186 sold for 793,741 gold (newest first)",
   "items": [
+   {
+    "t": "10:24 AM  KEPT Shaman's Barbed Club of Swiftness (skill bonus) - +1 to Druid Skills, +30% Increased Attack Speed, +50% Damage to Undead",
+    "done": false
+   },
    {
     "t": "10:18 AM  SOLD Edge Bow of Gore for 368 gold - it had: +8 to Maximum Damage",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "8:25 AM  SOLD Russet Crown of Sorcery for 4,884 gold - it had: +11 to Energy, Fire Resist +17%",
     "done": true
-   },
-   {
-    "t": "8:23 AM  SOLD Shamshir of Vileness for 914 gold - it had: Prevent Monster Heal",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 10 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:24 AM  Beast Shroud Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:24 AM  Stone Skewer Dirk (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:22 AM  Cruel Fist Quhab (rare): kept in the shared box",
     "done": false
@@ -206,7 +214,15 @@
     "done": false
    },
    {
+    "t": "10:24 AM  Sigon's Visor Great Helm (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "10:22 AM  Immortal King's Detail War Belt (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
+   {
+    "t": "10:24 AM  Goblin Toe Light Plated Boots (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -215,7 +231,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
