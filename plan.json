@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:11 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:14 AM)",
   "items": [
    {
     "t": "a worn piece is at 4% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:14 AM)",
+  "when": "Her numbers now (Dec 14, 10:17 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,16 @@
   ]
  },
  {
-  "when": "Sold log: 183 sold for 792,220 gold (newest first)",
+  "when": "Sold log: 185 sold for 793,373 gold (newest first)",
   "items": [
+   {
+    "t": "10:16 AM  SOLD Hatchet of Shock for 450 gold - it had: Adds 1-7 lightning damage",
+    "done": true
+   },
+   {
+    "t": "10:16 AM  SOLD Beryl War Spear for 703 gold - it had: Poison Resist +7%",
+    "done": true
+   },
    {
     "t": "10:13 AM  SOLD Platinum Composite Bow for 786 gold - it had: +117 to Attack Rating",
     "done": true
@@ -183,20 +191,24 @@
    {
     "t": "8:23 AM  SOLD War Scythe of Gore for 1,918 gold - it had: +10 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "8:19 AM  SOLD War Axe of Evisceration for 1,932 gold - it had: +50 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "8:18 AM  SOLD Spetum of the Leech for 2,471 gold - it had: 4% Life stolen per hit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 52 items since the last full inventory, scored as they came in",
+  "when": "Just found: 56 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:16 AM  Pain Splitter Hatchet (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:16 AM  Ghoul Hew Claymore (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:16 AM  Hailstone Edge Claymore (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:14 AM  Corpse Stinger Balanced Knife (rare): kept in the shared box",
     "done": false
@@ -284,18 +296,6 @@
    {
     "t": "9:38 AM  Viper Hold Gauntlets (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:38 AM  Eagle Quarrel Long War Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:38 AM  Gale Stinger Hydra Edge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:36 AM  Doom Wood Halberd (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, fire -14, life +6, mf +15, light +15, poison -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, poison -14, fire -14, light +15, mf +15, cold -1",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, fcr +10, fire +22, str +1, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, str +1, mf -19, mana +24",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, fire -2, str +10, light -2, poison -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, fire -2, str +10, light -2, cold +3",
     "done": false
    }
   ]
