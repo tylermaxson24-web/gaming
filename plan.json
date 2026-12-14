@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:28 AM)",
+  "when": "Her numbers now (read by her own check at 6:30 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:28 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:30 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,10 +186,23 @@
   ]
  },
  {
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "6:29 AM  Eagle Scythe Claymore (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:29 AM  Frostburn Gauntlets (unique): an upgrade for her - in her best outfit",
+    "done": true
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    }
   ]
