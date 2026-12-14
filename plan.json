@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:58 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:00 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:59 AM)",
+  "when": "Her numbers now (Dec 14, 9:01 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -195,8 +195,16 @@
   ]
  },
  {
-  "when": "Just found: 37 items since the last full inventory, scored as they came in",
+  "when": "Just found: 40 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:00 AM  Wraith Song Reinforced Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:59 AM  Eagle Mangler Military Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:56 AM  Hailstone Aegis Heraldic Shield (rare): kept in the shared box",
     "done": false
@@ -286,11 +294,7 @@
     "done": false
    },
    {
-    "t": "8:25 AM  Black Hades Chaos Armor (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:16 AM  Soulflay Claymore (unique): kept in the shared box",
+    "t": "8:59 AM  Razortail Sharkskin Belt (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -299,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, cold -30, fcr -20, mf +31",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, fcr -20, mf +31, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, dex +11, mana +43",
     "done": false
    }
   ]
