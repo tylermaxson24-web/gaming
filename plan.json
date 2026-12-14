@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 139 sold for 574,539 gold (newest first)",
+  "when": "Sold log: 140 sold for 575,702 gold (newest first)",
   "items": [
+   {
+    "t": "7:35 AM  SOLD Snake's Bone Shield for 1,163 gold - it had: +6 to Mana",
+    "done": true
+   },
+   {
+    "t": "7:35 AM  KEPT Voulge of Firebolts (ethereal) - 10% Chance to cast level 8 Fire Bolt on striking, Ethereal (Cannot be Repaired)",
+    "done": false
+   },
    {
     "t": "7:31 AM  SOLD Short Battle Bow of Slaying for 604 gold - it had: +7 to Maximum Damage",
     "done": true
@@ -174,20 +182,16 @@
    {
     "t": "5:13 AM  KEPT Blessed Gothic Plate (priced 30,000 or more) - +64% Enhanced Defense",
     "done": false
-   },
-   {
-    "t": "1:06 AM  SOLD Bill of Worth for 1,130 gold - it had: +1 to Minimum Damage",
-    "done": true
-   },
-   {
-    "t": "1:06 AM  SOLD Executioner Sword of Carnage for 7,238 gold - it had: +13 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 27 items since the last full inventory, scored as they came in",
+  "when": "Just found: 29 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:35 AM  Grim Skewer Poignard (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:33 AM  Blood Flight Short War Bow (rare): kept in the shared box",
     "done": false
@@ -242,11 +246,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, mf +31, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, mf +31, cold -30, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, dex +11, mana +43",
     "done": false
    }
   ]
