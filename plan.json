@@ -1,26 +1,21 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:18 AM)",
-  "items": [
-   {
-    "t": "magic find 83 (was 116)",
-    "done": false
-   }
-  ]
- },
- {
-  "when": "Her numbers now (Dec 14, 12:18 AM)",
+  "when": "Her numbers now (read by her own check at 12:19 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 50, lightning 75, poison 17 (75 is the cap)",
+    "t": "Resistances in Hell: fire 94, cold 60, lightning 85 (her floors: fire and lightning 75, cold 50)",
     "done": true
    },
    {
     "t": "Life 1007, mana 513, about 21 mana back per second",
+    "done": true
+   },
+   {
+    "t": "Vital signs at 12:19 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -191,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 26 items since the last full inventory, scored as they came in",
+  "when": "Just found: 28 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:19 AM  Cruel Coat Ghost Armor (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:19 AM  Demon Brand Martel de Fer (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:18 AM  Corpse Thirst Hurlbat (rare): kept in the shared box",
     "done": false
