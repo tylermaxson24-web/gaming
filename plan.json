@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 91 items since the last full inventory, scored as they came in",
+  "when": "Just found: 96 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "10:46 PM  Grim Whorl Smoked Sphere (rare): kept in the shared box",
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -17, mana +43",
     "done": false
    }
   ]
@@ -569,7 +569,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x3, Flawed Emerald x7, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x3, Flawed Emerald x8, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
