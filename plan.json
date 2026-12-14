@@ -1,46 +1,34 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:38 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 11:50 AM)",
   "items": [
-   {
-    "t": "cold resistance 42 (needs 50)",
-    "done": false
-   },
-   {
-    "t": "broken gear on slot 9",
-    "done": false
-   },
    {
     "t": "skill bonus +4 (was +5)",
     "done": false
    },
    {
-    "t": "magic find 49 (was 105)",
+    "t": "magic find 65 (was 105)",
     "done": false
    },
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
-   },
-   {
-    "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
-    "done": true
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:48 AM)",
+  "when": "Her numbers now (Dec 14, 11:50 AM)",
   "items": [
    {
-    "t": "+4 to all skills, 50% faster cast, 72% magic find",
+    "t": "+4 to all skills, 50% faster cast, 65% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 74, cold 70, lightning 65, poison 7 (75 is the cap)",
+    "t": "Resistances in Hell: fire 74, cold 55, lightning 65, poison 7 (75 is the cap)",
     "done": false
    },
    {
-    "t": "Life 1003, mana 324, about 14 mana back per second",
+    "t": "Life 1003, mana 337, about 14 mana back per second",
     "done": true
    }
   ]
@@ -211,123 +199,43 @@
   ]
  },
  {
-  "when": "Just found: 45 items since the last full inventory, scored as they came in",
+  "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "11:46 AM  Doom Razor Ancient Axe (rare): kept in the shared box",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
     "done": false
    },
    {
-    "t": "11:40 AM  Corpse Gyre Heavenly Stone (rare): kept in the shared box",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fcr -20, fire +14",
     "done": false
    },
    {
-    "t": "11:40 AM  Grim Dart Stag Bow (rare): kept in the shared box",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, light +10, poison -10, fire -10",
     "done": false
    },
    {
-    "t": "11:25 AM  Corpse Saw Hydra Edge (rare): kept in the shared box",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
-   },
-   {
-    "t": "11:25 AM  Gale Spawn Cleaver (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:25 AM  Storm Fist Suwayyah (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:23 AM  Storm Gyre Sacred Globe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:23 AM  Beast Razor Scimitar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:23 AM  Loath Branch Great Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:21 AM  Raven Rock Cantor Trophy (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:21 AM  Carrion Bludgeon Grave Wand (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:19 AM  Beast Hood Skull Cap (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:19 AM  Eagle Goad Pilum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:15 AM  Plague Brow Skull Cap (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:14 AM  Fiend Thirst Hydra Edge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:14 AM  Cruel Brow Circlet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:12 AM  Demon Needle Great Pilum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:11 AM  Plague Knell Yew Wand (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:35 AM  Dark Adherent Dusk Shroud (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:12 AM  Cleglaw's Tooth Long Sword (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:35 AM  Razortine Trident (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:15 AM  Magewrath Rune Bow (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:12 AM  Axe of Fechmar Large Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:11 AM  Skin of the Vipermagi Serpentskin Armor (unique): an upgrade for her - in her best outfit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Best farming outfit from everything she owns",
+  "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: light +5, poison +5, skills -2, cold +5, mf +33, fire +5",
+    "t": "Wealth runeword (Lem Ko Tir): +40.9% better. NO BASE YET: needs a 3-socket armor",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +35.2% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Duress runeword (Shael Um Thul): +33.9% better. NO BASE YET: needs a 3-socket armor",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, mf +24, fire +10, light +10, poison +10, fcr +30, cold +10",
+    "t": "Prudence runeword (Mal Tir): +31.7% better. Make it in Field Plate @ shared p7 (4,3)",
     "done": false
    }
   ]
@@ -381,43 +289,43 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +58.0% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +48.9% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +53.1% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +46.9% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Metalgrid (unique, Amulet): +48.2% better. +300-350 Defense, All Resistances +25-35, +400-450 Attack Rating Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Skin of the Vipermagi (unique, Serpentskin Armor): +42.7% better. +120% Enhanced Defense, All Resistances +20-35, +30% Faster Cast Rate, Magic Damage Reduced by 9-13, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +47.9% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Duriel's Shell (unique, Cuirass): +40.4% better. +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Resist +50%, Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +42.7% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Wizardspike (unique, Bone Knife): +38.7% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Saracen's Chance (unique, Amulet): +42.1% better. All Resistances +15-25, +12 Strength, +12 Dexterity, +12 Energy, +12 Vitality Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +38.6% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +42.0% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Que-Hegan's Wisdon (unique, Mage Plate): +38.1% better. +20% Faster Cast Rate, +3 Mana after each Kill, Magic Damage Reduced by 6-10, +15 Energy, +20% Faster Hit Recovery, +140 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Highlord's Wrath (unique, Amulet): +41.9% better. Lightning Resist +35%, +20% Attack Speed, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +35.6% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +38.0% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Goldskin (unique, Full Plate Mail): +33.2% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +37.7% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +31.9% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -495,35 +403,35 @@
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Skin of the Vipermagi Serpentskin Armor (+1 skills, 30% cast, 24% magic find, all resists +20); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
+    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast); shield Tiamat's Rebuke Dragon Shield (all resists +32); armor Hawkmail Scale Mail (cannot be frozen)",
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Skin of the Vipermagi Serpentskin Armor (+1 skills, 30% cast, 24% magic find, all resists +20); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Skin of the Vipermagi Serpentskin Armor (+1 skills, 30% cast, 24% magic find, all resists +20); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Skin of the Vipermagi Serpentskin Armor (+1 skills, 30% cast, 24% magic find, all resists +20); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Summon Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Skin of the Vipermagi Serpentskin Armor (+1 skills, 30% cast, 24% magic find, all resists +20); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Summon Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Bone Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Skin of the Vipermagi Serpentskin Armor (+1 skills, 30% cast, 24% magic find, all resists +20); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Bone Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Hammer Paladin: armor Skin of the Vipermagi Serpentskin Armor (+1 skills, 30% cast, 24% magic find, all resists +20); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); weapon Spectral Shard Blade (50% cast, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); weapon Spectral Shard Blade (50% cast, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Trap Assassin: armor Skin of the Vipermagi Serpentskin Armor (+1 skills, 30% cast, 24% magic find, all resists +20); weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    }
   ]
@@ -562,10 +470,6 @@
    {
     "t": "Keep Small Charm of Sustenance",
     "done": true
-   },
-   {
-    "t": "To the shared box: Small Charm of Strength - does nothing for her",
-    "done": false
    }
   ]
  },
