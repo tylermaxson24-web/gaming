@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:12 AM)",
+  "when": "Her numbers now (read by her own check at 5:14 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:12 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:14 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -23,6 +23,10 @@
  {
   "when": "Sold log: 106 sold for 425,338 gold (newest first)",
   "items": [
+   {
+    "t": "5:13 AM  KEPT Blessed Gothic Plate (priced 30,000 or more) - +64% Enhanced Defense",
+    "done": false
+   },
    {
     "t": "1:06 AM  SOLD Bill of Worth for 1,130 gold - it had: +1 to Minimum Damage",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "3:02 PM  SOLD Strange Great Axe of the Leech for 4,837 gold - it had: +188 to Attack Rating, 5% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "3:01 PM  KEPT Tigulated Mail of Might (priced 30,000 or more) - +3 to Strength",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "when": "Just found: 7 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:13 AM  Bone Scythe Scythe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:12 AM  Raven Skewer Throwing Spear (rare): kept in the shared box",
     "done": false
