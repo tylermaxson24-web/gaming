@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 133 sold for 561,780 gold (newest first)",
+  "when": "Sold log: 134 sold for 562,588 gold (newest first)",
   "items": [
+   {
+    "t": "6:59 AM  SOLD Razor Bow of Burning for 808 gold - it had: Adds 5-13 fire damage",
+    "done": true
+   },
    {
     "t": "6:56 AM  SOLD Kris of Ease for 1,033 gold - it had: Requirements -20%",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "12:56 AM  KEPT Mesh Armor of Nova Shield (priced 30,000 or more) - 12% Chance to cast level 4 Nova when struck",
     "done": false
-   },
-   {
-    "t": "12:52 AM  SOLD Fool's Large Siege Bow of Quality for 6,172 gold - it had: +43 to Maximum Damage (Based on Character Level), +2 to Maximum Damage, +",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 55 items since the last full inventory, scored as they came in",
+  "when": "Just found: 58 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:58 AM  Stone Mangler Flail (rare): kept in the shared box",
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    }
   ]
