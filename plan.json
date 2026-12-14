@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 78 items since the last full inventory, scored as they came in",
+  "when": "Just found: 82 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:46 PM  Gale Horn Helm (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:46 PM  Demon Gutter Tulwar (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:44 PM  Stone Flange Breast Plate (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "11:30 PM  Havoc Needle Shamshir (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:30 PM  Storm Mar Dirk (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:30 PM  Wraith Stinger Espandon (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -17",
     "done": false
    }
   ]
@@ -451,15 +451,15 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
     "done": false
    },
    {
@@ -467,35 +467,35 @@
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana)",
+    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
@@ -569,7 +569,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x23, Ral x17, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x23, Ral x18, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
