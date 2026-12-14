@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:11 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:13 AM)",
   "items": [
    {
     "t": "magic find 83 (was 116)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:13 AM)",
+  "when": "Her numbers now (Dec 14, 12:14 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -191,8 +191,20 @@
   ]
  },
  {
-  "when": "Just found: 16 items since the last full inventory, scored as they came in",
+  "when": "Just found: 20 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:14 AM  Ghoul Needle Balanced Knife (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:14 AM  Gale Smasher Reinforced Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:14 AM  Eagle Crusher War Scepter (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:13 AM  Raven Thirst Scythe (rare): kept in the shared box",
     "done": false
