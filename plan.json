@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 126 sold for 534,413 gold (newest first)",
+  "when": "Sold log: 127 sold for 535,004 gold (newest first)",
   "items": [
+   {
+    "t": "6:40 AM  SOLD Platinum Long Bow of Worth for 591 gold - it had: +1 to Minimum Damage, +120 to Attack Rating",
+    "done": true
+   },
    {
     "t": "6:38 AM  SOLD Balanced Axe of Lightning for 1,770 gold - it had: Adds 1-9 lightning damage",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "4:46 PM  SOLD Static Giant Sword for 1,426 gold - it had: Adds 1-95 lightning damage",
     "done": true
-   },
-   {
-    "t": "4:46 PM  KEPT Priest's Pavise of the Colossus (skill bonus) - +2 to Paladin Skill Levels, +45 to Life",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 17 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:39 AM  Dread Stinger Flamberge (rare): kept in the shared box",
@@ -206,7 +206,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    }
   ]
