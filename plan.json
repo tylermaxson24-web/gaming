@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 52 sold for 206,593 gold (newest first)",
+  "when": "Sold log: 51 sold for 195,903 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 39 items since the last full inventory, scored as they came in",
+  "when": "Just found: 40 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "8:06 PM  Loath Mallet Great Maul (rare): kept in the shared box",
@@ -258,11 +258,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fcr -20, fire +14, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, mf +8, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, dex +11, fcr +10",
     "done": false
    }
   ]
