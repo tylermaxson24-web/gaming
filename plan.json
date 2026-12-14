@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 34 items since the last full inventory, scored as they came in",
+  "when": "Just found: 38 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:22 PM  Viper Emblem Bone Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:22 PM  Skull Rend Large Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:22 PM  Brimstone Razor Blade (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:22 PM  Corpse Splitter Bearded Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:19 PM  Shadow Song Battle Staff (rare): kept in the shared box",
     "done": false
@@ -271,14 +287,6 @@
    {
     "t": "10:19 PM  The Meat Scraper Lochaber Axe (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:19 PM  Nokozan Relic Amulet (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "10:12 PM  Dark Clan Crusher Cudgel (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -286,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, mana +43, fcr +10",
     "done": false
    }
   ]
