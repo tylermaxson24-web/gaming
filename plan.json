@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 99 sold for 403,039 gold (newest first)",
+  "when": "Sold log: 100 sold for 409,211 gold (newest first)",
   "items": [
+   {
+    "t": "12:52 AM  SOLD Fool's Large Siege Bow of Quality for 6,172 gold - it had: +43 to Maximum Damage (Based on Character Level), +2 to Maximum Damage, +",
+    "done": true
+   },
    {
     "t": "12:49 AM  SOLD Iron War Hammer for 1,332 gold - it had: +28 to Attack Rating, +50% Damage to Undead",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "1:44 PM  SOLD Brutal Brandistock of the Lamprey for 2,995 gold - it had: +42% Enhanced Damage, 9% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "1:41 PM  SOLD Merciless Claymore of Quality for 1,294 gold - it had: +85% Enhanced Damage, +2 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 82 items since the last full inventory, scored as they came in",
+  "when": "Just found: 85 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:52 AM  Raven Pelt Splint Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:46 AM  Beast Shell Pavise (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "12:26 AM  Spirit Tower Heraldic Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:26 AM  Spirit Badge Small Shield (rare): kept in the shared box",
     "done": false
    }
   ]
@@ -545,7 +545,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x3, Flawed Emerald x8, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x8, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
