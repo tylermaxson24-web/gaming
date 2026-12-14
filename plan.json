@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:31 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:33 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:33 AM)",
+  "when": "Her numbers now (Dec 14, 9:34 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 168 sold for 727,223 gold (newest first)",
+  "when": "Sold log: 169 sold for 733,812 gold (newest first)",
   "items": [
+   {
+    "t": "9:34 AM  SOLD Ferocious Great Sword of the Giant for 6,589 gold - it had: +138% Enhanced Damage, +14 to Strength",
+    "done": true
+   },
    {
     "t": "9:30 AM  SOLD Sturdy Plate Mail for 14,127 gold - it had: +23% Enhanced Defense",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "6:59 AM  SOLD Razor Bow of Burning for 808 gold - it had: Adds 5-13 fire damage",
     "done": true
-   },
-   {
-    "t": "6:56 AM  SOLD Kris of Ease for 1,033 gold - it had: Requirements -20%",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "when": "Just found: 7 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:34 AM  Dire Lance Harpoon (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:34 AM  Ghoul Lance Maiden Spear (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:30 AM  Rune Strap Belt (rare): kept in the shared box",
     "done": false
@@ -219,11 +227,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    }
   ]
