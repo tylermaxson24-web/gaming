@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 8:43 PM)",
+  "when": "Her numbers now (read by her own check at 8:46 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 8:43 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 8:46 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,14 +186,23 @@
   ]
  },
  {
+  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "Nothing set, unique or rare among them yet",
+    "done": true
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fire +14, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
     "done": false
    }
   ]
