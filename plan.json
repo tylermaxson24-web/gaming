@@ -1,19 +1,15 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:38 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:41 AM)",
   "items": [
    {
     "t": "mercenary dead, revive 50000 not affordable",
-    "done": false
-   },
-   {
-    "t": "belt has 0 healing potions",
     "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:40 AM)",
+  "when": "Her numbers now (Dec 14, 8:42 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -30,8 +26,16 @@
   ]
  },
  {
-  "when": "Sold log: 157 sold for 679,324 gold (newest first)",
+  "when": "Sold log: 159 sold for 687,629 gold (newest first)",
   "items": [
+   {
+    "t": "8:40 AM  SOLD Jagged Poleaxe of the Wraith for 3,269 gold - it had: +10% Enhanced Damage, 6% Mana stolen per hit",
+    "done": true
+   },
+   {
+    "t": "8:40 AM  SOLD War Scythe of the Leech for 5,036 gold - it had: 5% Life stolen per hit",
+    "done": true
+   },
    {
     "t": "8:39 AM  SOLD Bronze Throwing Axe for 602 gold - it had: +17 to Attack Rating",
     "done": true
@@ -183,14 +187,6 @@
    {
     "t": "6:35 AM  SOLD Grim Scythe of Regeneration for 11,742 gold - it had: Replenish Life +3",
     "done": true
-   },
-   {
-    "t": "6:35 AM  SOLD Sturdy Ghost Armor for 19,775 gold - it had: +25% Enhanced Defense",
-    "done": true
-   },
-   {
-    "t": "6:34 AM  KEPT Field Plate of Skill (skill bonus) - +4 to Dexterity",
-    "done": false
    }
   ]
  },
@@ -279,11 +275,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, fcr -20, cold -30, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, fcr -20, gold +200, mf +31",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    }
   ]
