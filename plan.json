@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 76 items since the last full inventory, scored as they came in",
+  "when": "Just found: 78 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "9:54 PM  Death Suit Scale Mail (rare): kept in the shared box",
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, dex +11, fcr +10",
     "done": false
    }
   ]
