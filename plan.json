@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:42 PM)",
+  "when": "Her numbers now (read by her own check at 11:44 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 11:42 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:44 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 76 items since the last full inventory, scored as they came in",
+  "when": "Just found: 78 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:44 PM  Stone Flange Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:44 PM  Rune Cloak Field Plate (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:42 PM  Storm Impaler Rondel (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "11:30 PM  Wraith Stinger Espandon (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:30 PM  Plague Pale Poleaxe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:28 PM  Shadow Veil War Hat (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
