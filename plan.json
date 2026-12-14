@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:39 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:41 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:41 AM)",
+  "when": "Her numbers now (Dec 14, 9:42 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -195,8 +195,12 @@
   ]
  },
  {
-  "when": "Just found: 15 items since the last full inventory, scored as they came in",
+  "when": "Just found: 16 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:41 AM  Bitter Razor War Fist (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:40 AM  Beast Cleaver Bearded Axe (rare): kept in the shared box",
     "done": false
@@ -255,7 +259,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -13, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
     "done": false
    },
    {
