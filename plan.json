@@ -29,7 +29,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:05 AM)",
+  "when": "Her numbers now (Dec 14, 11:07 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -46,8 +46,12 @@
   ]
  },
  {
-  "when": "Sold log: 196 sold for 834,852 gold (newest first)",
+  "when": "Sold log: 197 sold for 844,382 gold (newest first)",
   "items": [
+   {
+    "t": "11:06 AM  SOLD Tangerine Crown of Nova Shield for 9,530 gold - it had: 14% Chance to cast level 5 Nova when struck, Lightning Resist +9%",
+    "done": true
+   },
    {
     "t": "11:03 AM  SOLD Balanced Knife of Shock for 1,055 gold - it had: Adds 1-6 lightning damage",
     "done": true
@@ -203,15 +207,11 @@
    {
     "t": "8:59 AM  SOLD Francisca of Frost for 5,494 gold - it had: Adds 1-2 cold damage",
     "done": true
-   },
-   {
-    "t": "8:55 AM  SOLD Azure Short War Bow of Alacrity for 5,747 gold - it had: +20% Increased Attack Speed, Cold Resist +6%",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 57 items since the last full inventory, scored as they came in",
+  "when": "Just found: 60 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "10:57 AM  Skull Visage Horned Helm (rare): kept in the shared box",
@@ -319,11 +319,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -13, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    }
   ]
