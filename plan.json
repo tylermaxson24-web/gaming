@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:15 AM)",
+  "when": "Her numbers now (read by her own check at 6:16 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:15 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:16 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -182,6 +182,27 @@
    {
     "t": "4:11 PM  SOLD Warrior's Crossbow of the Glacier for 5,835 gold - it had: +36% Enhanced Damage, +48 to Attack Rating, Adds 2-5 cold damage",
     "done": true
+   }
+  ]
+ },
+ {
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "6:15 AM  Bramble Shell Ornate Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:15 AM  Imp Wand Bone Wand (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:15 AM  Brimstone Buckle Belt (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:15 AM  Cathan's Seal Ring (set): kept in the shared box",
+    "done": false
    }
   ]
  },
