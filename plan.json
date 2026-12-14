@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 44 sold for 149,647 gold (newest first)",
+  "when": "Sold log: 43 sold for 148,808 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 63 items since the last full inventory, scored as they came in",
+  "when": "Just found: 66 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "8:26 PM  Rune Slayer Military Pick (rare): kept in the shared box",
@@ -275,18 +275,6 @@
    {
     "t": "7:40 PM  Sigon's Sabot Greaves (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "8:21 PM  Blackleach Blade Bill (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:17 PM  Demon Machine Chu-Ko-Nu (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:04 PM  Ironstone War Hammer (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,11 +282,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fcr -20, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, cold -5, mf +8, fire +14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -17, mana +43, dex +11",
     "done": false
    }
   ]
