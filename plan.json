@@ -21,8 +21,20 @@
   ]
  },
  {
-  "when": "Sold log: 96 sold for 388,573 gold (newest first)",
+  "when": "Sold log: 98 sold for 401,707 gold (newest first)",
   "items": [
+   {
+    "t": "12:46 AM  SOLD Pilum of the Ox for 464 gold - it had: +8 to Strength",
+    "done": true
+   },
+   {
+    "t": "12:45 AM  SOLD Grim Scythe of Frost for 12,670 gold - it had: Adds 1-2 cold damage",
+    "done": true
+   },
+   {
+    "t": "12:45 AM  KEPT Lion Branded Claymore (skill bonus) - +1 to Combat Skills (Paladin Only)",
+    "done": false
+   },
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
     "done": true
@@ -170,24 +182,16 @@
    {
     "t": "1:39 PM  SOLD Falchion of Worth for 419 gold - it had: +2 to Minimum Damage",
     "done": true
-   },
-   {
-    "t": "1:35 PM  SOLD Lord's Mace of Quickness for 2,557 gold - it had: +40% Increased Attack Speed, +67% Enhanced Damage, +109 to Attack Rating, +50% D",
-    "done": true
-   },
-   {
-    "t": "1:32 PM  SOLD Pure Shamshir of Blight for 4,065 gold - it had: +106% Damage to Undead, +114 to Attack Rating against Undead",
-    "done": true
-   },
-   {
-    "t": "1:30 PM  SOLD Sturdy Crown for 4,481 gold - it had: +12% Enhanced Defense",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 77 items since the last full inventory, scored as they came in",
+  "when": "Just found: 79 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:46 AM  Beast Shell Pavise (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:44 AM  Demon Edge Claymore (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "12:26 AM  Spirit Badge Small Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:26 AM  Fiend Stinger Reflex Bow (rare): kept in the shared box",
     "done": false
    }
   ]
