@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:41 PM)",
+  "when": "Her numbers now (read by her own check at 10:45 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:41 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:45 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 85 items since the last full inventory, scored as they came in",
+  "when": "Just found: 89 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:46 PM  Grim Whorl Smoked Sphere (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:46 PM  Bitter Breaker Devil Star (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:46 PM  Corpse Shroud Templar Coat (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:46 PM  Gale Circlet Totemic Mask (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:43 PM  Stone Impaler Scythe (rare): kept in the shared box",
     "done": false
@@ -271,22 +287,6 @@
    {
     "t": "10:29 PM  Bone Pelt Breast Plate (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:27 PM  Blood Branch Battle Staff (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:27 PM  Carrion Razor Blade Talons (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:26 PM  Death Bludgeon Thunder Maul (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:26 PM  Hailstone Loom Long Bow (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, fcr +10, dex +11",
     "done": false
    }
   ]
