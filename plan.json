@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 56 sold for 241,906 gold (newest first)",
+  "when": "Sold log: 55 sold for 235,176 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 20 items since the last full inventory, scored as they came in",
+  "when": "Just found: 23 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:43 PM  Doom Needle Long Sword (rare): kept in the shared box",
@@ -213,6 +213,10 @@
     "done": false
    },
    {
+    "t": "7:56 PM  Griswold's Edge Broad Sword (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "7:40 PM  The General's Tan Do Li Ga Flail (unique): kept in the shared box",
     "done": false
    }
@@ -222,11 +226,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, fcr -20, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -17, dex +11, mana +43",
     "done": false
    }
   ]
