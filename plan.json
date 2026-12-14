@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 68 sold for 302,236 gold (newest first)",
+  "when": "Sold log: 67 sold for 301,914 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 72 items since the last full inventory, scored as they came in",
+  "when": "Just found: 74 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:12 PM  Corpse Song Hatchet Hands (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:12 PM  Imp Touch Light Gauntlets (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:11 PM  Demon Stinger Hyperion Javelin (rare): kept in the shared box",
     "done": false
@@ -270,10 +278,6 @@
    },
    {
     "t": "6:22 PM  Pain Hand Heavy Gloves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:22 PM  Death Crest Crown (rare): kept in the shared box",
     "done": false
    }
   ]
