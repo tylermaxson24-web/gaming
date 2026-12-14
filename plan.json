@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:34 AM)",
+  "when": "Her numbers now (Dec 14, 9:37 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -195,8 +195,12 @@
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:36 AM  Doom Wood Halberd (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:34 AM  Dire Lance Harpoon (rare): kept in the shared box",
     "done": false
@@ -227,11 +231,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    }
   ]
