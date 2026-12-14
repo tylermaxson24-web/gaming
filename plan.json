@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:49 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:52 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:52 PM)",
+  "when": "Her numbers now (Dec 14, 1:53 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -199,8 +199,20 @@
   ]
  },
  {
-  "when": "Just found: 63 items since the last full inventory, scored as they came in",
+  "when": "Just found: 67 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:53 PM  Storm Bite Scissors Katar (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:53 PM  Skull Gutter Long Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:53 PM  Bitter Fletch Diamond Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:51 PM  Wraith Dart Composite Bow (rare): kept in the shared box",
     "done": false
@@ -288,18 +300,6 @@
    {
     "t": "1:18 PM  Fiend Wrap Breast Plate (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "1:18 PM  Wraith Fletch Arbalest (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:18 PM  Cruel Jack Wyrmhide (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:58 PM  Rune Prod Colossus Voulge (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, mf +8, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, light +10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, light +10, fire -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    }
   ]
