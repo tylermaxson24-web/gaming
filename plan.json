@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 5:50 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 5:52 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 5:52 PM)",
+  "when": "Her numbers now (Dec 14, 5:55 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 243 sold for 1,200,344 gold (newest first)",
+  "when": "Sold log: 244 sold for 1,203,892 gold (newest first)",
   "items": [
+   {
+    "t": "5:53 PM  SOLD Bronze Ancient Sword for 3,548 gold - it had: +13 to Attack Rating",
+    "done": true
+   },
    {
     "t": "4:39 PM  SOLD War Scythe of Evisceration for 2,572 gold - it had: +46 to Maximum Damage",
     "done": true
@@ -191,16 +195,20 @@
    {
     "t": "1:32 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) King's Two-Handed Sword of the Lamprey (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +84% Enhanced Damage, +149 to Attack Rating",
     "done": false
-   },
-   {
-    "t": "1:30 PM  SOLD Cudgel of Firebolts for 735 gold - it had: 5% Chance to cast level 3 Fire Bolt on attack, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 9 items since the last full inventory, scored as they came in",
+  "when": "Just found: 12 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:54 PM  Fiend Blow Morning Star (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:54 PM  Corpse Needle Bone Knife (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:52 PM  Carrion Wood Petrified Wand (rare): kept in the shared box",
     "done": false
@@ -227,19 +235,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, poison -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, cold +8, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    }
   ]
