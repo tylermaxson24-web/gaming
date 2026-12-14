@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:31 PM)",
+  "when": "Her numbers now (Dec 14, 4:33 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -36,6 +36,14 @@
  {
   "when": "Sold log: 240 sold for 1,178,178 gold (newest first)",
   "items": [
+   {
+    "t": "4:33 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Poleaxe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 6% Life stolen per hit",
+    "done": false
+   },
+   {
+    "t": "4:31 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  War Spear of Alacrity (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +20% Increased Attack Speed",
+    "done": false
+   },
    {
     "t": "4:28 PM  SOLD Silver Heavy Crossbow for 3,555 gold - it had: +75 to Attack Rating",
     "done": true
@@ -187,20 +195,16 @@
    {
     "t": "1:22 PM  SOLD Barbed Club of Measure for 584 gold - it had: +3 to Minimum Damage, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "1:21 PM  KEPT Expert's Flamberge of Gore (skill bonus) - +1 to Combat Skills (Barbarian Only), +9 to Maximum Damag",
-    "done": false
-   },
-   {
-    "t": "1:20 PM  SOLD Merciless Knout for 3,953 gold - it had: +84% Enhanced Damage, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 74 items since the last full inventory, scored as they came in",
+  "when": "Just found: 76 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:31 PM  Ghoul Scratch Harpoon (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:30 PM  Storm Stinger Brandistock (rare): kept in the shared box",
     "done": false
@@ -296,10 +300,6 @@
    {
     "t": "3:51 PM  Bramble Spike War Spear (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:45 PM  Viper Bane Reinforced Mace (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, fcr -20, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, fire -10, light +10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, cold +8, poison -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    }
   ]
