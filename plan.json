@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 8:20 PM)",
+  "when": "Her numbers now (read by her own check at 8:24 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 100% magic find",
@@ -15,13 +15,13 @@
     "done": true
    },
    {
-    "t": "Vital signs at 8:20 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 8:24 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 46 sold for 155,248 gold (newest first)",
+  "when": "Sold log: 44 sold for 149,647 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 59 items since the last full inventory, scored as they came in",
+  "when": "Just found: 62 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:25 PM  Corpse Mask Skull Cap (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:22 PM  Bone Jack Ancient Armor (rare): kept in the shared box",
     "done": false
@@ -253,6 +257,10 @@
     "done": false
    },
    {
+    "t": "8:25 PM  Iratha's Cuff Light Gauntlets (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "7:58 PM  Hsarus' Iron Heel Chain Boots (set): kept in the shared box",
     "done": false
    },
@@ -279,14 +287,6 @@
    {
     "t": "8:00 PM  Swordguard Executioner Sword (unique): best in the stash for: Hammer Paladin, Wind Druid",
     "done": false
-   },
-   {
-    "t": "7:56 PM  Griswold's Edge Broad Sword (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:40 PM  The General's Tan Do Li Ga Flail (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,11 +294,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, dex +11, fcr +10",
     "done": false
    }
   ]
@@ -574,6 +574,10 @@
     "done": false
    },
    {
+    "t": "Iratha's Finery 3/4 - missing Iratha's Coil",
+    "done": false
+   },
+   {
     "t": "Milabrega's Regalia 3/4 - missing Milabrega's Diadem",
     "done": false
    },
@@ -595,10 +599,6 @@
    },
    {
     "t": "Death's Disguise 2/3 - missing Death's Hand",
-    "done": false
-   },
-   {
-    "t": "Iratha's Finery 2/4 - missing Iratha's Cuff, Iratha's Coil",
     "done": false
    },
    {
