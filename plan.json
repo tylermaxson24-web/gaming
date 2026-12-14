@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:58 AM)",
+  "when": "Her numbers now (read by her own check at 1:03 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:58 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 1:03 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 102 sold for 415,350 gold (newest first)",
+  "when": "Sold log: 103 sold for 416,024 gold (newest first)",
   "items": [
+   {
+    "t": "1:02 AM  SOLD Brandistock of Strength for 674 gold - it had: +1 to Strength",
+    "done": true
+   },
    {
     "t": "12:57 AM  SOLD Smoking Crystal Sword for 3,203 gold - it had: Adds 75-130 fire damage",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "1:57 PM  SOLD Fuscina of Pestilence for 9,074 gold - it had: +50 poison damage over 5 seconds",
     "done": true
-   },
-   {
-    "t": "1:56 PM  SOLD Master's Battle Axe for 2,450 gold - it had: +150% Enhanced Damage, +200 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 106 items since the last full inventory, scored as they came in",
+  "when": "Just found: 109 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:02 AM  Dread Sever Silver-edged Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:59 AM  Shadow Eye Ring (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "12:29 AM  Dread Fletch Short Siege Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:29 AM  Imp Crest Jawbone Visor (rare): kept in the shared box",
     "done": false
    }
   ]
