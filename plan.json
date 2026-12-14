@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:46 AM)",
+  "when": "Her numbers now (read by her own check at 6:51 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:46 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:51 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 33 items since the last full inventory, scored as they came in",
+  "when": "Just found: 37 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:52 AM  Storm Edge Military Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:52 AM  Blood Bite Military Pick (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:52 AM  Glyph Brogues Wyrmhide Boots (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:46 AM  Skull Casque Skull Cap (rare): kept in the shared box",
     "done": false
@@ -229,6 +241,10 @@
     "done": false
    },
    {
+    "t": "6:52 AM  Suicide Branch Burnt Wand (unique): best in the stash for: Summon Necromancer, Bone Necromancer",
+    "done": false
+   },
+   {
     "t": "6:46 AM  Goldwrap Heavy Belt (unique): kept in the shared box",
     "done": false
    },
@@ -242,7 +258,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    }
   ]
@@ -427,15 +443,15 @@
     "done": false
    },
    {
+    "t": "Summon Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
+    "t": "Bone Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
     "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
-    "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
-    "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
