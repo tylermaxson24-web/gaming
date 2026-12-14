@@ -33,7 +33,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:52 AM)",
+  "when": "Her numbers now (Dec 14, 10:55 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -50,8 +50,20 @@
   ]
  },
  {
-  "when": "Sold log: 191 sold for 823,703 gold (newest first)",
+  "when": "Sold log: 194 sold for 827,812 gold (newest first)",
   "items": [
+   {
+    "t": "10:54 AM  SOLD Soldier's Double Axe for 927 gold - it had: +42% Enhanced Damage, +76 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "10:54 AM  SOLD Silver Battle Sword for 2,726 gold - it had: +62 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "10:54 AM  SOLD Two-Handed Sword of Worth for 456 gold - it had: +2 to Minimum Damage",
+    "done": true
+   },
    {
     "t": "10:44 AM  SOLD Cruel Bastard Sword of the Lamprey for 7,164 gold - it had: +274% Enhanced Damage, 8% Life stolen per hit",
     "done": true
@@ -199,23 +211,11 @@
    {
     "t": "8:47 AM  SOLD Strange Fuscina of Measure for 3,552 gold - it had: +3 to Minimum Damage, +198 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "8:46 AM  SOLD Executioner Sword of Firebolts for 7,158 gold - it had: 10% Chance to cast level 4 Fire Bolt on attack",
-    "done": true
-   },
-   {
-    "t": "8:45 AM  SOLD Great Axe of Strength for 1,071 gold - it had: +1 to Strength",
-    "done": true
-   },
-   {
-    "t": "8:40 AM  SOLD Jagged Poleaxe of the Wraith for 3,269 gold - it had: +10% Enhanced Damage, 6% Mana stolen per hit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 49 items since the last full inventory, scored as they came in",
+  "when": "Just found: 50 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "10:51 AM  Carrion Barb Colossus Voulge (rare): kept in the shared box",
@@ -323,11 +323,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    }
   ]
