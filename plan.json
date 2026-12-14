@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 98 sold for 401,707 gold (newest first)",
+  "when": "Sold log: 99 sold for 403,039 gold (newest first)",
   "items": [
+   {
+    "t": "12:49 AM  SOLD Iron War Hammer for 1,332 gold - it had: +28 to Attack Rating, +50% Damage to Undead",
+    "done": true
+   },
    {
     "t": "12:46 AM  SOLD Pilum of the Ox for 464 gold - it had: +8 to Strength",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "1:41 PM  SOLD Merciless Claymore of Quality for 1,294 gold - it had: +85% Enhanced Damage, +2 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "1:39 PM  SOLD Falchion of Worth for 419 gold - it had: +2 to Minimum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 80 items since the last full inventory, scored as they came in",
+  "when": "Just found: 82 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:46 AM  Beast Shell Pavise (rare): kept in the shared box",
