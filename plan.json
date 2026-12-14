@@ -1,27 +1,27 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 8:46 PM)",
+  "when": "Her numbers now (read by her own check at 9:02 PM)",
   "items": [
    {
-    "t": "+5 to all skills, 80% faster cast, 100% magic find",
+    "t": "+5 to all skills, 60% faster cast, 100% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 90, lightning 85 (her floors: fire and lightning 75, cold 50)",
+    "t": "Resistances in Hell: fire 94, cold 60, lightning 85 (her floors: fire and lightning 75, cold 50)",
     "done": true
    },
    {
-    "t": "Life 1007, mana 311, about 13 mana back per second",
+    "t": "Life 1007, mana 435, about 18 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 8:46 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 9:02 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 30 sold for 117,753 gold (newest first)",
+  "when": "Sold log: 29 sold for 114,758 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -158,51 +158,6 @@
    {
     "t": "1:46 PM  SOLD Sturdy Scale Mail of Stability for 9,655 gold - it had: +24% Faster Hit Recovery, +13% Enhanced Defense",
     "done": true
-   },
-   {
-    "t": "1:44 PM  SOLD Brutal Brandistock of the Lamprey for 2,995 gold - it had: +42% Enhanced Damage, 9% Life stolen per hit",
-    "done": true
-   }
-  ]
- },
- {
-  "when": "Just found: 21 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "8:59 PM  Wraith Loop Ring (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:59 PM  Corpse Razor Wrist Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:49 PM  Imp Razor Blade Talons (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:49 PM  Hailstone Strap Light Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:49 PM  Skull Cowl Skull Cap (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:47 PM  Soul Bite Ogre Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:47 PM  Loath Picket Brandistock (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:47 PM  Pain Splitter Morning Star (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:59 PM  Kuko Shakaku Cedar Bow (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -210,11 +165,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, mf +31, gold +200, cold -30",
-    "done": false
-   },
-   {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -17, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, mana +43, fcr +10",
     "done": false
    }
   ]
@@ -223,7 +174,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +7.2% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +10.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -277,39 +228,43 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +14.0% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +18.8% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +10.1% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +9.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +6.0% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +8.0% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +5.3% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +7.2% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +4.4% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +5.8% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.4% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +5.1% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Bul Katho's Wedding Band (unique, Ring): +3.2% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +4.8% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +2.8% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +4.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +2.3% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Arachnid Mesh (unique, Spiderweb Sash): +3.2% better. +90-120% Enhanced Defense, +20% Faster Cast Rate, +1 All Skills, Slows Target by 10%, +5% Maximum Mana Drops from: only champion and unique packs where she farms now, or act bosses.",
+    "done": false
+   },
+   {
+    "t": "Bul Katho's Wedding Band (unique, Ring): +3.0% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -387,35 +342,35 @@
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Shadow Mark Amulet (+2 skills, all resists +11); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Fire Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Shadow Mark Amulet (+2 skills, all resists +11); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Bone Talisman Amulet (+2 skills, 11% magic find, resists up to +25); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Lightning Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Bone Talisman Amulet (+2 skills, 11% magic find, resists up to +25); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
+    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); armor Darkglow Ring Mail (all resists +10); amulet Rose Branded Amulet of Regeneration (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); weapon Swordguard Executioner Sword (20% block, 20% hit recovery, all resists +14)",
+    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); amulet Rose Branded Amulet of Regeneration (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
+    "t": "Blizzard Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Summon Necromancer: weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
+    "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Bone Necromancer: weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
+    "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Wind Druid: armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Gaean Amulet (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); gloves Frostburn Gauntlets (40% mana)",
+    "t": "Wind Druid: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Gaean Amulet (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    }
   ]
@@ -450,10 +405,6 @@
    {
     "t": "Keep Arcing Grand Charm of Vita",
     "done": true
-   },
-   {
-    "t": "To the shared box: Large Charm of Dexterity - does nothing for her",
-    "done": false
    }
   ]
  },
