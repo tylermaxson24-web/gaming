@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:17 PM)",
+  "when": "Her numbers now (read by her own check at 10:19 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:17 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:19 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 29 items since the last full inventory, scored as they came in",
+  "when": "Just found: 33 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:19 PM  Shadow Song Battle Staff (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:17 PM  Bone Smasher Maul (rare): kept in the shared box",
     "done": false
@@ -261,6 +265,18 @@
     "done": false
    },
    {
+    "t": "10:19 PM  Rusthandle Grand Scepter (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:19 PM  The Meat Scraper Lochaber Axe (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:19 PM  Nokozan Relic Amulet (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
+   {
     "t": "10:12 PM  Dark Clan Crusher Cudgel (unique): kept in the shared box",
     "done": false
    }
@@ -270,7 +286,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -17, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
@@ -427,55 +443,55 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Shapeshift Druid: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Zeal / Smite Paladin: weapon Cruel Executioner Sword (240 avg weapon damage, 279% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Zeal / Smite Paladin: weapon Cruel Executioner Sword (240 avg weapon damage, 279% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Shadow Mark Amulet (+2 skills, all resists +11); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana)",
     "done": false
    },
    {
-    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Gaean Amulet (+3 skills); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Bone Talisman Amulet (+2 skills, 11% magic find, resists up to +25); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); amulet Rose Branded Amulet of Regeneration (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    }
   ]
