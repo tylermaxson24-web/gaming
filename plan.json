@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 8:16 PM)",
+  "when": "Her numbers now (read by her own check at 8:20 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 100% magic find",
@@ -15,13 +15,13 @@
     "done": true
    },
    {
-    "t": "Vital signs at 8:16 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 8:20 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 48 sold for 166,656 gold (newest first)",
+  "when": "Sold log: 47 sold for 160,711 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 54 items since the last full inventory, scored as they came in",
+  "when": "Just found: 57 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:21 PM  Ghoul Song Claymore (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:19 PM  Plague Slayer Battle Axe (rare): kept in the shared box",
     "done": false
@@ -257,6 +261,10 @@
     "done": false
    },
    {
+    "t": "8:21 PM  Blackleach Blade Bill (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "8:17 PM  Demon Machine Chu-Ko-Nu (unique): kept in the shared box",
     "done": false
    },
@@ -282,11 +290,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, fire +14, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fcr -20, fire +14, cold -5",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -17, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
     "done": false
    }
   ]
