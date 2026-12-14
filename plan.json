@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:11 PM)",
+  "when": "Her numbers now (read by her own check at 10:13 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:11 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:13 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 11 items since the last full inventory, scored as they came in",
+  "when": "Just found: 16 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:12 PM  Chaos Loop Ring (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:12 PM  Corpse Cleaver Balanced Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:12 PM  Beast Quill Battle Dart (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:09 PM  Death Edge Gothic Sword (rare): kept in the shared box",
     "done": false
@@ -211,6 +223,10 @@
    {
     "t": "10:09 PM  Sander's Taboo Heavy Gloves (set): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "10:12 PM  Dark Clan Crusher Cudgel (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -218,7 +234,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -17, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -17",
     "done": false
    }
   ]
