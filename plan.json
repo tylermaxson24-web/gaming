@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 107 items since the last full inventory, scored as they came in",
+  "when": "Just found: 111 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:08 AM  Bramble Scythe War Scythe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:06 AM  Glyph Harp Pellet Bow (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "5:46 AM  Raven Mangler Naga (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:46 AM  Gale Crusher Mace (rare): kept in the shared box",
     "done": false
    }
   ]
