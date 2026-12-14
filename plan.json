@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 57 items since the last full inventory, scored as they came in",
+  "when": "Just found: 60 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:00 PM  Corpse Suit Ring Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:58 PM  Brimstone Song Jared's Stone (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "6:47 PM  Isenhart's Case Breast Plate (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:22 PM  Arctic Binding Light Belt (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Sigon's Sabot Greaves for Rune Trample Chain Boots: mf +23, cold -2",
+    "t": "Swap Sigon's Sabot Greaves for Rune Trample Chain Boots: cold -2, mf +23",
     "done": false
    }
   ]
