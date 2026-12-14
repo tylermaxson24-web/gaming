@@ -1,9 +1,13 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:35 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 11:38 AM)",
   "items": [
    {
-    "t": "a worn piece is at 6% durability",
+    "t": "cold resistance 42 (needs 50)",
+    "done": false
+   },
+   {
+    "t": "broken gear on slot 9",
     "done": false
    },
    {
@@ -11,17 +15,21 @@
     "done": false
    },
    {
-    "t": "magic find 72 (was 105)",
+    "t": "magic find 49 (was 105)",
     "done": false
    },
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
+   },
+   {
+    "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
+    "done": true
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:36 AM)",
+  "when": "Her numbers now (Dec 14, 11:39 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 72% magic find",
@@ -295,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: light +5, cold +5, fire +5, skills -2, poison +5, mf +33",
+    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: light +5, poison +5, fire +5, cold +5, mf +33, skills -2",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, cold +10, mf +24, fcr +30, fire +10, skills +1, poison +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, mf +24, poison +10, fire +10, cold +10, fcr +30, skills +1",
     "done": false
    }
   ]
