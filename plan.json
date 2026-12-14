@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:00 AM)",
+  "when": "Her numbers now (Dec 14, 10:01 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 177 sold for 773,589 gold (newest first)",
+  "when": "Sold log: 178 sold for 782,897 gold (newest first)",
   "items": [
+   {
+    "t": "10:01 AM  SOLD Foul Large Siege Bow for 9,308 gold - it had: +12 poison damage over 3 seconds",
+    "done": true
+   },
    {
     "t": "9:56 AM  KEPT Crimson Ornate Plate (priced 30,000 or more) - Fire Resist +5%",
     "done": false
@@ -187,10 +191,6 @@
    {
     "t": "7:45 AM  SOLD Ghost Armor of Protection for 19,883 gold - it had: Damage Reduced by 2",
     "done": true
-   },
-   {
-    "t": "7:43 AM  SOLD Crossbow of the Glacier for 8,581 gold - it had: Adds 2-14 cold damage",
-    "done": true
    }
   ]
  },
@@ -303,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, poison -14, mf +15, life +6, cold -1, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, fire -14, life +6, poison -14, light +15, mf +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, str +1, mf -19, fcr +10, fire +22",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, str +1, mana +24, mf -19",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, poison -2, cold +3, str +10, fire -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, fire -2, str +10, poison -2, light -2",
     "done": false
    }
   ]
