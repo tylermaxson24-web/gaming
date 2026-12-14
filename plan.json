@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 34 items since the last full inventory, scored as they came in",
+  "when": "Just found: 39 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:23 AM  Hailstone Shell Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:23 AM  Rune Reaver Crowbill (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:21 AM  Raven Flight Gothic Bow (rare): kept in the shared box",
     "done": false
@@ -278,10 +286,6 @@
    },
    {
     "t": "12:07 AM  Spirit Knuckle Bramble Mitts (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:10 AM  Berserker's Hatchet Double Axe (set): kept in the shared box",
     "done": false
    }
   ]
