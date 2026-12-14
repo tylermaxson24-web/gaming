@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:13 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 11:19 AM)",
   "items": [
    {
     "t": "a worn piece is at 6% durability",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:17 AM)",
+  "when": "Her numbers now (Dec 14, 11:21 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 72% magic find",
@@ -37,7 +37,7 @@
   "when": "Sold log: 198 sold for 879,382 gold (newest first)",
   "items": [
    {
-    "t": "11:16 AM  KEPT Scale Mail of Skill (skill bonus) - +4 to Dexterity",
+    "t": "11:19 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Voulge of the Leech (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 4% Life stolen per hit",
     "done": false
    },
    {
@@ -199,8 +199,16 @@
   ]
  },
  {
-  "when": "Just found: 15 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:19 AM  Beast Hood Skull Cap (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:19 AM  Eagle Goad Pilum (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:15 AM  Plague Brow Skull Cap (rare): kept in the shared box",
     "done": false
@@ -243,19 +251,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: fire +5, poison +5, mf +33, skills -2, cold +5, light +5",
+    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: poison +5, fire +5, light +5, cold +5, mf +33, skills -2",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, skills +1, fcr +30, poison +10, mf +24, cold +10, light +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +10, fire +10, cold +10, mf +24, light +10, skills +1, fcr +30",
     "done": false
    }
   ]
