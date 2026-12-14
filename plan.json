@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 37 items since the last full inventory, scored as they came in",
+  "when": "Just found: 39 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:06 PM  Loath Mallet Great Maul (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:02 PM  Beast Impaler War Javelin (rare): kept in the shared box",
     "done": false
@@ -258,7 +262,7 @@
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -17, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
     "done": false
    }
   ]
