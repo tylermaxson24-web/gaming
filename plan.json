@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:46 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:49 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:47 PM)",
+  "when": "Her numbers now (Dec 14, 1:50 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -36,6 +36,10 @@
  {
   "when": "Sold log: 225 sold for 1,056,888 gold (newest first)",
   "items": [
+   {
+    "t": "1:49 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Steel Falchion of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed, +54 to Attack Rating",
+    "done": false
+   },
    {
     "t": "1:45 PM  SOLD Francisca of the Ox for 5,652 gold - it had: +7 to Strength",
     "done": true
@@ -191,16 +195,16 @@
    {
     "t": "11:19 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Voulge of the Leech (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 4% Life stolen per hit",
     "done": false
-   },
-   {
-    "t": "11:15 AM  SOLD Dusk Shroud of the Ox for 35,000 gold - it had: +7 to Strength",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 54 items since the last full inventory, scored as they came in",
+  "when": "Just found: 58 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:49 PM  Blood Stinger Pellet Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:45 PM  Skull Gutter Cutlass (rare): kept in the shared box",
     "done": false
@@ -296,10 +300,6 @@
    {
     "t": "12:55 PM  Corpse Flange Scale Mail (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "1:32 PM  Milabrega's Orb Kite Shield (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, cold -5, mf +8, fire +14",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, light +10, fire -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, light +10, cold +8, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    }
   ]
