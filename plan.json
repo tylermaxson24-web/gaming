@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 101 sold for 412,147 gold (newest first)",
+  "when": "Sold log: 102 sold for 415,350 gold (newest first)",
   "items": [
+   {
+    "t": "12:57 AM  SOLD Smoking Crystal Sword for 3,203 gold - it had: Adds 75-130 fire damage",
+    "done": true
+   },
    {
     "t": "12:56 AM  SOLD Large Siege Bow of Thunder for 2,936 gold - it had: Adds 1-18 lightning damage",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "1:56 PM  SOLD Master's Battle Axe for 2,450 gold - it had: +150% Enhanced Damage, +200 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "1:49 PM  SOLD Savage Short Battle Bow for 688 gold - it had: +80% Enhanced Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 97 items since the last full inventory, scored as they came in",
+  "when": "Just found: 101 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:57 AM  Skull Scythe Scythe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:55 AM  Pain Brow Coronet (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "12:28 AM  Pain Nails Mesh Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:28 AM  Havoc Emblem Minion Skull (rare): kept in the shared box",
     "done": false
    }
   ]
