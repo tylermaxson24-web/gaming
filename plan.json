@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:57 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:05 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:03 PM)",
+  "when": "Her numbers now (Dec 14, 12:06 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -203,8 +203,12 @@
   ]
  },
  {
-  "when": "Just found: 9 items since the last full inventory, scored as they came in",
+  "when": "Just found: 12 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:05 PM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
+    "done": true
+   },
    {
     "t": "12:00 PM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
     "done": true
@@ -216,6 +220,10 @@
    {
     "t": "11:53 AM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
     "done": true
+   },
+   {
+    "t": "12:05 PM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
+    "done": false
    },
    {
     "t": "12:00 PM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
@@ -243,11 +251,11 @@
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, poison -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, poison -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    }
   ]
