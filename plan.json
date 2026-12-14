@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 39 items since the last full inventory, scored as they came in",
+  "when": "Just found: 44 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:31 AM  Beast Scratch Wrist Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:31 AM  Dire Flange Ring Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:31 AM  Blood Brand Stalagmite (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:29 AM  Rune Sunder Double Axe (rare): kept in the shared box",
     "done": false
@@ -269,23 +281,11 @@
     "done": false
    },
    {
+    "t": "5:31 AM  Milabrega's Orb Kite Shield (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "5:23 AM  Vidala's Fetlock Light Plated Boots (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:23 AM  Natalya's Shadow Loricated Mail (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:19 AM  Infernal Torch Grim Wand (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:19 AM  Vidala's Fetlock Light Plated Boots (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:26 AM  Nokozan Relic Amulet (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
     "done": false
    }
   ]
