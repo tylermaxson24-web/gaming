@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:04 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:06 AM)",
   "items": [
    {
     "t": "mercenary dead, revive 50000 not affordable",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:06 AM)",
+  "when": "Her numbers now (Dec 14, 8:08 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -191,8 +191,20 @@
   ]
  },
  {
-  "when": "Just found: 76 items since the last full inventory, scored as they came in",
+  "when": "Just found: 80 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:08 AM  Pain Coat Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:07 AM  Rune Edge Bastard Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:07 AM  Demon Splitter War Hammer (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:03 AM  Armageddon Cloak Studded Leather (rare): kept in the shared box",
     "done": false
@@ -280,18 +292,6 @@
    {
     "t": "7:37 AM  Corpse Gnarl Quarterstaff (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "7:37 AM  Dire Horn Full Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:37 AM  Skull Ward Unraveller Head (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:35 AM  Grim Skewer Poignard (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -299,11 +299,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, mf +31, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, cold -30, gold +200, mf +31",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
     "done": false
    }
   ]
