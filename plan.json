@@ -1,21 +1,26 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 8:02 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:04 AM)",
   "items": [
    {
-    "t": "+5 to all skills, 80% faster cast, 105% magic find",
+    "t": "mercenary dead, revive 50000 not affordable",
+    "done": false
+   }
+  ]
+ },
+ {
+  "when": "Her numbers now (Dec 14, 8:06 AM)",
+  "items": [
+   {
+    "t": "+5 to all skills, 80% faster cast, 96% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 90, lightning 85 (her floors: fire and lightning 75, cold 50)",
+    "t": "Resistances in Hell: fire 84, cold 80, lightning 75, poison 17 (75 is the cap)",
     "done": true
    },
    {
     "t": "Life 1003, mana 324, about 14 mana back per second",
-    "done": true
-   },
-   {
-    "t": "Vital signs at 8:02 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -294,11 +299,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, mf +31, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, mf +31, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
     "done": false
    }
   ]
