@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:59 PM)",
+  "when": "Her numbers now (read by her own check at 10:01 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 9:59 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:01 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 91 items since the last full inventory, scored as they came in",
+  "when": "Just found: 94 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:02 PM  Fiend Quill Dirk (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:02 PM  Dread Needle Spear (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:00 PM  Storm Jack Ornate Plate (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "9:31 PM  Soul Bite Battle Dart (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:31 PM  Glyph Thirst Mithril Point (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:29 PM  Dire Bolt Pilum (rare): kept in the shared box",
     "done": false
    }
   ]
