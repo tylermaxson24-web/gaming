@@ -1,6 +1,23 @@
 [
  {
-  "when": "Her numbers now (Dec 14, 3:32 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:31 PM)",
+  "items": [
+   {
+    "t": "skill bonus +4 (was +5)",
+    "done": false
+   },
+   {
+    "t": "magic find 65 (was 105)",
+    "done": false
+   },
+   {
+    "t": "mercenary dead, revive 50000 not affordable",
+    "done": false
+   }
+  ]
+ },
+ {
+  "when": "Her numbers now (Dec 14, 3:33 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -17,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 227 sold for 1,060,373 gold (newest first)",
+  "when": "Sold log: 228 sold for 1,061,410 gold (newest first)",
   "items": [
+   {
+    "t": "3:32 PM  SOLD Flail of the Tiger for 1,037 gold - it had: +22 to Life, +50% Damage to Undead",
+    "done": true
+   },
+   {
+    "t": "3:32 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Iron Cinquedeas of the Vampire (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +37 to Attack Rating, 8% Mana stolen per hit",
+    "done": false
+   },
    {
     "t": "3:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Morning Star of the Vampire (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 9% Mana stolen per hit, +50% Damage to Undead",
     "done": false
@@ -170,20 +195,20 @@
    {
     "t": "11:46 AM  SOLD Azure Arbalest for 1,561 gold - it had: Cold Resist +7%",
     "done": true
-   },
-   {
-    "t": "11:40 AM  SOLD Static Broad Sword for 795 gold - it had: Adds 1-52 lightning damage",
-    "done": true
-   },
-   {
-    "t": "11:35 AM  KEPT Holy Embossed Plate (priced 30,000 or more) - +100% Enhanced Defense",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 7 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:33 PM  Doom Scalpel Battle Dart (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:33 PM  Raven Shield Gargoyle Head (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:30 PM  Viper Saw Ataghan (rare): kept in the shared box",
     "done": false
@@ -194,19 +219,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fcr -20, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, cold +8, poison -10, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, cold +8, fire -10, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
