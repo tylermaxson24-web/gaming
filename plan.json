@@ -1,7 +1,11 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:54 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:58 AM)",
   "items": [
+   {
+    "t": "a worn piece is at 13% durability",
+    "done": false
+   },
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
@@ -9,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:58 AM)",
+  "when": "Her numbers now (Dec 14, 8:59 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -26,8 +30,16 @@
   ]
  },
  {
-  "when": "Sold log: 163 sold for 705,157 gold (newest first)",
+  "when": "Sold log: 165 sold for 711,153 gold (newest first)",
   "items": [
+   {
+    "t": "8:59 AM  SOLD Iron Composite Bow for 502 gold - it had: +37 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "8:59 AM  SOLD Francisca of Frost for 5,494 gold - it had: Adds 1-2 cold damage",
+    "done": true
+   },
    {
     "t": "8:55 AM  SOLD Azure Short War Bow of Alacrity for 5,747 gold - it had: +20% Increased Attack Speed, Cold Resist +6%",
     "done": true
@@ -179,14 +191,6 @@
    {
     "t": "6:43 AM  SOLD Spiked Shield of Health for 906 gold - it had: Damage Reduced by 1",
     "done": true
-   },
-   {
-    "t": "6:42 AM  KEPT Slayer's Spetum of the Bear (skill bonus) - +1 to Barbarian Skill Levels, Knockback",
-    "done": false
-   },
-   {
-    "t": "6:41 AM  SOLD Composite Bow of Frost for 1,184 gold - it had: Adds 1-2 cold damage",
-    "done": true
    }
   ]
  },
@@ -295,11 +299,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, mf +31, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, cold -30, fcr -20, mf +31",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
