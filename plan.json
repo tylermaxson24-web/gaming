@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:56 PM)",
+  "when": "Her numbers now (read by her own check at 6:59 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 53% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:56 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:59 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 55 items since the last full inventory, scored as they came in",
+  "when": "Just found: 57 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:58 PM  Brimstone Song Jared's Stone (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:58 PM  Dire Mask Bone Helm (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:57 PM  Death Fist Gauntlets (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "6:22 PM  Arctic Binding Light Belt (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:53 PM  Husoldal Evo Bec-de-Corbin (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:47 PM  Arioc's Needle Hyperion Spear (unique): kept in the shared box",
     "done": false
    }
   ]
