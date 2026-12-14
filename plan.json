@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:39 PM)",
+  "when": "Her numbers now (read by her own check at 11:42 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 11:39 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:42 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 72 items since the last full inventory, scored as they came in",
+  "when": "Just found: 76 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:42 PM  Storm Impaler Rondel (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:42 PM  Dread Tower Bone Shield (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:39 PM  Brimstone Grasp Heavy Gloves (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "11:28 PM  Shadow Veil War Hat (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:26 PM  Grim Goad Lance (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:26 PM  Blood Carapace Great Hauberk (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -17",
     "done": false
    }
   ]
