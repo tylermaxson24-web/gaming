@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:16 AM)",
+  "when": "Her numbers now (read by her own check at 5:18 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:16 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:18 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 17 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:19 AM  Viper Flange Ring Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:18 AM  Viper Scratch Kris (rare): kept in the shared box",
     "done": false
@@ -226,6 +230,14 @@
    },
    {
     "t": "5:12 AM  Eagle Prod Balrog Spear (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:19 AM  Infernal Torch Grim Wand (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:19 AM  Vidala's Fetlock Light Plated Boots (set): kept in the shared box",
     "done": false
    },
    {
