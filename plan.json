@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:56 AM)",
+  "when": "Her numbers now (Dec 14, 8:58 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 33 items since the last full inventory, scored as they came in",
+  "when": "Just found: 37 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:56 AM  Hailstone Aegis Heraldic Shield (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:48 AM  Havoc Stinger Long Sword (rare): kept in the shared box",
     "done": false
@@ -291,11 +295,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, gold +200, mf +31, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, mf +31, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -13, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
     "done": false
    }
   ]
