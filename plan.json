@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:23 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:26 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:25 PM)",
+  "when": "Her numbers now (Dec 14, 4:27 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 238 sold for 1,158,019 gold (newest first)",
+  "when": "Sold log: 239 sold for 1,174,623 gold (newest first)",
   "items": [
+   {
+    "t": "4:26 PM  SOLD Gothic Axe of the Glacier for 16,604 gold - it had: Adds 4-6 cold damage",
+    "done": true
+   },
    {
     "t": "4:22 PM  SOLD Giant Sword of Thunder for 886 gold - it had: Adds 1-19 lightning damage",
     "done": true
@@ -191,16 +195,20 @@
    {
     "t": "1:18 PM  SOLD Ring Mail of the Squid for 4,613 gold - it had: +62 to Life",
     "done": true
-   },
-   {
-    "t": "1:00 PM  KEPT Master's Battle Hammer of Anthrax (priced 30,000 or more) - +136% Enhanced Damage, +242 to Attack Rating, +100 poison damage over 6 s",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 67 items since the last full inventory, scored as they came in",
+  "when": "Just found: 69 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:26 PM  Storm Shell Mage Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:26 PM  Bramble Shroud Ring Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:24 PM  Storm Crack Flail (rare): kept in the shared box",
     "done": false
@@ -292,14 +300,6 @@
    {
     "t": "3:37 PM  Viper Grinder Jagged Star (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:37 PM  Bitter Stinger Dacian Falx (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:33 PM  Doom Scalpel Battle Dart (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, fire +14, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, fire +14, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, cold +8, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, cold +8, light +10, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    }
   ]
