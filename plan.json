@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:07 AM)",
+  "when": "Her numbers now (Dec 14, 10:09 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 180 sold for 788,855 gold (newest first)",
+  "when": "Sold log: 181 sold for 791,028 gold (newest first)",
   "items": [
+   {
+    "t": "10:08 AM  SOLD Brutal Short Siege Bow for 2,173 gold - it had: +45% Enhanced Damage",
+    "done": true
+   },
    {
     "t": "10:06 AM  SOLD Bearded Axe of the Icicle for 4,569 gold - it had: Adds 1-4 cold damage",
     "done": true
@@ -187,16 +191,24 @@
    {
     "t": "8:03 AM  SOLD Merciless Long Sword for 1,095 gold - it had: +86% Enhanced Damage",
     "done": true
-   },
-   {
-    "t": "8:01 AM  SOLD Crossbow of Quality for 1,240 gold - it had: +2 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 39 items since the last full inventory, scored as they came in",
+  "when": "Just found: 44 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:08 AM  Carrion Mar Pilum (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:08 AM  Skull Song Gothic Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:08 AM  Hailstone Suit Cuirass (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:04 AM  Cruel Crest Sacred Feathers (rare): kept in the shared box",
     "done": false
@@ -284,18 +296,6 @@
    {
     "t": "9:30 AM  Corpse Hide Ring Mail (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:06 AM  Isenhart's Case Breast Plate (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:59 AM  Sigon's Wrap Plated Belt (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:45 AM  Arctic Mitts Light Gauntlets (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, light +15, poison -14, life +6, fire -14, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, light +15, poison -14, mf +15, life +6, cold -1",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, fcr +10, str +1, fire +22, mana +24",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, str +1, mf -19, mana +24, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, light -2, poison -2, fire -2, cold +3",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, light -2, poison -2, str +10, cold +3",
     "done": false
    }
   ]
