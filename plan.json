@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:17 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:19 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:18 PM)",
+  "when": "Her numbers now (Dec 14, 4:19 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -199,8 +199,20 @@
   ]
  },
  {
-  "when": "Just found: 53 items since the last full inventory, scored as they came in",
+  "when": "Just found: 56 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:18 PM  Corpse Thirst Decapitator (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:18 PM  Wraith Shell Linked Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:18 PM  Bitter Horn Arbalest (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:16 PM  Skull Gutter Bone Knife (rare): kept in the shared box",
     "done": false
@@ -288,18 +300,6 @@
    {
     "t": "4:10 PM  Vidala's Barb Long Battle Bow (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:43 PM  Infernal Sign Heavy Belt (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:04 PM  Gleamscythe Falchion (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:54 PM  Skystrike Edge Bow (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,11 +307,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
     "done": false
    },
    {
@@ -319,7 +319,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    }
   ]
