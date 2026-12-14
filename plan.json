@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 104 sold for 416,970 gold (newest first)",
+  "when": "Sold log: 106 sold for 425,338 gold (newest first)",
   "items": [
+   {
+    "t": "1:06 AM  SOLD Bill of Worth for 1,130 gold - it had: +1 to Minimum Damage",
+    "done": true
+   },
+   {
+    "t": "1:06 AM  SOLD Executioner Sword of Carnage for 7,238 gold - it had: +13 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "1:04 AM  SOLD Cedar Bow of Worth for 946 gold - it had: +1 to Minimum Damage",
     "done": true
@@ -174,20 +182,20 @@
    {
     "t": "3:01 PM  KEPT Tigulated Mail of Might (priced 30,000 or more) - +3 to Strength",
     "done": false
-   },
-   {
-    "t": "3:00 PM  SOLD Tower Shield of the Ox for 2,735 gold - it had: +8 to Strength",
-    "done": true
-   },
-   {
-    "t": "1:58 PM  SOLD Voulge of the Locust for 1,539 gold - it had: 7% Life stolen per hit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 112 items since the last full inventory, scored as they came in",
+  "when": "Just found: 116 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:06 AM  Raven Impaler Giant Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:06 AM  Blood Song Blade Talons (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:04 AM  Stone Brogues Boots (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "12:34 AM  Glyph Scratch Blade Talons (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:34 AM  Storm Razor Cestus (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:32 AM  Cruel Mangler Flail (rare): kept in the shared box",
     "done": false
    }
   ]
