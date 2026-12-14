@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 106 sold for 425,338 gold (newest first)",
+  "when": "Sold log: 107 sold for 425,744 gold (newest first)",
   "items": [
+   {
+    "t": "5:15 AM  KEPT Echoing War Hammer (skill bonus) - +3 to Warcries (Barbarian Only), +50% Damage to Undead",
+    "done": false
+   },
+   {
+    "t": "5:14 AM  SOLD Pilum of Venom for 406 gold - it had: +21 poison damage over 4 seconds",
+    "done": true
+   },
    {
     "t": "5:13 AM  KEPT Blessed Gothic Plate (priced 30,000 or more) - +64% Enhanced Defense",
     "done": false
@@ -174,20 +182,20 @@
    {
     "t": "3:03 PM  SOLD Massive Gladius for 439 gold - it had: +56% Enhanced Damage",
     "done": true
-   },
-   {
-    "t": "3:03 PM  KEPT Artisan's Giant Axe (3 or more sockets) - Socketed (3)",
-    "done": false
-   },
-   {
-    "t": "3:02 PM  SOLD Strange Great Axe of the Leech for 4,837 gold - it had: +188 to Attack Rating, 5% Life stolen per hit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 11 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:15 AM  Hailstone Picket Battle Scythe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:15 AM  Corpse Thirst Kris (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:13 AM  Bone Scythe Scythe (rare): kept in the shared box",
     "done": false
@@ -206,6 +214,10 @@
    },
    {
     "t": "5:12 AM  Eagle Prod Balrog Spear (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:15 AM  Stormeye War Scepter (unique): kept in the shared box",
     "done": false
    },
    {
