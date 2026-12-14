@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 121 sold for 493,364 gold (newest first)",
+  "when": "Sold log: 123 sold for 524,881 gold (newest first)",
   "items": [
+   {
+    "t": "6:35 AM  SOLD Grim Scythe of Regeneration for 11,742 gold - it had: Replenish Life +3",
+    "done": true
+   },
+   {
+    "t": "6:35 AM  SOLD Sturdy Ghost Armor for 19,775 gold - it had: +25% Enhanced Defense",
+    "done": true
+   },
    {
     "t": "6:34 AM  KEPT Field Plate of Skill (skill bonus) - +4 to Dexterity",
     "done": false
@@ -174,19 +182,11 @@
    {
     "t": "4:24 PM  SOLD Balanced Axe of the Lamprey for 2,430 gold - it had: 8% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "4:24 PM  KEPT King's Poignard (ethereal) - +88% Enhanced Damage, +137 to Attack Rating, Ethereal (Cannot be Repaired)",
-    "done": false
-   },
-   {
-    "t": "4:14 PM  SOLD Gothic Shield of the Ox for 5,987 gold - it had: +9 to Strength",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 9 items since the last full inventory, scored as they came in",
+  "when": "Just found: 10 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:29 AM  Eagle Scythe Claymore (rare): kept in the shared box",
@@ -202,7 +202,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    }
   ]
