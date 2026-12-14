@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:17 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:20 AM)",
   "items": [
    {
     "t": "mercenary dead, revive 50000 not affordable",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:18 AM)",
+  "when": "Her numbers now (Dec 14, 8:20 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 149 sold for 629,493 gold (newest first)",
+  "when": "Sold log: 150 sold for 631,425 gold (newest first)",
   "items": [
+   {
+    "t": "8:19 AM  SOLD War Axe of Evisceration for 1,932 gold - it had: +50 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "8:18 AM  SOLD Spetum of the Leech for 2,471 gold - it had: 4% Life stolen per hit",
     "done": true
@@ -183,16 +187,16 @@
    {
     "t": "5:36 AM  SOLD Septic Brandistock of the Giant for 2,263 gold - it had: +6 poison damage over 2 seconds, +13 to Strength",
     "done": true
-   },
-   {
-    "t": "5:32 AM  SOLD Kris of Performance for 884 gold - it had: +14 to Minimum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "when": "Just found: 7 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:18 AM  Beast Pelt Scale Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:16 AM  Demon Horn Coronet (rare): kept in the shared box",
     "done": false
@@ -211,11 +215,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, mf +31, cold -30, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, mf +31, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -13, mana +43",
     "done": false
    }
   ]
