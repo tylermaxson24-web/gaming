@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:42 AM)",
+  "when": "Her numbers now (Dec 14, 10:43 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 189 sold for 814,452 gold (newest first)",
+  "when": "Sold log: 190 sold for 816,539 gold (newest first)",
   "items": [
+   {
+    "t": "10:43 AM  SOLD Knight's Great Axe for 2,087 gold - it had: +54% Enhanced Damage, +87 to Attack Rating",
+    "done": true
+   },
    {
     "t": "10:41 AM  SOLD Lochaber Axe of Carnage for 723 gold - it had: +12 to Maximum Damage",
     "done": true
@@ -187,16 +191,16 @@
    {
     "t": "8:40 AM  SOLD War Scythe of the Leech for 5,036 gold - it had: 5% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "8:39 AM  SOLD Bronze Throwing Axe for 602 gold - it had: +17 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 40 items since the last full inventory, scored as they came in",
+  "when": "Just found: 42 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:43 AM  Shadow Branch Long War Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:41 AM  Beast Scratch Voulge (rare): kept in the shared box",
     "done": false
@@ -292,10 +296,6 @@
    {
     "t": "10:24 AM  Sigon's Visor Great Helm (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:22 AM  Immortal King's Detail War Belt (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
    }
   ]
  },
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    }
   ]
