@@ -1,9 +1,9 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:57 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:00 AM)",
   "items": [
    {
-    "t": "a worn piece is at 13% durability",
+    "t": "a worn piece is at 8% durability",
     "done": false
    },
    {
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:57 AM)",
+  "when": "Her numbers now (Dec 14, 10:00 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -195,8 +195,12 @@
   ]
  },
  {
-  "when": "Just found: 28 items since the last full inventory, scored as they came in",
+  "when": "Just found: 32 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:59 AM  Bone Loop Ring (rare): an upgrade for her - in her best outfit",
+    "done": true
+   },
    {
     "t": "9:56 AM  Pain Bite Blade Talons (rare): kept in the shared box",
     "done": false
@@ -274,6 +278,10 @@
     "done": false
    },
    {
+    "t": "9:59 AM  Sigon's Wrap Plated Belt (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "9:45 AM  Arctic Mitts Light Gauntlets (set): kept in the shared box",
     "done": false
    },
@@ -286,11 +294,7 @@
     "done": false
    },
    {
-    "t": "9:51 AM  The Ward Gothic Shield (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "9:40 AM  Nosferatu's Coil Vampirefang Belt (unique): kept in the shared box",
+    "t": "9:59 AM  Atma's Wail Embossed Plate (unique): kept in the shared box",
     "done": false
    }
   ]
@@ -299,11 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, mana +43, fcr +10",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, poison -14, mf +15, life +6, cold -1, fire -14",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, str +1, mf -19, fcr +10, fire +22",
+    "done": false
+   },
+   {
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "done": false
+   },
+   {
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, poison -2, cold +3, str +10, fire -2",
     "done": false
    }
   ]
@@ -312,7 +324,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +8.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +11.8% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -386,6 +398,10 @@
     "done": false
    },
    {
+    "t": "Harlequin Crest (unique, Shako): +4.2% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
     "t": "Bul Katho's Wedding Band (unique, Ring): +3.9% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
@@ -398,7 +414,7 @@
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +1.8% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Credendum (set piece, Mithril Coil): +1.3% better. +50 Defense, +10 Strength, +10 Dexterity, All Resistances +15 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
