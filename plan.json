@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:17 AM)",
+  "when": "Her numbers now (Dec 14, 8:18 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 148 sold for 627,022 gold (newest first)",
+  "when": "Sold log: 149 sold for 629,493 gold (newest first)",
   "items": [
+   {
+    "t": "8:18 AM  SOLD Spetum of the Leech for 2,471 gold - it had: 4% Life stolen per hit",
+    "done": true
+   },
    {
     "t": "8:12 AM  SOLD Bronze Short War Bow of Alacrity for 5,733 gold - it had: +20% Increased Attack Speed, +12 to Attack Rating",
     "done": true
@@ -183,15 +187,11 @@
    {
     "t": "5:32 AM  SOLD Kris of Performance for 884 gold - it had: +14 to Minimum Damage",
     "done": true
-   },
-   {
-    "t": "5:32 AM  SOLD Tangerine Jagged Star of the Titan for 3,221 gold - it had: +19 to Strength, Lightning Resist +10%, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "8:16 AM  Demon Horn Coronet (rare): kept in the shared box",
@@ -211,11 +211,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, mf +31, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, mf +31, cold -30, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
     "done": false
    }
   ]
