@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 3:44 PM)",
+  "when": "Her numbers now (Dec 14, 3:45 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 230 sold for 1,091,437 gold (newest first)",
+  "when": "Sold log: 231 sold for 1,095,843 gold (newest first)",
   "items": [
+   {
+    "t": "3:45 PM  SOLD Victorious Siege Crossbow for 4,406 gold - it had: +2 to Mana after each Kill",
+    "done": true
+   },
+   {
+    "t": "3:44 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Crossbow of Alacrity (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +20% Increased Attack Speed",
+    "done": false
+   },
    {
     "t": "3:42 PM  SOLD Field Plate of Amicae for 29,460 gold - it had: Damage Reduced by 8",
     "done": true
@@ -187,20 +195,16 @@
    {
     "t": "12:35 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Crowbill of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 7% Life stolen per hit",
     "done": false
-   },
-   {
-    "t": "12:33 PM  SOLD War Axe of Craftmanship for 1,125 gold - it had: +1 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "12:33 PM  SOLD Executioner Sword of Strength for 5,961 gold - it had: +2 to Strength",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 17 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:45 PM  Viper Bane Reinforced Mace (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:43 PM  Eagle Visor Full Helm (rare): kept in the shared box",
     "done": false
@@ -243,19 +247,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, mf +8, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, fire -10, cold +8, light +10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, light +10, fire -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    }
   ]
@@ -282,7 +286,7 @@
   ]
  },
  {
-  "when": "Runewords she can make today: 26 of 78 in the game",
+  "when": "Runewords she can make today: 27 of 78 in the game",
   "items": [
    {
     "t": "Ancient's Pledge (Ral Ort Tal)",
@@ -313,15 +317,15 @@
     "done": false
    },
    {
+    "t": "Delirium (Lem Ist Io)",
+    "done": false
+   },
+   {
     "t": "Spirit (Tal Thul Ort Amn)",
     "done": false
    },
    {
     "t": "Insight (Ral Tir Tal Sol)",
-    "done": false
-   },
-   {
-    "t": "Prudence (Mal Tir)",
     "done": false
    }
   ]
@@ -395,7 +399,7 @@
     "done": false
    },
    {
-    "t": "Make Infinity (Ber Mal Ber Ist) in a 4-socket elite polearm (ethereal): Conviction aura: removes cold immunity so Blizzard works everywhere - the end-game weapon Missing runes: Ber x2, Ist x1.",
+    "t": "Make Infinity (Ber Mal Ber Ist) in a 4-socket elite polearm (ethereal): Conviction aura: removes cold immunity so Blizzard works everywhere - the end-game weapon Missing runes: Ber x2.",
     "done": false
    },
    {
