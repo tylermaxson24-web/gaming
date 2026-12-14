@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:44 PM)",
+  "when": "Her numbers now (read by her own check at 11:47 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 11:44 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:47 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 82 items since the last full inventory, scored as they came in",
+  "when": "Just found: 84 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:46 PM  Corpse Suit Diamond Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:46 PM  Gale Horn Helm (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "11:30 PM  Stone Emblem Blade Barrier (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:30 PM  Havoc Needle Shamshir (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
     "done": false
    }
   ]
