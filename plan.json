@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:10 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 11:13 AM)",
   "items": [
    {
     "t": "a worn piece is at 6% durability",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:13 AM)",
+  "when": "Her numbers now (Dec 14, 11:15 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 72% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 197 sold for 844,382 gold (newest first)",
+  "when": "Sold log: 198 sold for 879,382 gold (newest first)",
   "items": [
+   {
+    "t": "11:15 AM  SOLD Dusk Shroud of the Ox for 35,000 gold - it had: +7 to Strength",
+    "done": true
+   },
+   {
+    "t": "11:14 AM  KEPT Russet Armor of Protection (priced 30,000 or more) - Damage Reduced by 2",
+    "done": false
+   },
    {
     "t": "11:06 AM  SOLD Tangerine Crown of Nova Shield for 9,530 gold - it had: 14% Chance to cast level 5 Nova when struck, Lightning Resist +9%",
     "done": true
@@ -187,20 +195,20 @@
    {
     "t": "9:01 AM  SOLD Edge Bow of Craftmanship for 345 gold - it had: +1 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "8:59 AM  SOLD Iron Composite Bow for 502 gold - it had: +37 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "8:59 AM  SOLD Francisca of Frost for 5,494 gold - it had: Adds 1-2 cold damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 8 items since the last full inventory, scored as they came in",
+  "when": "Just found: 13 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:14 AM  Fiend Thirst Hydra Edge (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:14 AM  Cruel Brow Circlet (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:12 AM  Demon Needle Great Pilum (rare): kept in the shared box",
     "done": false
@@ -227,19 +235,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: mf +33, light +5, poison +5, fire +5, cold +5, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: light +5, mf +33, poison +5, skills -2, cold +5, fire +5",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, light +10, poison +10, fire +10, cold +10, skills +1, fcr +30",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, mf +24, fcr +30, cold +10, poison +10, skills +1, fire +10",
     "done": false
    }
   ]
