@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:17 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:18 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,10 +13,10 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:17 AM)",
+  "when": "Her numbers now (Dec 14, 9:18 AM)",
   "items": [
    {
-    "t": "+5 to all skills, 80% faster cast, 105% magic find",
+    "t": "+5 to all skills, 80% faster cast, 96% magic find",
     "done": true
    },
    {
@@ -195,119 +195,14 @@
   ]
  },
  {
-  "when": "Just found: 49 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "9:08 AM  Brimstone Brow Avenger Guard (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:08 AM  Bitter Circlet Cap (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:05 AM  Hailstone Quill Short Battle Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:01 AM  Grim Hold Demonhide Gloves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:01 AM  Shadow Pale Stygian Pike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:00 AM  Wraith Song Reinforced Mace (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:59 AM  Eagle Mangler Military Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:56 AM  Hailstone Aegis Heraldic Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:48 AM  Havoc Stinger Long Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:48 AM  Ghoul Finger Ring (rare): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "8:47 AM  Plague Scythe Flamberge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:45 AM  Viper Strap Sharkskin Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:39 AM  Havoc Chain Plated Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:39 AM  Dire Scratch War Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:39 AM  Havoc Edge Rondel (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:34 AM  Imp Barb Sabre (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:33 AM  Storm Call War Scepter (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:33 AM  Imp Aegis Gargoyle Head (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:31 AM  Demon Hew Feral Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:31 AM  Beast Buckle Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:31 AM  Spirit Flange Breast Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:31 AM  Glyph Pelt Splint Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:25 AM  Eagle Scalpel Flamberge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:18 AM  Beast Pelt Scale Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:16 AM  Demon Horn Coronet (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, mf +31, cold -30, gold +200",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    }
   ]
@@ -316,7 +211,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +9.8% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +8.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -370,7 +265,7 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +18.8% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +14.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -378,23 +273,31 @@
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +6.9% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +6.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +6.0% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +5.9% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +5.1% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +4.4% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +4.1% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Bul Katho's Wedding Band (unique, Ring): +3.9% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +2.0% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.3% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +2.6% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Harlequin Crest (unique, Shako): +1.8% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -541,7 +444,7 @@
     "done": true
    },
    {
-    "t": "To the shared box: Lucky Grand Charm - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Small Charm of Incineration - does nothing for her",
     "done": false
    }
   ]
