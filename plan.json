@@ -1,9 +1,9 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:00 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:03 AM)",
   "items": [
    {
-    "t": "a worn piece is at 8% durability",
+    "t": "a worn piece is at 4% durability",
     "done": false
    },
    {
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:03 AM)",
+  "when": "Her numbers now (Dec 14, 10:04 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -32,6 +32,10 @@
  {
   "when": "Sold log: 179 sold for 784,286 gold (newest first)",
   "items": [
+   {
+    "t": "10:04 AM  KEPT Hawk Branded Dacian Falx (skill bonus) - +2 to Combat Skills (Paladin Only)",
+    "done": false
+   },
    {
     "t": "10:02 AM  SOLD Double Bow of Gore for 1,389 gold - it had: +8 to Maximum Damage",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "7:59 AM  SOLD Long Sword of Quickness for 5,912 gold - it had: +40% Increased Attack Speed",
     "done": true
-   },
-   {
-    "t": "7:57 AM  SOLD Francisca of Strength for 4,816 gold - it had: +2 to Strength",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 34 items since the last full inventory, scored as they came in",
+  "when": "Just found: 38 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:04 AM  Cruel Crest Sacred Feathers (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:04 AM  Demon Hood Destroyer Helm (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:59 AM  Bone Loop Ring (rare): an upgrade for her - in her best outfit",
     "done": true
@@ -288,14 +296,6 @@
    {
     "t": "9:40 AM  Sander's Superstition Bone Wand (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:32 AM  Dangoon's Teaching Reinforced Mace (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:59 AM  Atma's Wail Embossed Plate (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, light +15, poison -14, life +6, fire -14, mf +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, mf +15, life +6, light +15, cold -1, poison -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mana +24, fire +22, mf -19, fcr +10",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fire +22, mf -19, mana +24, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, light -2, str +10, poison -2, fire -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, fire -2, light -2, cold +3, poison -2",
     "done": false
    }
   ]
