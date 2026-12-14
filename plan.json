@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 78 items since the last full inventory, scored as they came in",
+  "when": "Just found: 82 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:42 PM  Soul Pelt Hard Leather Armor (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:42 PM  Death Hide Dusk Shroud (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:42 PM  Carrion Fist Cestus (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:40 PM  Doom Chain Plated Belt (rare): kept in the shared box",
     "done": false
@@ -275,18 +287,6 @@
    {
     "t": "10:24 PM  Imp Aegis Aerin Shield (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:24 PM  Loath Prod Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:24 PM  Beast Smasher War Hammer (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:22 PM  Viper Emblem Bone Shield (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -17",
     "done": false
    }
   ]
