@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 31 sold for 119,047 gold (newest first)",
+  "when": "Sold log: 30 sold for 117,753 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -162,16 +162,20 @@
    {
     "t": "1:44 PM  SOLD Brutal Brandistock of the Lamprey for 2,995 gold - it had: +42% Enhanced Damage, 9% Life stolen per hit",
     "done": true
-   },
-   {
-    "t": "1:41 PM  SOLD Merciless Claymore of Quality for 1,294 gold - it had: +85% Enhanced Damage, +2 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 18 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:59 PM  Wraith Loop Ring (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:59 PM  Corpse Razor Wrist Blade (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:49 PM  Imp Razor Blade Talons (rare): kept in the shared box",
     "done": false
@@ -195,6 +199,10 @@
    {
     "t": "8:47 PM  Pain Splitter Morning Star (rare): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "8:59 PM  Kuko Shakaku Cedar Bow (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -202,11 +210,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, cold -30, mf +31, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, mf +31, gold +200, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -17, mana +43",
     "done": false
    }
   ]
