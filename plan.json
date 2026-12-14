@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:54 AM)",
+  "when": "Her numbers now (read by her own check at 6:56 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:54 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:56 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 132 sold for 560,747 gold (newest first)",
+  "when": "Sold log: 133 sold for 561,780 gold (newest first)",
   "items": [
+   {
+    "t": "6:56 AM  SOLD Kris of Ease for 1,033 gold - it had: Requirements -20%",
+    "done": true
+   },
    {
     "t": "6:53 AM  SOLD Master's Edge Bow of the Leech for 2,260 gold - it had: +134% Enhanced Damage, +249 to Attack Rating, 5% Life stolen per hit",
     "done": true
@@ -178,16 +182,32 @@
    {
     "t": "12:52 AM  SOLD Fool's Large Siege Bow of Quality for 6,172 gold - it had: +43 to Maximum Damage (Based on Character Level), +2 to Maximum Damage, +",
     "done": true
-   },
-   {
-    "t": "12:49 AM  SOLD Iron War Hammer for 1,332 gold - it had: +28 to Attack Rating, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 44 items since the last full inventory, scored as they came in",
+  "when": "Just found: 50 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:57 AM  Shadow Wrap Cuirass (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:57 AM  Cruel Razor Tabar (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:57 AM  Shadow Touch Heavy Gloves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:55 AM  Blood Sever Double Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:55 AM  Shadow Mar Reinforced Mace (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:55 AM  Demon Mark Bone Shield (rare): kept in the shared box",
     "done": false
@@ -270,7 +290,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    }
   ]
