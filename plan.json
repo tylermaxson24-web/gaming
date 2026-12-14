@@ -1,19 +1,39 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:43 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:46 AM)",
   "items": [
    {
-    "t": "a worn piece is at 4% durability",
+    "t": "fire resistance 74 (needs 75)",
     "done": false
    },
    {
-    "t": "mercenary dead, revive 50000 not affordable",
+    "t": "lightning resistance 65 (needs 75)",
     "done": false
+   },
+   {
+    "t": "broken gear on slot 3",
+    "done": false
+   },
+   {
+    "t": "skill bonus +4 (was +5)",
+    "done": false
+   },
+   {
+    "t": "magic find 72 (was 105)",
+    "done": false
+   },
+   {
+    "t": "belt has 0 healing potions",
+    "done": false
+   },
+   {
+    "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
+    "done": true
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:45 AM)",
+  "when": "Her numbers now (Dec 14, 10:47 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -195,8 +215,12 @@
   ]
  },
  {
-  "when": "Just found: 45 items since the last full inventory, scored as they came in",
+  "when": "Just found: 47 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:46 AM  Carrion Barb Colossus Voulge (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:44 AM  Wraith Wing Defender (rare): kept in the shared box",
     "done": false
@@ -286,15 +310,11 @@
     "done": false
    },
    {
+    "t": "10:46 AM  Immortal King's Stone Crusher Ogre Maul (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "10:39 AM  Arcanna's Head Skull Cap (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:34 AM  Death's Touch War Sword (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:25 AM  Sigon's Guard Tower Shield (set): kept in the shared box",
     "done": false
    }
   ]
@@ -303,11 +323,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    }
   ]
