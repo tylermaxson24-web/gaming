@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:44 AM)",
+  "when": "Her numbers now (read by her own check at 6:46 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:44 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:46 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 129 sold for 537,094 gold (newest first)",
+  "when": "Sold log: 130 sold for 537,584 gold (newest first)",
   "items": [
+   {
+    "t": "6:49 AM  SOLD Bronze Double Axe for 490 gold - it had: +11 to Attack Rating",
+    "done": true
+   },
    {
     "t": "6:43 AM  SOLD Spiked Shield of Health for 906 gold - it had: Damage Reduced by 1",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "12:45 AM  KEPT Lion Branded Claymore (skill bonus) - +1 to Combat Skills (Paladin Only)",
     "done": false
-   },
-   {
-    "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 28 items since the last full inventory, scored as they came in",
+  "when": "Just found: 31 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:46 AM  Skull Casque Skull Cap (rare): kept in the shared box",
