@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:44 PM)",
+  "when": "Her numbers now (Dec 14, 12:45 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 208 sold for 960,880 gold (newest first)",
+  "when": "Sold log: 209 sold for 963,751 gold (newest first)",
   "items": [
+   {
+    "t": "12:44 PM  SOLD Tower Shield of the Ox for 2,871 gold - it had: +6 to Strength",
+    "done": true
+   },
+   {
+    "t": "12:44 PM  KEPT Lapis Tigulated Mail of Amicae (priced 30,000 or more) - Cold Resist +11%, Damage Reduced by 12",
+    "done": false
+   },
    {
     "t": "12:43 PM  SOLD War Javelin of Lightning for 3,555 gold - it had: Adds 1-14 lightning damage",
     "done": true
@@ -187,20 +195,16 @@
    {
     "t": "10:04 AM  KEPT Hawk Branded Dacian Falx (skill bonus) - +2 to Combat Skills (Paladin Only)",
     "done": false
-   },
-   {
-    "t": "10:02 AM  SOLD Double Bow of Gore for 1,389 gold - it had: +8 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "10:01 AM  SOLD Foul Large Siege Bow for 9,308 gold - it had: +12 poison damage over 3 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 48 items since the last full inventory, scored as they came in",
+  "when": "Just found: 50 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:44 PM  Bone Wrack Grim Scythe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:35 PM  Gale Spike Crystal Sword (rare): kept in the shared box",
     "done": false
@@ -296,10 +300,6 @@
    {
     "t": "12:35 PM  Bartuc's Cut-Throat Greater Talons (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "12:35 PM  Deathspade Axe (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,11 +307,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, mf +8, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
     "done": false
    },
    {
