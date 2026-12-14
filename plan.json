@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:43 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 5:46 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 5:32 PM)",
+  "when": "Her numbers now (Dec 14, 5:46 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -28,7 +28,7 @@
     "done": false
    },
    {
-    "t": "Life 1003, mana 337, about 14 mana back per second",
+    "t": "Life 988, mana 324, about 14 mana back per second",
     "done": true
    }
   ]
@@ -199,51 +199,22 @@
   ]
  },
  {
-  "when": "Just found: 11 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "4:42 PM  Carrion Shroud Templar Coat (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:42 PM  Bone Bite Francisca (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:42 PM  Pain Shank Greaves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:41 PM  Fiend Mallet Maul (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:42 PM  Sigon's Wrap Plated Belt (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:41 PM  Lance of Yaggai Spetum (unique): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, mana +43, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fcr -20, fire +14, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, cold +8, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, fire -10, light +10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    }
   ]
@@ -252,19 +223,19 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Wealth runeword (Lem Ko Tir): +36.0% better. NO BASE YET: needs a 3-socket armor",
+    "t": "Wealth runeword (Lem Ko Tir): +36.5% better. NO BASE YET: needs a 3-socket armor",
     "done": false
    },
    {
-    "t": "Duress runeword (Shael Um Thul): +32.5% better. NO BASE YET: needs a 3-socket armor",
+    "t": "Duress runeword (Shael Um Thul): +33.0% better. NO BASE YET: needs a 3-socket armor",
     "done": false
    },
    {
-    "t": "Prudence runeword (Mal Tir): +28.0% better. Make it in Field Plate @ shared p7 (4,3)",
+    "t": "Prudence runeword (Mal Tir): +28.4% better. Make it in Field Plate @ shared p7 (4,3)",
     "done": false
    },
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +27.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +28.0% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -318,35 +289,35 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +47.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +48.0% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Wizardspike (unique, Bone Knife): +42.2% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Wizardspike (unique, Bone Knife): +42.5% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +40.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +41.0% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Skin of the Vipermagi (unique, Serpentskin Armor): +40.0% better. +120% Enhanced Defense, All Resistances +20-35, +30% Faster Cast Rate, Magic Damage Reduced by 9-13, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Skin of the Vipermagi (unique, Serpentskin Armor): +40.7% better. +120% Enhanced Defense, All Resistances +20-35, +30% Faster Cast Rate, Magic Damage Reduced by 9-13, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Duriel's Shell (unique, Cuirass): +38.0% better. +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Resist +50%, Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Duriel's Shell (unique, Cuirass): +38.6% better. +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Resist +50%, Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Que-Hegan's Wisdon (unique, Mage Plate): +33.9% better. +20% Faster Cast Rate, +3 Mana after each Kill, Magic Damage Reduced by 6-10, +15 Energy, +20% Faster Hit Recovery, +140 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Que-Hegan's Wisdon (unique, Mage Plate): +34.5% better. +20% Faster Cast Rate, +3 Mana after each Kill, Magic Damage Reduced by 6-10, +15 Energy, +20% Faster Hit Recovery, +140 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +32.7% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +34.3% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Goldskin (unique, Full Plate Mail): +31.4% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Goldskin (unique, Full Plate Mail): +31.9% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -354,7 +325,7 @@
     "done": false
    },
    {
-    "t": "Metalgrid (unique, Amulet): +30.1% better. +300-350 Defense, All Resistances +25-35, +400-450 Attack Rating Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Metalgrid (unique, Amulet): +30.6% better. +300-350 Defense, All Resistances +25-35, +400-450 Attack Rating Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -495,18 +466,6 @@
    {
     "t": "Keep Small Charm of Vita",
     "done": true
-   },
-   {
-    "t": "To the shared box: Entrapping Grand Charm - does nothing for her",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Small Charm of Sustenance - weakest per bag cell - room for loot matters more",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Serpent's Small Charm - weakest per bag cell - room for loot matters more",
-    "done": false
    }
   ]
  },
