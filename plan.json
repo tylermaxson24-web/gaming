@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:25 AM)",
+  "when": "Her numbers now (read by her own check at 12:27 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:25 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:27 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -182,6 +182,111 @@
    {
     "t": "1:30 PM  SOLD Sturdy Crown for 4,481 gold - it had: +12% Enhanced Defense",
     "done": true
+   }
+  ]
+ },
+ {
+  "when": "Just found: 46 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "12:26 AM  Ghoul Mangler War Hammer (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:26 AM  Spirit Tower Heraldic Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:26 AM  Spirit Badge Small Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:26 AM  Fiend Stinger Reflex Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:25 AM  Death Skewer Stygian Pike (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:25 AM  Skull Horn Wolf Head (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:23 AM  Hailstone Shell Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:23 AM  Rune Reaver Crowbill (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:21 AM  Raven Flight Gothic Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:20 AM  Pain Tower Kite Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:20 AM  Eagle Skewer War Javelin (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:20 AM  Bramble Mar Cinquedeas (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:19 AM  Cruel Coat Ghost Armor (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:19 AM  Demon Brand Martel de Fer (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:18 AM  Corpse Thirst Hurlbat (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:15 AM  Stone Shell Monarch (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:14 AM  Ghoul Needle Balanced Knife (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:14 AM  Gale Smasher Reinforced Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:14 AM  Eagle Crusher War Scepter (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:13 AM  Raven Thirst Scythe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:12 AM  Death Song Kris (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:12 AM  Havoc Bludgeon Battle Hammer (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:11 AM  Ghoul Wrap Templar Coat (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:10 AM  Brimstone Spike Broad Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:10 AM  Blood Razor Quhab (rare): kept in the shared box",
+    "done": false
    }
   ]
  },
