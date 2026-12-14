@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:07 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:10 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:09 PM)",
+  "when": "Her numbers now (Dec 14, 12:12 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 202 sold for 886,916 gold (newest first)",
+  "when": "Sold log: 203 sold for 900,935 gold (newest first)",
   "items": [
+   {
+    "t": "12:11 PM  SOLD Viridian Plate Mail for 14,019 gold - it had: Poison Resist +13%",
+    "done": true
+   },
    {
     "t": "11:46 AM  SOLD Azure Arbalest for 1,561 gold - it had: Cold Resist +7%",
     "done": true
@@ -191,16 +195,16 @@
    {
     "t": "9:45 AM  SOLD Sallet of Light for 10,142 gold - it had: +15 to Attack Rating, +1 to Light Radius",
     "done": true
-   },
-   {
-    "t": "9:40 AM  SOLD Pure Great Maul for 4,541 gold - it had: +154% Damage to Undead, +88 to Attack Rating against Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 15 items since the last full inventory, scored as they came in",
+  "when": "Just found: 17 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:11 PM  Glyph Bolt Shadow Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:08 PM  Doom Horn Blade Bow (rare): kept in the shared box",
     "done": false
@@ -238,6 +242,10 @@
     "done": false
    },
    {
+    "t": "12:11 PM  Spike Thorn Blade Barrier (unique): best in the stash for: Whirlwind / Frenzy Barbarian, Shapeshift Druid, Javelin Amazon",
+    "done": false
+   },
+   {
     "t": "12:08 PM  Infernostride Demonhide Boots (unique): kept in the shared box",
     "done": false
    },
@@ -255,15 +263,15 @@
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, cold -5, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, cold -5, fire +14, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, poison -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, cold +8, fire -10, poison -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    }
   ]
@@ -432,15 +440,15 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
@@ -448,7 +456,7 @@
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
+    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
