@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:20 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:21 AM)",
   "items": [
    {
     "t": "mercenary dead, revive 50000 not affordable",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:20 AM)",
+  "when": "Her numbers now (Dec 14, 8:23 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -26,8 +26,16 @@
   ]
  },
  {
-  "when": "Sold log: 150 sold for 631,425 gold (newest first)",
+  "when": "Sold log: 152 sold for 634,257 gold (newest first)",
   "items": [
+   {
+    "t": "8:23 AM  SOLD Shamshir of Vileness for 914 gold - it had: Prevent Monster Heal",
+    "done": true
+   },
+   {
+    "t": "8:23 AM  SOLD War Scythe of Gore for 1,918 gold - it had: +10 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "8:19 AM  SOLD War Axe of Evisceration for 1,932 gold - it had: +50 to Maximum Damage",
     "done": true
@@ -179,19 +187,11 @@
    {
     "t": "5:36 AM  SOLD Halberd of Measure for 1,480 gold - it had: +4 to Minimum Damage",
     "done": true
-   },
-   {
-    "t": "5:36 AM  SOLD Divine Cleaver of Slaughter for 6,098 gold - it had: +20 to Maximum Damage, +338% Damage to Undead, +400 to Attack Rating against Unde",
-    "done": true
-   },
-   {
-    "t": "5:36 AM  SOLD Septic Brandistock of the Giant for 2,263 gold - it had: +6 poison damage over 2 seconds, +13 to Strength",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 9 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "8:18 AM  Beast Pelt Scale Mail (rare): kept in the shared box",
@@ -199,6 +199,10 @@
    },
    {
     "t": "8:16 AM  Demon Horn Coronet (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:23 AM  Arctic Horn Short War Bow (set): kept in the shared box",
     "done": false
    },
    {
@@ -215,11 +219,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, mf +31, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, gold +200, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
     "done": false
    }
   ]
