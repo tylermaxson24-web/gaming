@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:58 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 2:01 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:59 PM)",
+  "when": "Her numbers now (Dec 14, 2:03 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 225 sold for 1,056,888 gold (newest first)",
+  "when": "Sold log: 226 sold for 1,058,224 gold (newest first)",
   "items": [
+   {
+    "t": "2:02 PM  SOLD Crossbow of Fire for 1,336 gold - it had: Adds 3-10 fire damage",
+    "done": true
+   },
    {
     "t": "1:50 PM  KEPT Heater of the Sentinel (a stat worth keeping) - Magic Damage Reduced by 2",
     "done": false
@@ -191,10 +195,23 @@
    {
     "t": "11:23 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Hallowed Poignard of Swiftness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +30% Increased Attack Speed, +257% Damage to Undead, +264 to Attack Ratin",
     "done": false
+   }
+  ]
+ },
+ {
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "2:02 PM  Death Prod Hyperion Spear (rare): kept in the shared box",
+    "done": false
    },
    {
-    "t": "11:21 AM  SOLD Pike of the Ox for 1,454 gold - it had: +7 to Strength",
-    "done": true
+    "t": "2:02 PM  Doom Gnash Twin Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:02 PM  Cathan's Seal Ring (set): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -202,19 +219,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fire +14, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, cold +8, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, poison -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    }
   ]
