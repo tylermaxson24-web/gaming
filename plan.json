@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:28 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:29 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:28 PM)",
+  "when": "Her numbers now (Dec 14, 1:30 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -195,8 +195,20 @@
   ]
  },
  {
-  "when": "Just found: 30 items since the last full inventory, scored as they came in",
+  "when": "Just found: 34 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:28 PM  Imp Hew Balanced Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:28 PM  Bone Clutches Light Gauntlets (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:28 PM  Storm Cleaver Tomahawk (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:27 PM  Demon Aegis Overseer Skull (rare): kept in the shared box",
     "done": false
@@ -287,19 +299,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, mana +43, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, cold -5, fcr -20, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, poison -10, light +10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, poison -10, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    }
   ]
