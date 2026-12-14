@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 37 sold for 138,724 gold (newest first)",
+  "when": "Sold log: 35 sold for 130,569 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 80 items since the last full inventory, scored as they came in",
+  "when": "Just found: 83 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:41 PM  Spirit Guard Kite Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:41 PM  Wraith Carapace Wire Fleece (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:40 PM  Brimstone Flight Siege Crossbow (rare): kept in the shared box",
     "done": false
@@ -278,11 +286,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fcr -20, cold -5, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
     "done": false
    }
   ]
