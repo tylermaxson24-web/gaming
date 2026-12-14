@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:21 PM)",
+  "when": "Her numbers now (read by her own check at 11:25 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 11:21 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:25 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 23 items since the last full inventory, scored as they came in",
+  "when": "Just found: 29 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:24 PM  Storm Rock Minion Skull (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:24 PM  Cruel Cowl Antlers (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:24 PM  Shadow Winding Plated Belt (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:24 PM  Rune Razor Scissors Katar (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:22 PM  Soul Pale Poleaxe (rare): kept in the shared box",
     "done": false
@@ -242,6 +258,14 @@
    },
    {
     "t": "11:10 PM  Hwanin's Refuge Tigulated Mail (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:24 PM  The General's Tan Do Li Ga Flail (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:24 PM  Gleamscythe Falchion (unique): kept in the shared box",
     "done": false
    },
    {
