@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 136 sold for 565,682 gold (newest first)",
+  "when": "Sold log: 138 sold for 573,935 gold (newest first)",
   "items": [
+   {
+    "t": "7:29 AM  SOLD Arcadian Brandistock of Performance for 1,378 gold - it had: +11 to Minimum Damage, +47% Damage to Demons, +8",
+    "done": true
+   },
+   {
+    "t": "7:29 AM  SOLD Fiery Bec-de-Corbin of Excellence for 6,875 gold - it had: +5 to Minimum Damage, Adds 22-34 fire damage",
+    "done": true
+   },
    {
     "t": "7:26 AM  SOLD Razor Bow of Cold Arrow for 2,617 gold - it had: Level 7 Cold Arrow (36/56 Charges)",
     "done": true
@@ -174,20 +182,16 @@
    {
     "t": "1:04 AM  SOLD Cedar Bow of Worth for 946 gold - it had: +1 to Minimum Damage",
     "done": true
-   },
-   {
-    "t": "1:02 AM  SOLD Brandistock of Strength for 674 gold - it had: +1 to Strength",
-    "done": true
-   },
-   {
-    "t": "12:57 AM  SOLD Smoking Crystal Sword for 3,203 gold - it had: Adds 75-130 fire damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 17 items since the last full inventory, scored as they came in",
+  "when": "Just found: 19 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:30 AM  Storm Song Greater Talons (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:26 AM  Storm Crest Savage Helmet (rare): kept in the shared box",
     "done": false
@@ -205,6 +209,10 @@
     "done": true
    },
    {
+    "t": "7:30 AM  Venom Ward Breast Plate (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "7:14 AM  Tearhaunch Greaves (unique): kept in the shared box",
     "done": false
    }
@@ -214,11 +222,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, mf +31, cold -30, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, fcr -20, mf +31, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
     "done": false
    }
   ]
