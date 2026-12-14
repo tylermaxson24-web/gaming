@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:22 AM)",
+  "when": "Her numbers now (read by her own check at 12:24 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:22 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:24 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 39 items since the last full inventory, scored as they came in",
+  "when": "Just found: 41 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:25 AM  Death Skewer Stygian Pike (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:25 AM  Skull Horn Wolf Head (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:23 AM  Hailstone Shell Breast Plate (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "12:07 AM  Ghoul Song Kris (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:07 AM  Stone Spike Cutlass (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:07 AM  Spirit Knuckle Bramble Mitts (rare): kept in the shared box",
     "done": false
    }
   ]
