@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 48 items since the last full inventory, scored as they came in",
+  "when": "Just found: 52 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:33 PM  Gale Splitter Jagged Star (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:33 PM  Dire Visage Antlers (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:32 PM  Carrion Pelt Splint Mail (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "11:10 PM  Corpse Shell Chain Mail (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:10 PM  Shadow Scratch Gladius (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:22 PM  Isenhart's Case Breast Plate (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
     "done": false
    }
   ]
