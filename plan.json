@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:28 PM)",
+  "when": "Her numbers now (read by her own check at 10:30 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:28 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:30 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 56 items since the last full inventory, scored as they came in",
+  "when": "Just found: 59 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:31 PM  Bone Bite Claws (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:31 PM  Beast Smasher Reinforced Mace (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:30 PM  Plague Rend Great Axe (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "10:14 PM  Carrion Song Eldritch Orb (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:14 PM  Storm Fist Gauntlets (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:12 PM  Chaos Loop Ring (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
@@ -573,7 +573,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x17, Ith x16, Nef x8, Ort x23, Ral x17, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x23, Ral x17, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
