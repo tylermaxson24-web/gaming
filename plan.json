@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 27 items since the last full inventory, scored as they came in",
+  "when": "Just found: 30 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:24 AM  Bramble Stake Harpoon (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:24 AM  Doom Sunder Small Crescent (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:23 AM  Soul Stinger Short Spear (rare): kept in the shared box",
     "done": false
@@ -254,6 +262,10 @@
    },
    {
     "t": "5:19 AM  Vidala's Fetlock Light Plated Boots (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:24 AM  Blastbark Long War Bow (unique): kept in the shared box",
     "done": false
    },
    {
