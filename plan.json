@@ -24,6 +24,10 @@
   "when": "Sold log: 121 sold for 493,364 gold (newest first)",
   "items": [
    {
+    "t": "6:34 AM  KEPT Field Plate of Skill (skill bonus) - +4 to Dexterity",
+    "done": false
+   },
+   {
     "t": "5:41 AM  SOLD Flamberge of Swiftness for 7,181 gold - it had: +30% Increased Attack Speed",
     "done": true
    },
@@ -178,15 +182,11 @@
    {
     "t": "4:14 PM  SOLD Gothic Shield of the Ox for 5,987 gold - it had: +9 to Strength",
     "done": true
-   },
-   {
-    "t": "4:11 PM  SOLD Warrior's Crossbow of the Glacier for 5,835 gold - it had: +36% Enhanced Damage, +48 to Attack Rating, Adds 2-5 cold damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "when": "Just found: 9 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:29 AM  Eagle Scythe Claymore (rare): kept in the shared box",
@@ -202,7 +202,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    }
   ]
