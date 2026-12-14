@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:18 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:19 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:18 AM)",
+  "when": "Her numbers now (Dec 14, 9:20 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -195,10 +195,19 @@
   ]
  },
  {
+  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "Nothing set, unique or rare among them yet",
+    "done": true
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
