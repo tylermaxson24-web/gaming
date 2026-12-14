@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:19 AM)",
+  "when": "Her numbers now (read by her own check at 7:24 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:19 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:24 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 134 sold for 562,588 gold (newest first)",
+  "when": "Sold log: 135 sold for 563,065 gold (newest first)",
   "items": [
+   {
+    "t": "7:23 AM  SOLD Septic Short Spear for 477 gold - it had: +6 poison damage over 2 seconds",
+    "done": true
+   },
    {
     "t": "6:59 AM  SOLD Razor Bow of Burning for 808 gold - it had: Adds 5-13 fire damage",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "12:56 AM  SOLD Large Siege Bow of Thunder for 2,936 gold - it had: Adds 1-18 lightning damage",
     "done": true
-   },
-   {
-    "t": "12:56 AM  KEPT Mesh Armor of Nova Shield (priced 30,000 or more) - 12% Chance to cast level 4 Nova when struck",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 11 items since the last full inventory, scored as they came in",
+  "when": "Just found: 14 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:14 AM  Glyph Fang War Scythe (rare): kept in the shared box",
@@ -210,11 +210,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, mf +31, fcr -20, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, gold +200, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, mana +43, fcr +10",
     "done": false
    }
   ]
