@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 19 items since the last full inventory, scored as they came in",
+  "when": "Just found: 23 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:22 PM  Soul Pale Poleaxe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:22 PM  Havoc Visor Assault Helmet (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:20 PM  Glyph Mar Two-Handed Sword (rare): kept in the shared box",
     "done": false
@@ -221,6 +229,10 @@
     "done": false
    },
    {
+    "t": "11:22 PM  Isenhart's Case Breast Plate (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "11:20 PM  Cleglaw's Pincers Chain Gloves (set): kept in the shared box",
     "done": false
    },
@@ -242,7 +254,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, fcr +10, dex +11",
     "done": false
    }
   ]
