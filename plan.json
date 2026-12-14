@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:44 AM)",
+  "when": "Her numbers now (read by her own check at 7:47 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:44 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:47 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 47 items since the last full inventory, scored as they came in",
+  "when": "Just found: 48 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:47 AM  Demon Impaler Elegant Blade (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:43 AM  Gale Edge Hatchet (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "7:32 AM  Angelic Mantle Ring Mail (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "7:30 AM  Venom Ward Breast Plate (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,11 +294,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, fcr -20, mf +31",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, cold -30, fcr -20, mf +31",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    }
   ]
