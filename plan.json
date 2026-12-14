@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:58 AM)",
+  "when": "Her numbers now (read by her own check at 6:00 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:58 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:00 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 90 items since the last full inventory, scored as they came in",
+  "when": "Just found: 93 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:59 AM  Soul Bolt Matriarchal Javelin (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:59 AM  Skull Crusher Cudgel (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:58 AM  Hailstone Spike Scythe (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "5:29 AM  Rune Sunder Double Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:29 AM  Fiend Flange Chain Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:29 AM  Brimstone Shell Chain Mail (rare): kept in the shared box",
     "done": false
    }
   ]
