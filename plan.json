@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:38 PM)",
+  "when": "Her numbers now (Dec 14, 4:39 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 242 sold for 1,197,772 gold (newest first)",
+  "when": "Sold log: 243 sold for 1,200,344 gold (newest first)",
   "items": [
+   {
+    "t": "4:39 PM  SOLD War Scythe of Evisceration for 2,572 gold - it had: +46 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "4:37 PM  SOLD Platinum Military Axe for 1,483 gold - it had: +120 to Attack Rating",
     "done": true
@@ -191,15 +195,11 @@
    {
     "t": "1:30 PM  SOLD Cudgel of Firebolts for 735 gold - it had: 5% Chance to cast level 3 Fire Bolt on attack, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "1:30 PM  SOLD Soldier's Axe for 477 gold - it had: +44% Enhanced Damage, +73 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 2 items since the last full inventory, scored as they came in",
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "Nothing set, unique or rare among them yet",
@@ -211,15 +211,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -13, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, fire +14, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, cold +8, poison -10",
     "done": false
    },
    {
