@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:49 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:54 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,15 +13,11 @@
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
-   },
-   {
-    "t": "belt has 0 healing potions",
-    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:50 PM)",
+  "when": "Her numbers now (Dec 14, 12:54 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -203,127 +199,22 @@
   ]
  },
  {
-  "when": "Just found: 57 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "12:49 PM  Eagle Grip Gauntlets (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:49 PM  Rune Sunder Flying Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:49 PM  Ghoul Wood Colossus Voulge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:44 PM  Bone Wrack Grim Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:35 PM  Gale Spike Crystal Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:34 PM  Cruel Flange Ghost Armor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:34 PM  Pain Edge Feral Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:33 PM  Bitter Razor Cestus (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:30 PM  Havoc Nock Gothic Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:30 PM  Bitter Visor Spirit Mask (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:24 PM  Storm Needle Large Siege Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:24 PM  Dire Barb Blade Talons (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:14 PM  Viper Spike Poignard (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:14 PM  Ghoul Crack Martel de Fer (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:11 PM  Glyph Bolt Shadow Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:08 PM  Doom Horn Blade Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:05 PM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
-    "done": true
-   },
-   {
-    "t": "12:00 PM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
-    "done": true
-   },
-   {
-    "t": "11:56 AM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
-    "done": true
-   },
-   {
-    "t": "11:53 AM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
-    "done": true
-   },
-   {
-    "t": "12:30 PM  M'avina's Tenet Sharkskin Belt (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:14 PM  Milabrega's Orb Kite Shield (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:14 PM  Immortal King's Pillar War Boots (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:05 PM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:00 PM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, cold -5, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, fcr -20, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, fire -10, light +10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, light +10, poison -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
@@ -332,7 +223,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Wealth runeword (Lem Ko Tir): +40.9% better. NO BASE YET: needs a 3-socket armor",
+    "t": "Wealth runeword (Lem Ko Tir): +41.5% better. NO BASE YET: needs a 3-socket armor",
     "done": false
    },
    {
@@ -430,11 +321,11 @@
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +35.6% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Goldskin (unique, Full Plate Mail): +33.2% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Goldskin (unique, Full Plate Mail): +33.2% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Highlord's Wrath (unique, Amulet): +30.7% better. Lightning Resist +35%, +20% Attack Speed, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
