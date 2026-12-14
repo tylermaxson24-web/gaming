@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 52 items since the last full inventory, scored as they came in",
+  "when": "Just found: 54 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:19 PM  Plague Slayer Battle Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:19 PM  Havoc Claw Gauntlets (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:17 PM  Shadow Song Clasped Orb (rare): kept in the shared box",
     "done": false
@@ -274,11 +282,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fcr -20, fire +14, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, fire +14, mf +8",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -17, dex +11",
     "done": false
    }
   ]
