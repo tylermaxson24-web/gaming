@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 24 items since the last full inventory, scored as they came in",
+  "when": "Just found: 27 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:24 AM  Dire Cloak Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:23 AM  Gale Coat Chain Mail (rare): kept in the shared box",
     "done": false
@@ -238,6 +242,10 @@
    },
    {
     "t": "6:15 AM  Cathan's Seal Ring (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:24 AM  The Gavel of Pain Martel de Fer (unique): kept in the shared box",
     "done": false
    },
    {
