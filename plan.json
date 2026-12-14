@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 66 items since the last full inventory, scored as they came in",
+  "when": "Just found: 70 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:03 AM  Bramble Bolt Light Crossbow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:03 AM  Storm Cleaver War Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:03 AM  Corpse Bite Thresher (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:02 AM  Hailstone Hide Chain Mail (rare): kept in the shared box",
     "done": false
@@ -274,18 +286,6 @@
    },
    {
     "t": "6:46 AM  Skull Casque Skull Cap (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:46 AM  Dire Thirst Battle Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:44 AM  Death Mark Barbed Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:43 AM  Havoc Carapace Cuirass (rare): kept in the shared box",
     "done": false
    }
   ]
