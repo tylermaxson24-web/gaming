@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:45 AM)",
+  "when": "Her numbers now (read by her own check at 5:47 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:45 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:47 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 60 items since the last full inventory, scored as they came in",
+  "when": "Just found: 67 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:46 AM  Raven Mangler Naga (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:46 AM  Gale Crusher Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:46 AM  Cruel Sever Hydra Edge (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:46 AM  Plague Rock Gargoyle Head (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:44 AM  Rune Stinger Trident (rare): kept in the shared box",
     "done": false
@@ -270,22 +286,6 @@
    },
    {
     "t": "5:15 AM  Hailstone Picket Battle Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:15 AM  Corpse Thirst Kris (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:13 AM  Bone Scythe Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:12 AM  Raven Skewer Throwing Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:12 AM  Ghoul Shroud Breast Plate (rare): kept in the shared box",
     "done": false
    }
   ]
