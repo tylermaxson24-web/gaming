@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 107 sold for 425,744 gold (newest first)",
+  "when": "Sold log: 108 sold for 430,617 gold (newest first)",
   "items": [
+   {
+    "t": "5:17 AM  SOLD Great Maul of the Bat for 4,873 gold - it had: 5% Mana stolen per hit, +50% Damage to Undead",
+    "done": true
+   },
    {
     "t": "5:15 AM  KEPT Echoing War Hammer (skill bonus) - +3 to Warcries (Barbarian Only), +50% Damage to Undead",
     "done": false
@@ -178,16 +182,20 @@
    {
     "t": "3:06 PM  SOLD Tangerine Balanced Axe of Gore for 1,992 gold - it had: +10 to Maximum Damage, Lightning Resist +7%",
     "done": true
-   },
-   {
-    "t": "3:03 PM  SOLD Massive Gladius for 439 gold - it had: +56% Enhanced Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 17 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:18 AM  Viper Scratch Kris (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:17 AM  Armageddon Splitter Battle Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:16 AM  Hailstone Stake Scythe (rare): kept in the shared box",
     "done": false
