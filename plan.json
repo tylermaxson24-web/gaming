@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 50 items since the last full inventory, scored as they came in",
+  "when": "Just found: 56 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:30 PM  Plague Rend Great Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:30 PM  Storm Razor Cestus (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:29 PM  Bone Pelt Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:27 PM  Blood Branch Battle Staff (rare): kept in the shared box",
     "done": false
@@ -275,18 +287,6 @@
    {
     "t": "10:12 PM  Chaos Loop Ring (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:12 PM  Corpse Cleaver Balanced Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:12 PM  Beast Quill Battle Dart (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:09 PM  Death Edge Gothic Sword (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -17, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, dex +11, fcr +10",
     "done": false
    }
   ]
@@ -455,11 +455,11 @@
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Immortal King's Stone Crusher Ogre Maul (274 avg weapon damage, 200% damage, 36% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
