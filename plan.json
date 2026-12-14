@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:24 AM)",
+  "when": "Her numbers now (Dec 14, 11:25 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 72% magic find",
@@ -203,8 +203,20 @@
   ]
  },
  {
-  "when": "Just found: 31 items since the last full inventory, scored as they came in",
+  "when": "Just found: 35 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:25 AM  Corpse Saw Hydra Edge (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:25 AM  Gale Spawn Cleaver (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:25 AM  Storm Fist Suwayyah (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:23 AM  Storm Gyre Sacred Globe (rare): kept in the shared box",
     "done": false
@@ -275,19 +287,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: fire +5, poison +5, mf +33, cold +5, light +5, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Shimmering Amulet of Luck: light +5, mf +33, cold +5, poison +5, skills -2, fire +5",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, fcr +30, poison +10, mf +24, cold +10, light +10, skills +1",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, mf +24, cold +10, poison +10, skills +1, fcr +30, fire +10",
     "done": false
    }
   ]
