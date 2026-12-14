@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 105 items since the last full inventory, scored as they came in",
+  "when": "Just found: 111 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:55 PM  Storm Wrack Simbilan (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:55 PM  Spirit Rock Gothic Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:54 PM  Ghoul Pale Short Spear (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:54 PM  Grim Edge Balanced Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:53 PM  Plague Thirst Kris (rare): kept in the shared box",
     "done": false
@@ -271,22 +287,6 @@
    {
     "t": "10:33 PM  Storm Mar Espandon (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:33 PM  Beast Pelt Ornate Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:33 PM  Rune Lance Throwing Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:32 PM  Storm Picket Trident (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:31 PM  Stone Harp Long War Bow (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -17, mana +43",
     "done": false
    }
   ]
@@ -583,7 +583,7 @@
   ]
  },
  {
-  "when": "Sets: 27 started, all 32 known",
+  "when": "Sets: 28 started, all 32 known",
   "items": [
    {
     "t": "Berserker's Arsenal 3/3 - complete",
