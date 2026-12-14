@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 5:48 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 5:50 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 5:48 PM)",
+  "when": "Her numbers now (Dec 14, 5:52 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,8 +199,16 @@
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "when": "Just found: 9 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:52 PM  Carrion Wood Petrified Wand (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:52 PM  Pain Quill Short War Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:47 PM  Storm Shroud Ring Mail (rare): kept in the shared box",
     "done": false
@@ -219,19 +227,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fcr -20, fire +14, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, poison -10, light +10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, poison -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    }
   ]
