@@ -1,9 +1,9 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:24 AM)",
+  "when": "Her numbers now (read by her own check at 7:32 AM)",
   "items": [
    {
-    "t": "+5 to all skills, 80% faster cast, 96% magic find",
+    "t": "+5 to all skills, 80% faster cast, 105% magic find",
     "done": true
    },
    {
@@ -15,14 +15,18 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:24 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:32 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 138 sold for 573,935 gold (newest first)",
+  "when": "Sold log: 139 sold for 574,539 gold (newest first)",
   "items": [
+   {
+    "t": "7:31 AM  SOLD Short Battle Bow of Slaying for 604 gold - it had: +7 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "7:29 AM  SOLD Arcadian Brandistock of Performance for 1,378 gold - it had: +11 to Minimum Damage, +47% Damage to Demons, +8",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "1:06 AM  SOLD Executioner Sword of Carnage for 7,238 gold - it had: +13 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "1:04 AM  SOLD Cedar Bow of Worth for 946 gold - it had: +1 to Minimum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 19 items since the last full inventory, scored as they came in",
+  "when": "Just found: 20 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:30 AM  Storm Song Greater Talons (rare): kept in the shared box",
@@ -209,6 +209,10 @@
     "done": true
    },
    {
+    "t": "7:32 AM  Angelic Mantle Ring Mail (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "7:30 AM  Venom Ward Breast Plate (unique): kept in the shared box",
     "done": false
    },
@@ -222,11 +226,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, fcr -20, mf +31, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, mf +31, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    }
   ]
