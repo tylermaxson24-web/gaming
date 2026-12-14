@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:35 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:41 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:37 PM)",
+  "when": "Her numbers now (Dec 14, 1:41 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -199,8 +199,24 @@
   ]
  },
  {
-  "when": "Just found: 45 items since the last full inventory, scored as they came in",
+  "when": "Just found: 51 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:40 PM  Ghoul Mar Scimitar (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:40 PM  Blood Impaler Great Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:40 PM  Stone Clasp Demonhide Sash (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:40 PM  Storm Cord Light Belt (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:34 PM  Cruel Impaler Highland Blade (rare): kept in the shared box",
     "done": false
@@ -284,22 +300,6 @@
    {
     "t": "1:21 PM  Tal Rasha's Horadric Crest Death Mask (set): best in the stash for: Zeal / Smite Paladin, Whirlwind / Frenzy Barbarian, Shapeshift Druid",
     "done": false
-   },
-   {
-    "t": "12:58 PM  Isenhart's Lightbrand Broad Sword (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:36 PM  Lance of Yaggai Spetum (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:27 PM  Carin Shard Petrified Wand (unique): best in the stash for: Summon Necromancer",
-    "done": false
-   },
-   {
-    "t": "1:01 PM  Blood Crescent Scimitar (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, cold -5, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, fire -10, light +10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    }
   ]
