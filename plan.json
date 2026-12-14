@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:57 PM)",
+  "when": "Her numbers now (read by her own check at 11:00 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:57 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:00 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 120 items since the last full inventory, scored as they came in",
+  "when": "Just found: 124 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:01 PM  Dire Fletch Short Battle Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:01 PM  Bone Hood Mask (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:01 PM  Corpse Cry Cedar Staff (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:58 PM  Storm Razor Balanced Knife (rare): kept in the shared box",
     "done": false
@@ -275,18 +287,6 @@
    {
     "t": "10:40 PM  Doom Chain Plated Belt (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:40 PM  Brimstone Harness Demonhide Sash (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:38 PM  Corpse Wrack Throwing Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:36 PM  Shadow Fang Glaive (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -17, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mf -17, mana +43",
     "done": false
    }
   ]
