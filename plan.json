@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 69 items since the last full inventory, scored as they came in",
+  "when": "Just found: 71 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:36 PM  Shadow Fang Glaive (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:34 PM  Bramble Mar Pike (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "10:22 PM  Corpse Splitter Bearded Axe (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:19 PM  Shadow Song Battle Staff (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -17, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, fcr +10, dex +11",
     "done": false
    }
   ]
