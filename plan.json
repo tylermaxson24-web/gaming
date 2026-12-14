@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:43 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:45 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -9,15 +9,11 @@
    {
     "t": "magic find 65 (was 105)",
     "done": false
-   },
-   {
-    "t": "mercenary dead, revive 50000 not affordable",
-    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:45 PM)",
+  "when": "Her numbers now (Dec 14, 12:46 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -307,15 +303,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fcr -20, fire +14",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, poison -10, light +10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, cold +8, fire -10, light +10",
     "done": false
    },
    {
