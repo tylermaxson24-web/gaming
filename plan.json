@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:13 PM)",
+  "when": "Her numbers now (read by her own check at 10:17 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:13 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:17 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 21 items since the last full inventory, scored as they came in",
+  "when": "Just found: 25 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:16 PM  Cruel Shell Great Hauberk (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:16 PM  Plague Spawn Flying Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:14 PM  Imp Claw War Fist (rare): kept in the shared box",
     "done": false
@@ -250,7 +258,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -17, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
     "done": false
    }
   ]
