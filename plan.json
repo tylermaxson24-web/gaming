@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 47 sold for 160,711 gold (newest first)",
+  "when": "Sold log: 46 sold for 155,248 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 57 items since the last full inventory, scored as they came in",
+  "when": "Just found: 59 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:22 PM  Bone Jack Ancient Armor (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:21 PM  Ghoul Song Claymore (rare): kept in the shared box",
     "done": false
@@ -290,11 +294,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fcr -20, fire +14, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -17",
     "done": false
    }
   ]
