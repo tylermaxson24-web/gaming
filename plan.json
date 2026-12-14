@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 5:26 AM)",
+  "when": "Her numbers now (read by her own check at 5:30 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,14 +15,22 @@
     "done": true
    },
    {
-    "t": "Vital signs at 5:26 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 5:30 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 109 sold for 431,234 gold (newest first)",
+  "when": "Sold log: 111 sold for 448,851 gold (newest first)",
   "items": [
+   {
+    "t": "5:29 AM  SOLD Grand Crown of Ages for 14,841 gold - it had: Indestructible",
+    "done": true
+   },
+   {
+    "t": "5:29 AM  SOLD Hatchet of Swiftness for 2,776 gold - it had: +30% Increased Attack Speed",
+    "done": true
+   },
    {
     "t": "5:21 AM  SOLD Composite Bow of Ease for 617 gold - it had: Requirements -20%",
     "done": true
@@ -174,20 +182,24 @@
    {
     "t": "3:13 PM  SOLD Consecrated Partizan for 4,807 gold - it had: +51% Damage to Undead, +26 to Attack Rating against Undead",
     "done": true
-   },
-   {
-    "t": "3:13 PM  SOLD Tangerine Giant Sword for 836 gold - it had: Lightning Resist +6%",
-    "done": true
-   },
-   {
-    "t": "3:10 PM  SOLD Beryl Cudgel of the Locust for 1,222 gold - it had: 7% Life stolen per hit, Poison Resist +5%, +50% Damage to Undead",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 35 items since the last full inventory, scored as they came in",
+  "when": "Just found: 39 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:29 AM  Rune Sunder Double Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:29 AM  Fiend Flange Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:29 AM  Brimstone Shell Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:27 AM  Havoc Shroud Scale Mail (rare): kept in the shared box",
     "done": false
@@ -274,18 +286,6 @@
    },
    {
     "t": "5:26 AM  Nokozan Relic Amulet (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "5:26 AM  Bloodtree Stump War Club (unique): best in the stash for: Whirlwind / Frenzy Barbarian",
-    "done": false
-   },
-   {
-    "t": "5:24 AM  Blastbark Long War Bow (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:15 AM  Stormeye War Scepter (unique): kept in the shared box",
     "done": false
    }
   ]
