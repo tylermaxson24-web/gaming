@@ -162,10 +162,23 @@
   ]
  },
  {
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "9:03 PM  Trang-Oul's Claws Heavy Bracers (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
+   {
+    "t": "9:04 PM  Razorswitch Jo Staff (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
     "done": false
    }
   ]
@@ -342,11 +355,19 @@
     "done": false
    },
    {
-    "t": "Fire Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Shadow Mark Amulet (+2 skills, all resists +11); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Shadow Mark Amulet (+2 skills, all resists +11); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Bone Talisman Amulet (+2 skills, 11% magic find, resists up to +25); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Gaean Amulet (+3 skills); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
+    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Bone Talisman Amulet (+2 skills, 11% magic find, resists up to +25); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
+    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
@@ -358,19 +379,11 @@
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Storm Wood Gnarled Staff (+2 skills, 20% cast, resists up to +32); helm Gale Horn Coronet (+2 skills, 20% cast); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
-    "done": false
-   },
-   {
     "t": "Summon Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    },
    {
     "t": "Bone Necromancer: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); weapon Cruel Song Burnt Wand (+2 skills, 20% cast, resists up to +25); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
-    "done": false
-   },
-   {
-    "t": "Wind Druid: gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); armor Darkglow Ring Mail (all resists +10); shield Lidless Wall Grim Shield (+1 skills, 20% cast, 10% mana); amulet Gaean Amulet (+3 skills); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
     "done": false
    }
   ]
