@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:27 PM)",
+  "when": "Her numbers now (Dec 14, 4:28 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 239 sold for 1,174,623 gold (newest first)",
+  "when": "Sold log: 240 sold for 1,178,178 gold (newest first)",
   "items": [
+   {
+    "t": "4:28 PM  SOLD Silver Heavy Crossbow for 3,555 gold - it had: +75 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "4:27 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Balanced Knife of the Wraith (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 6% Mana stolen per hit",
+    "done": false
+   },
    {
     "t": "4:26 PM  SOLD Gothic Axe of the Glacier for 16,604 gold - it had: Adds 4-6 cold damage",
     "done": true
@@ -187,20 +195,16 @@
    {
     "t": "1:20 PM  SOLD Merciless Knout for 3,953 gold - it had: +84% Enhanced Damage, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "1:18 PM  SOLD Jade Scale Mail for 4,802 gold - it had: Poison Resist +28%",
-    "done": true
-   },
-   {
-    "t": "1:18 PM  SOLD Ring Mail of the Squid for 4,613 gold - it had: +62 to Life",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 69 items since the last full inventory, scored as they came in",
+  "when": "Just found: 71 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:28 PM  Raven Goad Harpoon (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:26 PM  Storm Shell Mage Plate (rare): kept in the shared box",
     "done": false
@@ -296,10 +300,6 @@
    {
     "t": "3:43 PM  Glyph Pale Spiculum (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:37 PM  Viper Grinder Jagged Star (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,7 +307,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
     "done": false
    },
    {
@@ -315,7 +315,7 @@
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, cold +8, light +10, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, light +10, fire -10",
     "done": false
    },
    {
