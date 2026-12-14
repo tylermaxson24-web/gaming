@@ -1,23 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:29 PM)",
-  "items": [
-   {
-    "t": "skill bonus +4 (was +5)",
-    "done": false
-   },
-   {
-    "t": "magic find 65 (was 105)",
-    "done": false
-   },
-   {
-    "t": "mercenary dead, revive 50000 not affordable",
-    "done": false
-   }
-  ]
- },
- {
-  "when": "Her numbers now (Dec 14, 3:30 PM)",
+  "when": "Her numbers now (Dec 14, 3:32 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -36,6 +19,10 @@
  {
   "when": "Sold log: 227 sold for 1,060,373 gold (newest first)",
   "items": [
+   {
+    "t": "3:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Morning Star of the Vampire (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 9% Mana stolen per hit, +50% Damage to Undead",
+    "done": false
+   },
    {
     "t": "2:04 PM  SOLD Sharp Great Maul for 2,149 gold - it had: +15% Enhanced Damage, +12 to Attack Rating, +50% Damage to Undead",
     "done": true
@@ -191,10 +178,15 @@
    {
     "t": "11:35 AM  KEPT Holy Embossed Plate (priced 30,000 or more) - +100% Enhanced Defense",
     "done": false
-   },
+   }
+  ]
+ },
+ {
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "items": [
    {
-    "t": "11:23 AM  SOLD Bone Helm of Remedy for 3,724 gold - it had: Poison Length Reduced by 25%",
-    "done": true
+    "t": "3:30 PM  Viper Saw Ataghan (rare): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -202,19 +194,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, dex +11, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, mf +8, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fcr -20, fire +14",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, fire -10, light +10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, cold +8, poison -10, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    }
   ]
@@ -497,7 +489,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x3, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x3, Chipped Ruby x4, Chipped Topaz x3, Diamond x10, Emerald x6, Flawed Diamond x4, Flawed Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
