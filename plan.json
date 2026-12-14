@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:10 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:14 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,11 +13,15 @@
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
+   },
+   {
+    "t": "belt has 1 healing potions",
+    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:12 PM)",
+  "when": "Her numbers now (Dec 14, 12:16 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -199,8 +203,16 @@
   ]
  },
  {
-  "when": "Just found: 17 items since the last full inventory, scored as they came in",
+  "when": "Just found: 22 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:14 PM  Viper Spike Poignard (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:14 PM  Ghoul Crack Martel de Fer (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:11 PM  Glyph Bolt Shadow Bow (rare): kept in the shared box",
     "done": false
@@ -224,6 +236,14 @@
    {
     "t": "11:53 AM  Rune Trample Chain Boots (rare): an upgrade for her - in her best outfit",
     "done": true
+   },
+   {
+    "t": "12:14 PM  Milabrega's Orb Kite Shield (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:14 PM  Immortal King's Pillar War Boots (set): kept in the shared box",
+    "done": false
    },
    {
     "t": "12:05 PM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
@@ -259,19 +279,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, cold -5, fire +14, mf +8",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, cold +8, fire -10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    }
   ]
