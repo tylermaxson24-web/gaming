@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:31 AM)",
+  "when": "Her numbers now (Dec 14, 9:33 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -195,7 +195,7 @@
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 5 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "9:30 AM  Rune Strap Belt (rare): kept in the shared box",
@@ -208,6 +208,10 @@
    {
     "t": "9:30 AM  Corpse Hide Ring Mail (rare): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "9:32 AM  Dangoon's Teaching Reinforced Mace (set): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -215,11 +219,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    }
   ]
