@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:41 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:45 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:42 AM)",
+  "when": "Her numbers now (Dec 14, 9:46 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 171 sold for 756,519 gold (newest first)",
+  "when": "Sold log: 172 sold for 766,661 gold (newest first)",
   "items": [
+   {
+    "t": "9:45 AM  SOLD Sallet of Light for 10,142 gold - it had: +15 to Attack Rating, +1 to Light Radius",
+    "done": true
+   },
    {
     "t": "9:40 AM  SOLD Pure Great Maul for 4,541 gold - it had: +154% Damage to Undead, +88 to Attack Rating against Undead",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "7:29 AM  SOLD Fiery Bec-de-Corbin of Excellence for 6,875 gold - it had: +5 to Minimum Damage, Adds 22-34 fire damage",
     "done": true
-   },
-   {
-    "t": "7:26 AM  SOLD Razor Bow of Cold Arrow for 2,617 gold - it had: Level 7 Cold Arrow (36/56 Charges)",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 16 items since the last full inventory, scored as they came in",
+  "when": "Just found: 19 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:45 AM  Storm Edge Large Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:45 AM  Stone Hood Antlers (rare): best in the stash for: Shapeshift Druid",
+    "done": false
+   },
    {
     "t": "9:41 AM  Bitter Razor War Fist (rare): kept in the shared box",
     "done": false
@@ -242,6 +250,10 @@
     "done": false
    },
    {
+    "t": "9:45 AM  Arctic Mitts Light Gauntlets (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "9:40 AM  Sander's Superstition Bone Wand (set): kept in the shared box",
     "done": false
    },
@@ -259,11 +271,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    }
   ]
@@ -424,7 +436,7 @@
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Stone Hood Antlers (+2 skills, 37 life, resists up to +27); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
     "done": false
    },
    {
