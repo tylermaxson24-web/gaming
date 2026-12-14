@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:05 PM)",
+  "when": "Her numbers now (read by her own check at 9:07 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,13 +15,13 @@
     "done": true
    },
    {
-    "t": "Vital signs at 9:05 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 9:07 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 28 sold for 105,103 gold (newest first)",
+  "when": "Sold log: 27 sold for 104,415 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -150,15 +150,11 @@
    {
     "t": "1:56 PM  SOLD Master's Battle Axe for 2,450 gold - it had: +150% Enhanced Damage, +200 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "1:49 PM  SOLD Savage Short Battle Bow for 688 gold - it had: +80% Enhanced Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "9:06 PM  Shadow Mangler Martel de Fer (rare): kept in the shared box",
@@ -166,6 +162,10 @@
    },
    {
     "t": "9:03 PM  Trang-Oul's Claws Heavy Bracers (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
+   {
+    "t": "9:08 PM  Bladebone Double Axe (unique): kept in the shared box",
     "done": false
    },
    {
