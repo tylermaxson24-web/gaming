@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:24 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:26 AM)",
   "items": [
    {
     "t": "a worn piece is at 4% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:25 AM)",
+  "when": "Her numbers now (Dec 14, 10:26 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -195,8 +195,12 @@
   ]
  },
  {
-  "when": "Just found: 10 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:25 AM  Imp Reaver Tomahawk (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:24 AM  Beast Shroud Chain Mail (rare): kept in the shared box",
     "done": false
@@ -214,11 +218,23 @@
     "done": false
    },
    {
+    "t": "10:25 AM  Sigon's Guard Tower Shield (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "10:24 AM  Sigon's Visor Great Helm (set): kept in the shared box",
     "done": false
    },
    {
     "t": "10:22 AM  Immortal King's Detail War Belt (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
+   {
+    "t": "10:25 AM  Heavenly Garb Light Plate (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:25 AM  The Jade Tan Do Kris (unique): kept in the shared box",
     "done": false
    },
    {
@@ -231,11 +247,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, mana +43, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    }
   ]
