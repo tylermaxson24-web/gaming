@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 35 sold for 130,569 gold (newest first)",
+  "when": "Sold log: 34 sold for 126,088 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -178,19 +178,23 @@
    {
     "t": "1:32 PM  SOLD Pure Shamshir of Blight for 4,065 gold - it had: +106% Damage to Undead, +114 to Attack Rating against Undead",
     "done": true
-   },
-   {
-    "t": "1:30 PM  SOLD Sturdy Crown for 4,481 gold - it had: +12% Enhanced Defense",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 1 items since the last full inventory, scored as they came in",
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "Nothing set, unique or rare among them yet",
-    "done": true
+    "t": "8:47 PM  Soul Bite Ogre Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:47 PM  Loath Picket Brandistock (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:47 PM  Pain Splitter Morning Star (rare): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -198,11 +202,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, fcr -20, mf +8, cold -5",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
     "done": false
    }
   ]
