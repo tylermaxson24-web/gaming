@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 65 items since the last full inventory, scored as they came in",
+  "when": "Just found: 69 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:38 PM  Grim Stinger Balanced Knife (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:38 PM  Soul Slippers Light Plated Boots (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:38 PM  Death Claw Wrist Spike (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:38 PM  Storm Breaker Great Maul (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:36 PM  Corpse Fletch Crossbow (rare): kept in the shared box",
     "done": false
@@ -270,22 +286,6 @@
    },
    {
     "t": "11:24 PM  Shadow Winding Plated Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:24 PM  Rune Razor Scissors Katar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:22 PM  Soul Pale Poleaxe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:22 PM  Havoc Visor Assault Helmet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:20 PM  Glyph Mar Two-Handed Sword (rare): kept in the shared box",
     "done": false
    }
   ]
