@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 142 sold for 588,343 gold (newest first)",
+  "when": "Sold log: 143 sold for 608,226 gold (newest first)",
   "items": [
+   {
+    "t": "7:45 AM  SOLD Ghost Armor of Protection for 19,883 gold - it had: Damage Reduced by 2",
+    "done": true
+   },
    {
     "t": "7:43 AM  SOLD Crossbow of the Glacier for 8,581 gold - it had: Adds 2-14 cold damage",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "5:17 AM  SOLD Great Maul of the Bat for 4,873 gold - it had: 5% Mana stolen per hit, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "5:15 AM  KEPT Echoing War Hammer (skill bonus) - +3 to Warcries (Barbarian Only), +50% Damage to Undead",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 45 items since the last full inventory, scored as they came in",
+  "when": "Just found: 47 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:43 AM  Gale Edge Hatchet (rare): kept in the shared box",
@@ -294,11 +294,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, mf +31, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, fcr -20, mf +31",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -13",
     "done": false
    }
   ]
