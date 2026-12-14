@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 8:39 PM)",
+  "when": "Her numbers now (read by her own check at 8:43 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 100% magic find",
@@ -11,11 +11,11 @@
     "done": true
    },
    {
-    "t": "Life 996, mana 309, about 13 mana back per second",
+    "t": "Life 1007, mana 311, about 13 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 8:39 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 8:43 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,111 +186,14 @@
   ]
  },
  {
-  "when": "Just found: 83 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "8:41 PM  Spirit Guard Kite Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:41 PM  Wraith Carapace Wire Fleece (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:40 PM  Brimstone Flight Siege Crossbow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:39 PM  Armageddon Hew War Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:39 PM  Dread Goad Halberd (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:39 PM  Wraith Grasp Ring (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:39 PM  Raven Bite Throwing Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:36 PM  Rune Mark Zombie Head (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:33 PM  Beast Sever Colossus Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:26 PM  Rune Slayer Military Pick (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:25 PM  Corpse Mask Skull Cap (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:22 PM  Bone Jack Ancient Armor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:21 PM  Ghoul Song Claymore (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:19 PM  Plague Slayer Battle Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:19 PM  Havoc Claw Gauntlets (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:17 PM  Shadow Song Clasped Orb (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:14 PM  Wraith Prod Great Poleaxe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:10 PM  Glyph Fist Wrist Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:06 PM  Loath Mallet Great Maul (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:02 PM  Beast Impaler War Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "8:00 PM  Bramble Hew Mithril Point (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:58 PM  Bramble Song Hyperion Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:58 PM  Soul Veil Savage Helmet (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fire +14, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
     "done": false
    }
   ]
@@ -431,7 +334,7 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (217 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49); shield Bverrit Keep Tower Shield (10% block, resists up to +75)",
     "done": false
    },
    {
@@ -514,6 +417,10 @@
    {
     "t": "Keep Arcing Grand Charm of Vita",
     "done": true
+   },
+   {
+    "t": "To the shared box: Large Charm of Dexterity - does nothing for her",
+    "done": false
    }
   ]
  },
