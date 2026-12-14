@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:32 AM)",
+  "when": "Her numbers now (read by her own check at 7:34 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:32 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:34 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 20 items since the last full inventory, scored as they came in",
+  "when": "Just found: 27 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:33 AM  Blood Flight Short War Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:33 AM  Rune Shell Assault Helmet (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:33 AM  Eagle Thirst Halberd (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:33 AM  Havoc Dart Stygian Pike (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:30 AM  Storm Song Greater Talons (rare): kept in the shared box",
     "done": false
@@ -226,11 +242,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, mf +31, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, mf +31, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, fcr +10, dex +11",
     "done": false
    }
   ]
