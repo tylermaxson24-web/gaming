@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 46 items since the last full inventory, scored as they came in",
+  "when": "Just found: 48 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "9:33 PM  Raven Hood Horned Helm (rare): kept in the shared box",
@@ -282,7 +282,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -17, fcr +10, mana +43",
     "done": false
    }
   ]
