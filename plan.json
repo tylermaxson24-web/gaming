@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:00 AM)",
+  "when": "Her numbers now (Dec 14, 12:01 AM)",
   "items": [
    {
     "t": "+3 to all skills, 70% faster cast, 116% magic find",
@@ -191,10 +191,27 @@
   ]
  },
  {
+  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "12:01 AM  Eagle Cudgel Cudgel (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:01 AM  Imp Crack Burnt Wand (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:01 AM  The Chieftain Battle Axe (unique): kept in the shared box",
+    "done": false
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: mf -10, poison +33, light -5, cold -5, fire -5, mana +38",
+    "t": "Swap Shimmering Amulet of Luck for Entropy Beads Amulet: light -5, mana +38, mf -10, cold -5, fire -5, poison +33",
     "done": false
    }
   ]
