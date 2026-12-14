@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:47 AM)",
+  "when": "Her numbers now (read by her own check at 12:55 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:47 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:55 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 87 items since the last full inventory, scored as they came in",
+  "when": "Just found: 92 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:54 AM  Stone Horn Bone Knife (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:52 AM  Raven Pelt Splint Mail (rare): kept in the shared box",
     "done": false
@@ -282,10 +286,6 @@
    },
    {
     "t": "12:26 AM  Ghoul Mangler War Hammer (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:26 AM  Spirit Tower Heraldic Shield (rare): kept in the shared box",
     "done": false
    }
   ]
