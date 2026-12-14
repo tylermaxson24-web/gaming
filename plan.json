@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:33 AM)",
+  "when": "Her numbers now (Dec 14, 8:35 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 154 sold for 644,621 gold (newest first)",
+  "when": "Sold log: 155 sold for 661,645 gold (newest first)",
   "items": [
+   {
+    "t": "8:34 AM  SOLD Basinet of Remedy for 17,024 gold - it had: Poison Length Reduced by 25%",
+    "done": true
+   },
    {
     "t": "8:33 AM  SOLD Savage Dacian Falx of the Ox for 5,480 gold - it had: +67% Enhanced Damage, +7 to Strength",
     "done": true
@@ -183,16 +187,16 @@
    {
     "t": "5:41 AM  SOLD Steel Battle Hammer for 5,194 gold - it had: +60 to Attack Rating, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "5:40 AM  SOLD Rune Bow of Blight for 10,695 gold - it had: +7 poison damage over 3 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 19 items since the last full inventory, scored as they came in",
+  "when": "Just found: 22 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:34 AM  Imp Barb Sabre (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:33 AM  Storm Call War Scepter (rare): kept in the shared box",
     "done": false
@@ -259,11 +263,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: mf +31, cold -30, fcr -20, gold +200",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, fcr -20, mf +31, gold +200",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -13, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, dex +11, mana +43",
     "done": false
    }
   ]
