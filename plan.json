@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:56 AM)",
+  "when": "Her numbers now (read by her own check at 12:58 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:56 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:58 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 101 items since the last full inventory, scored as they came in",
+  "when": "Just found: 106 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:59 AM  Shadow Eye Ring (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:59 AM  Plague Ward Gothic Shield (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:57 AM  Skull Scythe Scythe (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "12:29 AM  Imp Crest Jawbone Visor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:28 AM  Bitter Chain War Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:28 AM  Pain Nails Mesh Boots (rare): kept in the shared box",
     "done": false
    }
   ]
