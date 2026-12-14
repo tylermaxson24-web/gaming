@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:05 AM)",
+  "when": "Her numbers now (read by her own check at 7:07 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:05 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:07 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 79 items since the last full inventory, scored as they came in",
+  "when": "Just found: 84 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:09 AM  Loath Grinder Grand Scepter (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:09 AM  Pain Fang Mancatcher (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:09 AM  Soul Visage Hunter's Guise (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:06 AM  Fiend Saw Hydra Edge (rare): kept in the shared box",
     "done": false
@@ -275,18 +287,6 @@
    {
     "t": "6:55 AM  Blood Sever Double Axe (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:55 AM  Shadow Mar Reinforced Mace (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:55 AM  Demon Mark Bone Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:55 AM  Havoc Bite Battle Dart (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    }
   ]
