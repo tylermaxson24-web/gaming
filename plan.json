@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:47 AM)",
+  "when": "Her numbers now (read by her own check at 7:49 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:47 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:49 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 48 items since the last full inventory, scored as they came in",
+  "when": "Just found: 51 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:48 AM  Beast Hew Flamberge (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:48 AM  Soul Flight Matriarchal Javelin (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:47 AM  Demon Impaler Elegant Blade (rare): kept in the shared box",
     "done": false
@@ -279,14 +287,6 @@
    {
     "t": "7:14 AM  Raven Turn Ring (rare): an upgrade for her - in her best outfit",
     "done": true
-   },
-   {
-    "t": "7:37 AM  Sigon's Visor Great Helm (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:32 AM  Angelic Mantle Ring Mail (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,11 +294,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, cold -30, fcr -20, mf +31",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, mf +31, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    }
   ]
@@ -561,7 +561,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x9, Flawed Ruby x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x3, Chipped Ruby x4, Chipped Topaz x3, Diamond x9, Emerald x6, Flawed Diamond x4, Flawed Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
