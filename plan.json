@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 62 items since the last full inventory, scored as they came in",
+  "when": "Just found: 67 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:33 PM  Imp Hide Plate Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:33 PM  Storm Mar Espandon (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:33 PM  Beast Pelt Ornate Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:33 PM  Rune Lance Throwing Spear (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:32 PM  Storm Picket Trident (rare): kept in the shared box",
     "done": false
@@ -271,22 +287,6 @@
    {
     "t": "10:17 PM  Bone Smasher Maul (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:17 PM  Dire Gnash Small Crescent (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:17 PM  Dire Scythe Ogre Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:16 PM  Cruel Shell Great Hauberk (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:16 PM  Plague Spawn Flying Axe (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -17",
     "done": false
    }
   ]
