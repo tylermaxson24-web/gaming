@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 62 sold for 260,413 gold (newest first)",
+  "when": "Sold log: 61 sold for 259,099 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,10 +186,19 @@
   ]
  },
  {
+  "when": "Just found: 2 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "7:31 PM  Stone Buckle War Belt (rare): kept in the shared box",
+    "done": false
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Sigon's Sabot Greaves for Rune Trample Chain Boots: cold -2, mf +23",
+    "t": "Swap Sigon's Sabot Greaves for Rune Trample Chain Boots: mf +23, cold -2",
     "done": false
    }
   ]
