@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 79 items since the last full inventory, scored as they came in",
+  "when": "Just found: 84 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:55 AM  Wraith Bludgeon Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:55 AM  Blood Wrap Embossed Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:54 AM  Beast Jack Ghost Armor (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:54 AM  Dread Barb Dimensional Blade (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:53 AM  Carrion Hide Diamond Mail (rare): kept in the shared box",
     "done": false
@@ -270,22 +286,6 @@
    },
    {
     "t": "5:27 AM  Havoc Shroud Scale Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:26 AM  Skull Cleaver Broad Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:24 AM  Bramble Stake Harpoon (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:24 AM  Doom Sunder Small Crescent (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:23 AM  Soul Stinger Short Spear (rare): kept in the shared box",
     "done": false
    }
   ]
