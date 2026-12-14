@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 10:32 PM)",
+  "when": "Her numbers now (read by her own check at 10:35 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 10:32 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 10:35 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 67 items since the last full inventory, scored as they came in",
+  "when": "Just found: 69 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:34 PM  Bramble Mar Pike (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:33 PM  Imp Hide Plate Mail (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "10:19 PM  Shadow Song Battle Staff (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:17 PM  Bone Smasher Maul (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -17",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -17, mana +43",
     "done": false
    }
   ]
