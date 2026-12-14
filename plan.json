@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:49 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:57 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:52 AM)",
+  "when": "Her numbers now (Dec 14, 9:57 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,24 @@
   ]
  },
  {
-  "when": "Sold log: 174 sold for 768,809 gold (newest first)",
+  "when": "Sold log: 177 sold for 773,589 gold (newest first)",
   "items": [
+   {
+    "t": "9:56 AM  KEPT Crimson Ornate Plate (priced 30,000 or more) - Fire Resist +5%",
+    "done": false
+   },
+   {
+    "t": "9:53 AM  SOLD War Spear of Frost for 1,544 gold - it had: +1 cold damage",
+    "done": true
+   },
+   {
+    "t": "9:53 AM  SOLD Weird Broad Axe for 1,630 gold - it had: +311 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "9:53 AM  SOLD Bearded Axe of Performance for 1,606 gold - it had: +10 to Minimum Damage",
+    "done": true
+   },
    {
     "t": "9:51 AM  SOLD Howling Flail for 1,173 gold - it had: Hit Causes Monster to Flee 50%, +50% Damage to Undead",
     "done": true
@@ -175,28 +191,16 @@
    {
     "t": "7:43 AM  SOLD Crossbow of the Glacier for 8,581 gold - it had: Adds 2-14 cold damage",
     "done": true
-   },
-   {
-    "t": "7:38 AM  SOLD Grandmaster's Blade for 4,060 gold - it had: +181% Enhanced Damage, +295 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "7:35 AM  SOLD Snake's Bone Shield for 1,163 gold - it had: +6 to Mana",
-    "done": true
-   },
-   {
-    "t": "7:35 AM  KEPT Voulge of Firebolts (ethereal) - 10% Chance to cast level 8 Fire Bolt on striking, Ethereal (Cannot be Repaired)",
-    "done": false
-   },
-   {
-    "t": "7:31 AM  SOLD Short Battle Bow of Slaying for 604 gold - it had: +7 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 26 items since the last full inventory, scored as they came in",
+  "when": "Just found: 28 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:56 AM  Pain Bite Blade Talons (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:52 AM  Ghoul Visage Antlers (rare): kept in the shared box",
     "done": false
@@ -295,11 +299,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, mana +43, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    }
   ]
