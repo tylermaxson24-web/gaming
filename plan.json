@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 11:10 PM)",
+  "when": "Her numbers now (read by her own check at 11:16 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 11:10 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 11:16 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,20 @@
   ]
  },
  {
-  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:16 PM  Beast Lance Glaive (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:16 PM  Fiend Touch Chain Gloves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:16 PM  Stone Shroud Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:12 PM  Dread Ward Aerin Shield (rare): kept in the shared box",
     "done": false
@@ -222,7 +234,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, dex +11, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
     "done": false
    }
   ]
