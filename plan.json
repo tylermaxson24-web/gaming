@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:01 AM)",
+  "when": "Her numbers now (read by her own check at 6:03 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:01 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:03 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,16 @@
   ]
  },
  {
-  "when": "Just found: 99 items since the last full inventory, scored as they came in",
+  "when": "Just found: 102 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:04 AM  Rune Stake Hyperion Spear (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:04 AM  Spirit Hold Vambraces (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:03 AM  Stone Edge Gothic Axe (rare): kept in the shared box",
     "done": false
@@ -278,14 +286,6 @@
    },
    {
     "t": "5:43 AM  Viper Horn Arbalest (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:42 AM  Raven Scratch Balrog Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:33 AM  Fiend Razor Suwayyah (rare): kept in the shared box",
     "done": false
    }
   ]
@@ -549,7 +549,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x24, Ral x18, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x25, Ral x18, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
