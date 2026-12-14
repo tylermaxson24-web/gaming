@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:02 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:17 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 1:03 PM)",
+  "when": "Her numbers now (Dec 14, 1:19 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -30,8 +30,16 @@
   ]
  },
  {
-  "when": "Sold log: 212 sold for 1,006,537 gold (newest first)",
+  "when": "Sold log: 214 sold for 1,015,952 gold (newest first)",
   "items": [
+   {
+    "t": "1:18 PM  SOLD Jade Scale Mail for 4,802 gold - it had: Poison Resist +28%",
+    "done": true
+   },
+   {
+    "t": "1:18 PM  SOLD Ring Mail of the Squid for 4,613 gold - it had: +62 to Life",
+    "done": true
+   },
    {
     "t": "1:00 PM  KEPT Master's Battle Hammer of Anthrax (priced 30,000 or more) - +136% Enhanced Damage, +242 to Attack Rating, +100 poison damage over 6 s",
     "done": false
@@ -183,20 +191,28 @@
    {
     "t": "10:16 AM  SOLD Hatchet of Shock for 450 gold - it had: Adds 1-7 lightning damage",
     "done": true
-   },
-   {
-    "t": "10:16 AM  SOLD Beryl War Spear for 703 gold - it had: Poison Resist +7%",
-    "done": true
-   },
-   {
-    "t": "10:13 AM  SOLD Platinum Composite Bow for 786 gold - it had: +117 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 18 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:19 PM  Hailstone Gutter Crystal Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:18 PM  Fiend Wrap Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:18 PM  Wraith Fletch Arbalest (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:18 PM  Cruel Jack Wyrmhide (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:58 PM  Rune Prod Colossus Voulge (rare): kept in the shared box",
     "done": false
@@ -243,19 +259,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, fcr +10, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, mana +43, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, mf +8, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, cold -5, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, light +10, poison -10, fire -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    }
   ]
