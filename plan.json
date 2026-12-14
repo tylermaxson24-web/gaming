@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 2 items since the last full inventory, scored as they came in",
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:31 PM  Stone Buckle War Belt (rare): kept in the shared box",
@@ -198,7 +198,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Sigon's Sabot Greaves for Rune Trample Chain Boots: mf +23, cold -2",
+    "t": "Swap Sigon's Sabot Greaves for Rune Trample Chain Boots: cold -2, mf +23",
     "done": false
    }
   ]
