@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 6:44 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 6:53 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 6:47 PM)",
+  "when": "Her numbers now (Dec 14, 6:54 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -195,39 +195,22 @@
   ]
  },
  {
-  "when": "Just found: 5 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "6:45 PM  Carrion Prod Spetum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:45 PM  Doom Song Hand Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:45 PM  Insight Cryptic Axe (item): best in the stash for: Whirlwind / Frenzy Barbarian, Shapeshift Druid",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, mf +8, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, mf +8, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, cold +8, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, fire -10, poison -10, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    }
   ]
@@ -355,10 +338,6 @@
     "done": false
    },
    {
-    "t": "Swap his weapon: Insight War Scythe for Insight Cryptic Axe",
-    "done": false
-   },
-   {
     "t": "Make Treachery (Shael Thul Lem) in a 3-socket body armor: Fade: resistances and damage reduction for him, +45% attack speed (more hits = more life leech) She has the runes.",
     "done": false
    },
@@ -400,15 +379,15 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Insight Cryptic Axe (439 avg weapon damage, 218% damage, 23% magic find); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
-    "t": "Shapeshift Druid: weapon Insight Cryptic Axe (439 avg weapon damage, 218% damage, 23% magic find); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
-    "done": false
-   },
-   {
     "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
+    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "done": false
+   },
+   {
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
@@ -514,7 +493,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x25, Ral x16, Tal x13: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x18, Ith x16, Nef x8, Ort x25, Ral x16, Tal x12: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
