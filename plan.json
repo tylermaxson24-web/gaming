@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Sold log: 70 sold for 312,403 gold (newest first)",
+  "when": "Sold log: 68 sold for 302,236 gold (newest first)",
   "items": [
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 62 items since the last full inventory, scored as they came in",
+  "when": "Just found: 63 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:00 PM  Corpse Suit Ring Mail (rare): kept in the shared box",
@@ -561,7 +561,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x5, Chipped Topaz x3, Diamond x8, Emerald x5, Flawed Emerald x7, Flawed Ruby x4, Flawed Sapphire x5, Flawed Skull x3: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x5, Chipped Ruby x3, Chipped Topaz x3, Diamond x8, Emerald x5, Flawed Emerald x7, Flawed Ruby x4, Flawed Sapphire x5: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
