@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:32 AM)",
+  "when": "Her numbers now (read by her own check at 6:41 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,14 +15,22 @@
     "done": true
    },
    {
-    "t": "Vital signs at 6:32 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:41 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
  },
  {
-  "when": "Sold log: 127 sold for 535,004 gold (newest first)",
+  "when": "Sold log: 128 sold for 536,188 gold (newest first)",
   "items": [
+   {
+    "t": "6:42 AM  KEPT Slayer's Spetum of the Bear (skill bonus) - +1 to Barbarian Skill Levels, Knockback",
+    "done": false
+   },
+   {
+    "t": "6:41 AM  SOLD Composite Bow of Frost for 1,184 gold - it had: Adds 1-2 cold damage",
+    "done": true
+   },
    {
     "t": "6:40 AM  SOLD Platinum Long Bow of Worth for 591 gold - it had: +1 to Minimum Damage, +120 to Attack Rating",
     "done": true
@@ -174,19 +182,11 @@
    {
     "t": "4:48 PM  SOLD Broad Sword of Slaughter for 714 gold - it had: +19 to Maximum Damage",
     "done": true
-   },
-   {
-    "t": "4:46 PM  SOLD Bastard Sword of Amplify Damage for 1,547 gold - it had: 5% Chance to cast level 1 Amplify Damage on striking",
-    "done": true
-   },
-   {
-    "t": "4:46 PM  SOLD Static Giant Sword for 1,426 gold - it had: Adds 1-95 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 17 items since the last full inventory, scored as they came in",
+  "when": "Just found: 18 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:39 AM  Dread Stinger Flamberge (rare): kept in the shared box",
@@ -206,7 +206,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    }
   ]
