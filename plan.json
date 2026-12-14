@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:47 AM)",
+  "when": "Her numbers now (Dec 14, 8:49 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 161 sold for 695,858 gold (newest first)",
+  "when": "Sold log: 162 sold for 699,410 gold (newest first)",
   "items": [
+   {
+    "t": "8:47 AM  SOLD Strange Fuscina of Measure for 3,552 gold - it had: +3 to Minimum Damage, +198 to Attack Rating",
+    "done": true
+   },
    {
     "t": "8:46 AM  SOLD Executioner Sword of Firebolts for 7,158 gold - it had: 10% Chance to cast level 4 Fire Bolt on attack",
     "done": true
@@ -183,16 +187,20 @@
    {
     "t": "6:38 AM  SOLD Balanced Axe of Lightning for 1,770 gold - it had: Adds 1-9 lightning damage",
     "done": true
-   },
-   {
-    "t": "6:37 AM  SOLD Glaive of Shock for 652 gold - it had: Adds 1-8 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 28 items since the last full inventory, scored as they came in",
+  "when": "Just found: 31 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:48 AM  Havoc Stinger Long Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:48 AM  Ghoul Finger Ring (rare): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
+    "done": false
+   },
    {
     "t": "8:47 AM  Plague Scythe Flamberge (rare): kept in the shared box",
     "done": false
@@ -283,11 +291,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, fcr -20, mf +31",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, fcr -20, mf +31, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
     "done": false
    }
   ]
