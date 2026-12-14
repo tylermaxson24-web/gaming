@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:01 AM)",
+  "when": "Her numbers now (Dec 14, 10:03 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 178 sold for 782,897 gold (newest first)",
+  "when": "Sold log: 179 sold for 784,286 gold (newest first)",
   "items": [
+   {
+    "t": "10:02 AM  SOLD Double Bow of Gore for 1,389 gold - it had: +8 to Maximum Damage",
+    "done": true
+   },
    {
     "t": "10:01 AM  SOLD Foul Large Siege Bow for 9,308 gold - it had: +12 poison damage over 3 seconds",
     "done": true
@@ -187,15 +191,11 @@
    {
     "t": "7:57 AM  SOLD Francisca of Strength for 4,816 gold - it had: +2 to Strength",
     "done": true
-   },
-   {
-    "t": "7:45 AM  SOLD Ghost Armor of Protection for 19,883 gold - it had: Damage Reduced by 2",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 32 items since the last full inventory, scored as they came in",
+  "when": "Just found: 34 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "9:59 AM  Bone Loop Ring (rare): an upgrade for her - in her best outfit",
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, fire -14, life +6, poison -14, light +15, mf +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, light +15, poison -14, life +6, fire -14, mf +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, str +1, mana +24, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mana +24, fire +22, mf -19, fcr +10",
     "done": false
    },
    {
@@ -315,7 +315,7 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, fire -2, str +10, poison -2, light -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, light -2, str +10, poison -2, fire -2",
     "done": false
    }
   ]
