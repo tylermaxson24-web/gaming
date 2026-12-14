@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:02 AM)",
+  "when": "Her numbers now (read by her own check at 7:05 AM)",
   "items": [
    {
     "t": "+5 to all skills, 90% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:02 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:05 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 70 items since the last full inventory, scored as they came in",
+  "when": "Just found: 72 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:04 AM  Imp Spire Long Staff (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:03 AM  Bramble Bolt Light Crossbow (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "6:52 AM  Glyph Brogues Wyrmhide Boots (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:46 AM  Skull Casque Skull Cap (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    }
   ]
