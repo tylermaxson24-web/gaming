@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 4:33 PM)",
+  "when": "Her numbers now (Dec 14, 4:34 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -199,7 +199,7 @@
   ]
  },
  {
-  "when": "Just found: 76 items since the last full inventory, scored as they came in",
+  "when": "Just found: 77 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "4:31 PM  Ghoul Scratch Harpoon (rare): kept in the shared box",
@@ -311,15 +311,15 @@
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fcr -20, fire +14",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, cold +8, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, light +10, poison -10, fire -10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    }
   ]
