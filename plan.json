@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 12:54 PM)",
+  "when": "Her numbers now (Dec 14, 12:56 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 209 sold for 963,751 gold (newest first)",
+  "when": "Sold log: 210 sold for 966,887 gold (newest first)",
   "items": [
+   {
+    "t": "12:55 PM  SOLD Great Pilum of Might for 3,136 gold - it had: +5 to Strength",
+    "done": true
+   },
    {
     "t": "12:44 PM  SOLD Tower Shield of the Ox for 2,871 gold - it had: +6 to Strength",
     "done": true
@@ -191,9 +195,22 @@
    {
     "t": "10:06 AM  SOLD Bearded Axe of the Icicle for 4,569 gold - it had: Adds 1-4 cold damage",
     "done": true
+   }
+  ]
+ },
+ {
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "12:55 PM  Ghoul Horn Ceremonial Bow (rare): kept in the shared box",
+    "done": false
    },
    {
-    "t": "10:04 AM  KEPT Hawk Branded Dacian Falx (skill bonus) - +2 to Combat Skills (Paladin Only)",
+    "t": "12:55 PM  Hailstone Skewer Stiletto (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:55 PM  Corpse Flange Scale Mail (rare): kept in the shared box",
     "done": false
    }
   ]
@@ -202,19 +219,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, dex +11, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fire +14, fcr -20, mf +8",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, cold +8, light +10, poison -10",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, fire -10, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    }
   ]
