@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:50 PM)",
+  "when": "Her numbers now (read by her own check at 9:52 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 9:50 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 9:52 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 72 items since the last full inventory, scored as they came in",
+  "when": "Just found: 74 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:53 PM  Cruel Splitter Flanged Mace (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:51 PM  Havoc Thirst Kris (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "9:09 PM  Cruel Quill Blade Bow (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:06 PM  Shadow Mangler Martel de Fer (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -17, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, fcr +10, mana +43, mf -17",
     "done": false
    }
   ]
