@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 128 sold for 536,188 gold (newest first)",
+  "when": "Sold log: 129 sold for 537,094 gold (newest first)",
   "items": [
+   {
+    "t": "6:43 AM  SOLD Spiked Shield of Health for 906 gold - it had: Damage Reduced by 1",
+    "done": true
+   },
    {
     "t": "6:42 AM  KEPT Slayer's Spetum of the Bear (skill bonus) - +1 to Barbarian Skill Levels, Knockback",
     "done": false
@@ -178,16 +182,20 @@
    {
     "t": "4:48 PM  SOLD Merciless Bastard Sword of Thunder for 2,523 gold - it had: +93% Enhanced Damage, Adds 1-39 lightning damage",
     "done": true
-   },
-   {
-    "t": "4:48 PM  SOLD Broad Sword of Slaughter for 714 gold - it had: +19 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 18 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:42 AM  Pain Visage Assault Helmet (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:42 AM  Pain Edge Great Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:39 AM  Dread Stinger Flamberge (rare): kept in the shared box",
     "done": false
@@ -206,7 +214,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    }
   ]
