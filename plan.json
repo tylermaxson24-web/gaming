@@ -21,8 +21,16 @@
   ]
  },
  {
-  "when": "Sold log: 123 sold for 524,881 gold (newest first)",
+  "when": "Sold log: 125 sold for 532,643 gold (newest first)",
   "items": [
+   {
+    "t": "6:37 AM  SOLD Glaive of Shock for 652 gold - it had: Adds 1-8 lightning damage",
+    "done": true
+   },
+   {
+    "t": "6:37 AM  SOLD Foul Great Axe of Venom for 7,110 gold - it had: +65 poison damage over 7 seconds",
+    "done": true
+   },
    {
     "t": "6:35 AM  SOLD Grim Scythe of Regeneration for 11,742 gold - it had: Replenish Life +3",
     "done": true
@@ -174,19 +182,11 @@
    {
     "t": "4:37 PM  SOLD Bone Shield of Frost Shield for 2,448 gold - it had: 5% Chance to cast level 3 Frost Nova when struck",
     "done": true
-   },
-   {
-    "t": "4:36 PM  SOLD Long War Bow of the Sun for 3,079 gold - it had: 5% Bonus to Attack Rating, +5 to Light Radius",
-    "done": true
-   },
-   {
-    "t": "4:24 PM  SOLD Balanced Axe of the Lamprey for 2,430 gold - it had: 8% Life stolen per hit",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 10 items since the last full inventory, scored as they came in",
+  "when": "Just found: 12 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:29 AM  Eagle Scythe Claymore (rare): kept in the shared box",
@@ -202,7 +202,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    }
   ]
