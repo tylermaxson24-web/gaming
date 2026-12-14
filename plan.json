@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:53 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:55 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 3:54 PM)",
+  "when": "Her numbers now (Dec 14, 3:58 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,20 @@
   ]
  },
  {
-  "when": "Sold log: 231 sold for 1,095,843 gold (newest first)",
+  "when": "Sold log: 233 sold for 1,103,921 gold (newest first)",
   "items": [
+   {
+    "t": "3:57 PM  SOLD Jade Skull Cap of Self-Repair for 510 gold - it had: Poison Resist +22%, Repairs 1 durability in 33 seconds",
+    "done": true
+   },
+   {
+    "t": "3:56 PM  SOLD Gothic Bow of Butchery for 7,568 gold - it had: +34 to Maximum Damage",
+    "done": true
+   },
+   {
+    "t": "3:56 PM  KEPT Guardian's Bone Shield of Maiming (skill bonus) - +3 to Defensive Auras (Paladin Only), +3 to Maximum Damage",
+    "done": false
+   },
    {
     "t": "3:45 PM  SOLD Victorious Siege Crossbow for 4,406 gold - it had: +2 to Mana after each Kill",
     "done": true
@@ -183,24 +195,20 @@
    {
     "t": "12:43 PM  SOLD War Javelin of Lightning for 3,555 gold - it had: Adds 1-14 lightning damage",
     "done": true
-   },
-   {
-    "t": "12:42 PM  SOLD Plate Mail of Warding for 14,304 gold - it had: Magic Damage Reduced by 1",
-    "done": true
-   },
-   {
-    "t": "12:42 PM  KEPT Embossed Plate of the Jackal (priced 30,000 or more) - +5 to Life",
-    "done": false
-   },
-   {
-    "t": "12:35 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Crowbill of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 7% Life stolen per hit",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 27 items since the last full inventory, scored as they came in",
+  "when": "Just found: 32 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:57 PM  Ghoul Scalpel Claymore (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:57 PM  Spirit Hood Basinet (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:54 PM  Loath Jack Splint Mail (rare): kept in the shared box",
     "done": false
@@ -267,15 +275,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, mf +8, fire +14, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, fire -10, poison -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: light +10, poison -10, fire -10, cold +8",
     "done": false
    },
    {
