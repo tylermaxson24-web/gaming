@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:53 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:54 AM)",
   "items": [
    {
     "t": "mercenary dead, revive 50000 not affordable",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:54 AM)",
+  "when": "Her numbers now (Dec 14, 8:56 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 105% magic find",
@@ -26,8 +26,16 @@
   ]
  },
  {
-  "when": "Sold log: 162 sold for 699,410 gold (newest first)",
+  "when": "Sold log: 163 sold for 705,157 gold (newest first)",
   "items": [
+   {
+    "t": "8:55 AM  SOLD Azure Short War Bow of Alacrity for 5,747 gold - it had: +20% Increased Attack Speed, Cold Resist +6%",
+    "done": true
+   },
+   {
+    "t": "8:55 AM  KEPT Grinding Flamberge (ethereal) - +65 to Maximum Damage (Based on Character Level), Ethereal (Cann",
+    "done": false
+   },
    {
     "t": "8:47 AM  SOLD Strange Fuscina of Measure for 3,552 gold - it had: +3 to Minimum Damage, +198 to Attack Rating",
     "done": true
@@ -179,19 +187,11 @@
    {
     "t": "6:41 AM  SOLD Composite Bow of Frost for 1,184 gold - it had: Adds 1-2 cold damage",
     "done": true
-   },
-   {
-    "t": "6:40 AM  SOLD Platinum Long Bow of Worth for 591 gold - it had: +1 to Minimum Damage, +120 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "6:38 AM  SOLD Balanced Axe of Lightning for 1,770 gold - it had: Adds 1-9 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 31 items since the last full inventory, scored as they came in",
+  "when": "Just found: 33 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "8:48 AM  Havoc Stinger Long Sword (rare): kept in the shared box",
@@ -291,11 +291,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: gold +200, fcr -20, cold -30, mf +31",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, gold +200, mf +31, cold -30",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -13, dex +11",
     "done": false
    }
   ]
