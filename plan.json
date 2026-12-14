@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:07 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:11 AM)",
   "items": [
    {
     "t": "a worn piece is at 4% durability",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:09 AM)",
+  "when": "Her numbers now (Dec 14, 10:12 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 96% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 181 sold for 791,028 gold (newest first)",
+  "when": "Sold log: 182 sold for 791,434 gold (newest first)",
   "items": [
+   {
+    "t": "10:11 AM  SOLD Pilum of Burning for 406 gold - it had: Adds 6-11 fire damage",
+    "done": true
+   },
    {
     "t": "10:08 AM  SOLD Brutal Short Siege Bow for 2,173 gold - it had: +45% Enhanced Damage",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "8:12 AM  SOLD Bronze Short War Bow of Alacrity for 5,733 gold - it had: +20% Increased Attack Speed, +12 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "8:03 AM  SOLD Merciless Long Sword for 1,095 gold - it had: +86% Enhanced Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 44 items since the last full inventory, scored as they came in",
+  "when": "Just found: 48 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:11 AM  Grim Song Katar (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:11 AM  Dire Lash Plated Belt (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:08 AM  Carrion Mar Pilum (rare): kept in the shared box",
     "done": false
@@ -288,14 +296,6 @@
    {
     "t": "9:30 AM  Rune Strap Belt (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:30 AM  Hailstone Hide Mesh Armor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:30 AM  Corpse Hide Ring Mail (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,19 +303,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, light +15, poison -14, mf +15, life +6, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, cold -1, fire -14, poison -14, light +15, life +6",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, str +1, mf -19, mana +24, fcr +10",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, fcr +10, str +1, fire +22, mana +24",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, light -2, poison -2, str +10, cold +3",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, fire -2, poison -2, light -2, str +10",
     "done": false
    }
   ]
@@ -607,6 +607,10 @@
   "when": "Sets: 28 started, all 32 known",
   "items": [
    {
+    "t": "Sigon's Complete Steel 6/6 - complete",
+    "done": true
+   },
+   {
     "t": "Infernal Tools 3/3 - complete",
     "done": true
    },
@@ -617,10 +621,6 @@
    {
     "t": "Arctic Gear 4/4 - complete",
     "done": true
-   },
-   {
-    "t": "Sigon's Complete Steel 5/6 - missing Sigon's Shelter",
-    "done": false
    },
    {
     "t": "Cathan's Traps 4/5 - missing Cathan's Sigil",
