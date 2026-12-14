@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 2:01 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 2:03 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 2:03 PM)",
+  "when": "Her numbers now (Dec 14, 2:05 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 65% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 226 sold for 1,058,224 gold (newest first)",
+  "when": "Sold log: 227 sold for 1,060,373 gold (newest first)",
   "items": [
+   {
+    "t": "2:04 PM  SOLD Sharp Great Maul for 2,149 gold - it had: +15% Enhanced Damage, +12 to Attack Rating, +50% Damage to Undead",
+    "done": true
+   },
    {
     "t": "2:02 PM  SOLD Crossbow of Fire for 1,336 gold - it had: Adds 3-10 fire damage",
     "done": true
@@ -191,16 +195,16 @@
    {
     "t": "11:23 AM  SOLD Bone Helm of Remedy for 3,724 gold - it had: Poison Length Reduced by 25%",
     "done": true
-   },
-   {
-    "t": "11:23 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Hallowed Poignard of Swiftness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +30% Increased Attack Speed, +257% Damage to Undead, +264 to Attack Ratin",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "when": "Just found: 6 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "2:04 PM  Brimstone Shell Kite Shield (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "2:02 PM  Death Prod Hyperion Spear (rare): kept in the shared box",
     "done": false
@@ -212,6 +216,10 @@
    {
     "t": "2:02 PM  Cathan's Seal Ring (set): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "2:04 PM  Ume's Lament Grim Wand (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -219,15 +227,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, mana +43, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, fire +14, cold -5, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, poison -10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, light +10, cold +8, poison -10",
     "done": false
    },
    {
