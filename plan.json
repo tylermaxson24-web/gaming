@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 5:57 PM)",
+  "when": "Her numbers now (Dec 14, 5:59 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,8 +199,12 @@
   ]
  },
  {
-  "when": "Just found: 15 items since the last full inventory, scored as they came in",
+  "when": "Just found: 18 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:57 PM  Dire Cleaver Great Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:56 PM  Plague Slayer Giant Axe (rare): kept in the shared box",
     "done": false
@@ -238,6 +242,10 @@
     "done": false
    },
    {
+    "t": "5:57 PM  Arcanna's Flesh Light Plate (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "5:47 PM  Hellplague Long Sword (unique): kept in the shared box",
     "done": false
    }
@@ -247,19 +255,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fire +14, mf +8, fcr -20, cold -5",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: fcr -20, fire +14, mf +8, cold -5",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: fire -10, poison -10, light +10, cold +8",
+    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: poison -10, fire -10, cold +8, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    }
   ]
