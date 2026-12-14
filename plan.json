@@ -186,8 +186,12 @@
   ]
  },
  {
-  "when": "Just found: 62 items since the last full inventory, scored as they came in",
+  "when": "Just found: 63 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:26 PM  Rune Slayer Military Pick (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:25 PM  Corpse Mask Skull Cap (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "8:04 PM  Ironstone War Hammer (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "8:00 PM  Swordguard Executioner Sword (unique): best in the stash for: Hammer Paladin, Wind Druid",
-    "done": false
    }
   ]
  },
@@ -294,11 +294,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, fcr -20, mf +8, fire +14",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: cold -5, mf +8, fcr -20, fire +14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -17, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, dex +11, mana +43",
     "done": false
    }
   ]
