@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 72 items since the last full inventory, scored as they came in",
+  "when": "Just found: 79 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:06 AM  Fiend Saw Hydra Edge (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:06 AM  Plague Song Throwing Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:05 AM  Bitter Bite Balanced Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:05 AM  Rune Flight Short War Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:04 AM  Imp Spire Long Staff (rare): kept in the shared box",
     "done": false
@@ -271,22 +287,6 @@
    {
     "t": "6:55 AM  Havoc Bite Battle Dart (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:53 AM  Fiend Grinder Spiked Club (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:52 AM  Storm Edge Military Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:52 AM  Blood Bite Military Pick (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:52 AM  Glyph Brogues Wyrmhide Boots (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    }
   ]
@@ -487,11 +487,11 @@
     "done": false
    },
    {
-    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); weapon Spectral Shard Blade (50% cast, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Hammer Paladin: shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); helm Shadow Casque Coronet (all resists +13); boots Aldur's Advance Battle Boots (50 life, resists up to +49)",
+    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); armor Darkglow Ring Mail (all resists +10); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    }
   ]
