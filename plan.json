@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 12:45 AM)",
+  "when": "Her numbers now (read by her own check at 12:47 AM)",
   "items": [
    {
     "t": "+5 to all skills, 70% faster cast, 83% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 12:45 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 12:47 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 79 items since the last full inventory, scored as they came in",
+  "when": "Just found: 80 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:46 AM  Beast Shell Pavise (rare): kept in the shared box",
