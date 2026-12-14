@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 146 sold for 620,194 gold (newest first)",
+  "when": "Sold log: 147 sold for 621,289 gold (newest first)",
   "items": [
+   {
+    "t": "8:03 AM  SOLD Merciless Long Sword for 1,095 gold - it had: +86% Enhanced Damage",
+    "done": true
+   },
    {
     "t": "8:01 AM  SOLD Crossbow of Quality for 1,240 gold - it had: +2 to Maximum Damage",
     "done": true
@@ -178,16 +182,16 @@
    {
     "t": "5:32 AM  SOLD Strong Scale Mail for 4,026 gold - it had: +37% Enhanced Defense",
     "done": true
-   },
-   {
-    "t": "5:29 AM  SOLD Grand Crown of Ages for 14,841 gold - it had: Indestructible",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 71 items since the last full inventory, scored as they came in",
+  "when": "Just found: 76 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:03 AM  Armageddon Cloak Studded Leather (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:01 AM  Beast Casque War Hat (rare): kept in the shared box",
     "done": false
@@ -283,10 +287,6 @@
    {
     "t": "7:35 AM  Grim Skewer Poignard (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "7:33 AM  Blood Flight Short War Bow (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,11 +294,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, gold +200, mf +31, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: cold -30, gold +200, mf +31, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
     "done": false
    }
   ]
