@@ -1,21 +1,21 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 6:23 AM)",
+  "when": "Her numbers now (read by her own check at 6:28 AM)",
   "items": [
    {
-    "t": "+5 to all skills, 70% faster cast, 83% magic find",
+    "t": "+5 to all skills, 90% faster cast, 83% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 94, cold 60, lightning 85 (her floors: fire and lightning 75, cold 50)",
+    "t": "Resistances in Hell: fire 94, cold 90, lightning 85 (her floors: fire and lightning 75, cold 50)",
     "done": true
    },
    {
-    "t": "Life 1007, mana 525, about 22 mana back per second",
+    "t": "Life 1042, mana 367, about 15 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 6:23 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 6:28 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,92 +186,11 @@
   ]
  },
  {
-  "when": "Just found: 27 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "6:24 AM  Dire Cloak Chain Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:23 AM  Gale Coat Chain Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:23 AM  Gale Picket Stygian Pilum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:23 AM  Armageddon Scythe Bearded Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:21 AM  Bramble Shank Heavy Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:21 AM  Pain Song Maiden Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:18 AM  Hailstone Nock Arbalest (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:15 AM  Bramble Shell Ornate Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:15 AM  Imp Wand Bone Wand (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:15 AM  Brimstone Buckle Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:20 AM  Arcanna's Deathwand War Staff (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:17 AM  Immortal King's Detail War Belt (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "6:17 AM  Dangoon's Teaching Reinforced Mace (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:15 AM  Cathan's Seal Ring (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:24 AM  The Gavel of Pain Martel de Fer (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:20 AM  Steelclash Kite Shield (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:20 AM  Rogue's Bow Composite Bow (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:18 AM  Venom Ward Breast Plate (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:17 AM  Stormspike Stiletto (unique): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "She is already wearing the best farming outfit her stash allows",
-    "done": true
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "done": false
    }
   ]
  },
@@ -279,7 +198,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +2.4% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +11.0% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -333,23 +252,35 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +14.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +19.4% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +5.6% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +8.1% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +5.3% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +5.8% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.0% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.9% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +1.1% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +3.5% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "The Stone of Jordan (unique, Ring): +2.9% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "The Eye of Etlich (unique, Amulet): +2.8% better. +10-40 Defense vs. Missile, +1-5 Light Radius, +1 All Skills, 3-7% Life Stolen per Hit Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Highlord's Wrath (unique, Amulet): +2.8% better. Lightning Resist +35%, +20% Attack Speed, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -461,7 +392,7 @@
   ]
  },
  {
-  "when": "Charms in her bag (26 cells left free for loot)",
+  "when": "Charms in her bag (27 cells left free for loot)",
   "items": [
    {
     "t": "Keep Amber Small Charm of Greed",
@@ -480,11 +411,11 @@
     "done": true
    },
    {
-    "t": "Keep Small Charm of Vita",
+    "t": "Keep Red Large Charm of Vita",
     "done": true
    },
    {
-    "t": "Keep Serpent's Small Charm",
+    "t": "Keep Small Charm of Vita",
     "done": true
    },
    {
@@ -492,19 +423,11 @@
     "done": true
    },
    {
-    "t": "Keep Arcing Grand Charm of Vita",
+    "t": "Keep Serpent's Small Charm",
     "done": true
    },
    {
-    "t": "To the shared box: Bronze Small Charm - does nothing for her",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Static Large Charm of Balance - weakest per bag cell - room for loot matters more",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Snake's Small Charm of Strength - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Arcing Grand Charm of Vita - weakest per bag cell - room for loot matters more",
     "done": false
    }
   ]
