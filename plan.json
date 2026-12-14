@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 9:48 PM)",
+  "when": "Her numbers now (read by her own check at 9:50 PM)",
   "items": [
    {
     "t": "+5 to all skills, 60% faster cast, 100% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 9:48 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 9:50 PM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,8 +186,24 @@
   ]
  },
  {
-  "when": "Just found: 67 items since the last full inventory, scored as they came in",
+  "when": "Just found: 72 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:51 PM  Havoc Thirst Kris (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:51 PM  Dread Skewer Cutlass (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:51 PM  Grim Bite Wrist Spike (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:51 PM  Stone Shell Luna (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:49 PM  Carrion Scratch Bardiche (rare): kept in the shared box",
     "done": false
@@ -271,22 +287,6 @@
    {
     "t": "9:06 PM  Shadow Mangler Martel de Fer (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "9:47 PM  Angelic Mantle Ring Mail (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:47 PM  Trang-Oul's Claws Heavy Bracers (set): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "9:31 PM  Sigon's Sabot Greaves (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "9:29 PM  Vidala's Fetlock Light Plated Boots (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -294,7 +294,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -17, fcr +10, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -17, mana +43",
     "done": false
    }
   ]
