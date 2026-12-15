@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:54 PM)",
+  "when": "Her numbers now (Dec 15, 3:56 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 88 items since the last full inventory, scored as they came in",
+  "when": "Just found: 96 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:52 PM  Fiend Prod Spiculum (rare): kept in the shared box",
@@ -232,18 +232,6 @@
    {
     "t": "3:24 PM  Corpse Song Large Axe (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:23 PM  Beast Casque Mask (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:23 PM  Skull Barb Bone Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:23 PM  Bramble Wing Sacred Rondache (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -251,7 +239,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
@@ -259,7 +247,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, dex -7, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mana +3, dex -7, mf +6",
     "done": false
    }
   ]
