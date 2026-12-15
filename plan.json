@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:22 PM)",
+  "when": "Her numbers now (Dec 15, 2:26 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 170 sold for 1,564,916 gold (newest first)",
+  "when": "Sold log: 171 sold for 1,599,916 gold (newest first)",
   "items": [
+   {
+    "t": "2:25 PM  SOLD Wyrmhide of Spikes for 35,000 gold - it had: Attacker Takes Damage of 5",
+    "done": true
+   },
    {
     "t": "1:30 PM  SOLD Monarch of Ease for 35,000 gold - it had: Requirements -20%",
     "done": true
@@ -183,16 +187,16 @@
    {
     "t": "4:05 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Brutal Morning Star of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +44% Enhanced Damage, 6% Life stolen per hit, +50% Damage to Undead",
     "done": false
-   },
-   {
-    "t": "4:04 AM  SOLD Kris of Regeneration for 2,067 gold - it had: Replenish Life +5",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 31 items since the last full inventory, scored as they came in",
+  "when": "Just found: 35 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "2:24 PM  Loath Hand Sharkskin Gloves (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "2:21 PM  Bitter Sever Double Axe (rare): kept in the shared box",
     "done": false
@@ -251,27 +255,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, poison -14, light -3, cold -14, mana +30, enr +14, fire -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: poison -14, cold -14, gold +38, mana +30, light -3, fire -14, enr +14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, mana regen +30, light -26, cold +5, mana +15, fire -23, str -25",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, cold +5, mana +15, light -26, mana regen +30, fire -23, str -25",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, light +30, cold +30, fhr +20, fire +30, mf -24, enr +10, fcr -30, skills -1",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: cold +30, light +30, fire +30, skills -1, enr +10, poison +30, mf -24, fhr +20, fcr -30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, fcr +10, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, dex -7, mana +3, fcr +10",
     "done": false
    }
   ]
@@ -338,7 +342,7 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +12.7% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +15.9% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -371,6 +375,10 @@
    },
    {
     "t": "Arachnid Mesh (unique, Spiderweb Sash): +2.9% better. +90-120% Enhanced Defense, +20% Faster Cast Rate, +1 All Skills, Slows Target by 10%, +5% Maximum Mana Drops from: only champion and unique packs where she farms now, or act bosses.",
+    "done": false
+   },
+   {
+    "t": "Nagelring (unique, Ring): +1.3% better. Magic Damage Reduced by 3, Attacker Takes Damage of 3, +50-75 Attack Rating, +15-30% Magic Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
