@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:42 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:51 AM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 10:49 AM)",
+  "when": "Her numbers now (Dec 15, 10:52 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -20,7 +20,7 @@
     "done": true
    },
    {
-    "t": "Life 1015, mana 369, about 15 mana back per second",
+    "t": "Life 1026, mana 381, about 16 mana back per second",
     "done": true
    }
   ]
@@ -191,111 +191,30 @@
   ]
  },
  {
-  "when": "Just found: 109 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "10:47 AM  Bone Spike War Javelin (rare): best in the stash for: Javelin Amazon",
-    "done": false
-   },
-   {
-    "t": "10:47 AM  Storm Horn Lion Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:46 AM  Raven Prod Hyperion Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:38 AM  Plague Flange Plate Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:38 AM  Rune Gnarl Battle Staff (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:37 AM  Bitter Saw Hydra Edge (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:32 AM  Viper Flange Loricated Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:32 AM  Soul Veil Grand Crown (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:29 AM  Ghoul Claw Demonhide Gloves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:28 AM  Corpse Gyre Heavenly Stone (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:28 AM  Havoc Fist Feral Claws (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:26 AM  Demon Gnash War Club (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:21 AM  Blood Scythe Naga (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:21 AM  Fiend Bite Hatchet Hands (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:21 AM  Death Song Greater Talons (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:20 AM  Shadow Impaler Throwing Spear (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:10 AM  Eagle Gyre Jewel (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:10 AM  Armageddon Razor Sabre (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:06 AM  Dread Mangler Tyrant Club (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: enr +14, light -3, cold -14, poison -14, gold +38, fire -14, mana +30",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, light -3, fire -14, poison -14, mana +30, enr +14, cold -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: light -26, str -25, cold +5, poison +5, mana regen +30, fire -23, mana +15",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: cold +5, mana regen +30, str -25, light -26, fire -23, poison +5, mana +15",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: enr +10, cold +30, poison +30, skills -1, mf -24, fire +30, fhr +20, light +30, fcr -30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fhr +20, fcr -30, light +30, fire +30, poison +30, enr +10, skills -1, mf -24, cold +30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mf +6, dex -7, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, fcr +10, mana +3",
     "done": false
    }
   ]
@@ -304,7 +223,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +12.4% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +14.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    },
    {
@@ -362,7 +281,7 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +12.8% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +12.6% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -370,7 +289,7 @@
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +7.2% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +7.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -448,7 +367,7 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (219 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (220 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
@@ -484,7 +403,7 @@
     "done": false
    },
    {
-    "t": "Summon Necromancer: weapon Carin Shard Petrified Wand (+3 skills, 110 life, 30% hit recovery, 10% cast); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Summon Necromancer: weapon Carin Shard Petrified Wand (+3 skills, 111 life, 30% hit recovery, 10% cast); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
@@ -537,15 +456,19 @@
     "done": true
    },
    {
-    "t": "To the shared box: Small Charm of Blight - does nothing for her",
+    "t": "To the shared box: Grand Charm of the Icicle - does nothing for her",
     "done": false
    },
    {
-    "t": "To the shared box: Lizard's Large Charm - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Grand Charm of Fire - does nothing for her",
     "done": false
    },
    {
-    "t": "To the shared box: Serrated Grand Charm of Balance - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Small Charm of Frost - does nothing for her",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Lizard's Grand Charm - weakest per bag cell - room for loot matters more",
     "done": false
    },
    {
