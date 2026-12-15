@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:12 PM)",
+  "when": "Her numbers now (Dec 15, 4:13 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 150 sold for 1,647,098 gold (newest first)",
+  "when": "Sold log: 149 sold for 1,628,932 gold (newest first)",
   "items": [
    {
     "t": "3:54 PM  KEPT Viridian Hydraskull of the Mammoth (40+ life) - +40 to Life, Poison Resist +20%",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 131 items since the last full inventory, scored as they came in",
+  "when": "Just found: 135 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:12 PM  Brimstone Bludgeon Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:12 PM  Fiend Stinger Sabre (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:09 PM  Raven Horn Long Bow (rare): kept in the shared box",
     "done": false
@@ -247,7 +255,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
@@ -255,7 +263,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, fcr +10, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, dex -7, fcr +10",
     "done": false
    }
   ]
