@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:02 PM)",
+  "when": "Her numbers now (Dec 15, 2:04 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 73 items since the last full inventory, scored as they came in",
+  "when": "Just found: 77 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:43 PM  Blood Emblem Amulet (rare): kept in the shared box",
@@ -287,11 +287,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: cold -14, light -3, gold +38, poison -14, mana +30, enr +14, fire -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, poison -14, fire -14, mana +30, cold -14, light -3, enr +14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: cold +5, str -25, light -26, poison +5, mana +15, mana regen +30, fire -23",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, fire -23, mana +15, cold +5, light -26, str -25, mana regen +30",
     "done": false
    },
    {
@@ -299,15 +299,15 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: light +30, mf -24, enr +10, fire +30, fhr +20, cold +30, skills -1, fcr -30, poison +30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, fhr +20, mf -24, skills -1, fire +30, cold +30, light +30, enr +10, fcr -30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, mf +6, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, dex -7, fcr +10",
     "done": false
    }
   ]
@@ -586,7 +586,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x10, Chipped Amethyst x3, Chipped Diamond x4, Chipped Ruby x4, Chipped Sapphire x3, Chipped Topaz x6, Diamond x17, Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x10, Chipped Amethyst x3, Chipped Diamond x4, Chipped Ruby x4, Chipped Sapphire x3, Chipped Topaz x6, Diamond x18, Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
