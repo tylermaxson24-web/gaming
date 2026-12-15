@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:03 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:04 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:03 PM)",
+  "when": "Her numbers now (Dec 14, 8:07 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -38,8 +38,16 @@
   ]
  },
  {
-  "when": "Sold log: 247 sold for 1,264,925 gold (newest first)",
+  "when": "Sold log: 248 sold for 1,265,398 gold (newest first)",
   "items": [
+   {
+    "t": "8:06 PM  SOLD Sharp Composite Bow for 473 gold - it had: +15% Enhanced Damage, +16 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "8:06 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Long War Bow of the Leech (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 4% Life stolen per hit",
+    "done": false
+   },
    {
     "t": "7:59 PM  SOLD Meteoric Giant Sword of Flame for 1,663 gold - it had: +125 to Attack Rating, Adds 1-2 fire damage",
     "done": true
@@ -191,20 +199,20 @@
    {
     "t": "2:04 PM  SOLD Sharp Great Maul for 2,149 gold - it had: +15% Enhanced Damage, +12 to Attack Rating, +50% Damage to Undead",
     "done": true
-   },
-   {
-    "t": "2:02 PM  SOLD Crossbow of Fire for 1,336 gold - it had: Adds 3-10 fire damage",
-    "done": true
-   },
-   {
-    "t": "1:50 PM  KEPT Heater of the Sentinel (a stat worth keeping) - Magic Damage Reduced by 2",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 30 items since the last full inventory, scored as they came in",
+  "when": "Just found: 33 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:06 PM  Loath Stinger Repeating Crossbow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:06 PM  Rune Bite Throwing Spear (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:02 PM  Rune Cowl Full Helm (rare): kept in the shared box",
     "done": false
@@ -295,31 +303,31 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mf +23, mana +38, poison +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, skills -2, mf +23, poison +38",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, light +15, poison -14, life +6, fire -14, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, life +6, mf +15, fire -14, poison -14, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, str +1, mf -19, fcr +10, fire +22",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, str +1, mana +24, mf -19, fire +22",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, mf +24, fcr +30, light +10, poison +10, fire +10, cold +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, fcr +30, cold +10, mf +24, fire +10, poison +10, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, light -2, poison -2, fire -2, cold +3",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, str +10, fire -2, poison -2, light -2",
     "done": false
    }
   ]
