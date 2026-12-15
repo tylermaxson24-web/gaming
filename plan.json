@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 11:49 AM)",
+  "when": "Her numbers now (Dec 15, 11:50 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -287,11 +287,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, enr +14, light -3, cold -14, fire -14, mana +30, poison -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, fire -14, poison -14, cold -14, light -3, gold +38, enr +14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, light -26, fire -23, cold +5, str -25, mana +15, poison +5",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: str -25, mana +15, fire -23, poison +5, mana regen +30, cold +5, light -26",
     "done": false
    },
    {
@@ -299,15 +299,15 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: enr +10, mf -24, fire +30, poison +30, fhr +20, skills -1, light +30, cold +30, fcr -30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fire +30, poison +30, skills -1, mf -24, fhr +20, enr +10, cold +30, light +30, fcr -30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, mana +3, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, mf +6, fcr +10",
     "done": false
    }
   ]
