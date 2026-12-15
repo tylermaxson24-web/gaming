@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:12 AM)",
+  "when": "Her numbers now (read by her own check at 7:24 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 113% magic find",
@@ -11,11 +11,11 @@
     "done": true
    },
    {
-    "t": "Life 998, mana 326, about 14 mana back per second",
+    "t": "Life 1043, mana 326, about 14 mana back per second",
     "done": true
    },
    {
-    "t": "Vital signs at 7:12 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:24 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,95 +186,26 @@
   ]
  },
  {
-  "when": "Just found: 86 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "7:21 AM  Doom Barb Balanced Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:20 AM  Doom Bite Kris (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:17 AM  Bone Gutter Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:11 AM  Ghoul Circle Ring (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:09 AM  Blood Hand War Gauntlets (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:04 AM  Loath Cleaver Twin Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:03 AM  Demon Rock Grim Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:00 AM  Dread Scythe Cutlass (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:00 AM  Corpse Casque Full Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:00 AM  Skull Eye Ring (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:55 AM  Fiend Aegis Aegis (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:55 AM  Carrion Song Smoked Sphere (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:55 AM  Soul Crack War Scepter (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:53 AM  Plague Clasp Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:50 AM  Grim Blow Flail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:37 AM  Soul Grip War Gauntlets (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:36 AM  Shadow Barb Fuscina (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:36 AM  Bramble Bar Brandistock (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, mf +15, fire -14, light +15, poison -14, life +6",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mf -19, str +1, fcr +10, mana +24",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "done": false
+   },
+   {
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "done": false
+   },
+   {
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, str +10, fire -2, light -2, poison -2",
     "done": false
    }
   ]
@@ -283,7 +214,11 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +13.0% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +13.8% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "done": false
+   },
+   {
+    "t": "Sanctuary runeword (Ko Ko Mal): +7.7% better. Make it in Blade Barrier @ shared p10 (0,0)",
     "done": false
    }
   ]
@@ -337,23 +272,23 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +15.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +14.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +10.0% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +9.7% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +9.8% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +8.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +8.1% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Bul Katho's Wedding Band (unique, Ring): +8.1% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +7.6% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +7.0% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -361,19 +296,19 @@
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +4.8% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +5.8% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Eye of Etlich (unique, Amulet): +4.6% better. +10-40 Defense vs. Missile, +1-5 Light Radius, +1 All Skills, 3-7% Life Stolen per Hit Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +2.5% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Highlord's Wrath (unique, Amulet): +3.9% better. Lightning Resist +35%, +20% Attack Speed, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +1.6% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +3.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Arachnid Mesh (unique, Spiderweb Sash): +1.3% better. +90-120% Enhanced Defense, +20% Faster Cast Rate, +1 All Skills, Slows Target by 10%, +5% Maximum Mana Drops from: only champion and unique packs where she farms now, or act bosses.",
     "done": false
    }
   ]
@@ -382,11 +317,11 @@
   "when": "Her mercenary (Act 2, Holy Freeze aura + Meditation from Insight)",
   "items": [
    {
-    "t": "He wears Undead Crown Crown, Treachery Linked Mail, Insight Cryptic Axe",
+    "t": "He wears Treachery Linked Mail, Tal Rasha's Horadric Crest Death Mask, Insight Cryptic Axe",
     "done": true
    },
    {
-    "t": "Swap his helm: Undead Crown Crown for Shadow Casque Coronet",
+    "t": "Swap his helm: Tal Rasha's Horadric Crest Death Mask for Shadow Casque Coronet",
     "done": false
    },
    {
@@ -418,11 +353,11 @@
     "done": false
    },
    {
-    "t": "Hunt for him: Crown of Thieves (Grand Crown): +25 Dexterity, 9-12% Life Stolen per Hit, +50 Life, +35 Mana, Fire Resist +33%, +160-200% Enhanced Defense, +8",
+    "t": "Hunt for him: Duriel's Shell (Cuirass): +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Re",
     "done": false
    },
    {
-    "t": "Hunt for him: Sazabi's Mental Sheath (Basinet): +100 Defense, +1 All Skills, Fire Resist +15-20%, Lightning Resist +15-20%",
+    "t": "Hunt for him: Cow King's Hide (Studded Leather): All Resistances +18, +60% Enhanced Defense, +30 Life",
     "done": false
    }
   ]
@@ -431,23 +366,23 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (219 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (219 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); helm Stone Hood Antlers (+2 skills, 37 life, resists up to +27); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Zeal / Smite Paladin: weapon Ethereal Edge Silver-edged Axe (341 avg weapon damage, 165% damage, 25% attack speed); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Zeal / Smite Paladin: weapon Ethereal Edge Silver-edged Axe (341 avg weapon damage, 165% damage, 25% attack speed); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Demon Stinger Short Spear (185% damage, 52 avg weapon damage); helm Tal Rasha's Horadric Crest Death Mask (10% life steal, 60 life, all resists +15); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Javelin Amazon: weapon Demon Stinger Short Spear (185% damage, 52 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
@@ -520,11 +455,15 @@
     "done": true
    },
    {
-    "t": "To the shared box: Small Charm of Inertia - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Large Charm of Craftmanship - does nothing for her",
     "done": false
    },
    {
-    "t": "To the shared box: Azure Large Charm - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Snowy Large Charm of Vita - weakest per bag cell - room for loot matters more",
+    "done": false
+   },
+   {
+    "t": "To the shared box: Small Charm of Vita - weakest per bag cell - room for loot matters more",
     "done": false
    }
   ]
