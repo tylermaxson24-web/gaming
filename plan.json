@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:40 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:46 AM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:45 AM)",
+  "when": "Her numbers now (Dec 15, 4:47 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -195,8 +195,12 @@
   ]
  },
  {
-  "when": "Just found: 18 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:45 AM  Beast Barb Bec-de-Corbin (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:44 AM  Stone Cry Grand Scepter (rare): kept in the shared box",
     "done": false
@@ -214,6 +218,10 @@
     "done": false
    },
    {
+    "t": "4:45 AM  Hwanin's Blessing Belt (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "4:39 AM  Tearhaunch Greaves (unique): kept in the shared box",
     "done": false
    }
@@ -223,31 +231,31 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, life +15, cold +20",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: life +15, cold +20, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, fire -14, mf +15, life +6, cold -1, light +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, poison -14, life +6, light +15, fire -14, cold -1",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, fcr +10, fire +22, mana +24, str +1",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mana +24, mf -19, str +1, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, fire -18, mana +20, cold +10, str -25, light -21",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, light -21, fire -18, cold +10, str -25, mana +20",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mf -16, mana -13, cold -23",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mf -16, cold -23, mana -13",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, skills +1, mf +24, light -5, fcr +30, fire -6, cold +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, fire -6, cold +20, skills +1, mf +24, poison +20, fcr +30",
     "done": false
    }
   ]
@@ -530,7 +538,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x7, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x5, Diamond x14, Emerald x6, Flawed Amethyst x5, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x7, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x5, Diamond x15, Emerald x6, Flawed Amethyst x5, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
