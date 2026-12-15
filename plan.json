@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:25 AM)",
+  "when": "Her numbers now (Dec 15, 4:28 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -30,8 +30,16 @@
   ]
  },
  {
-  "when": "Sold log: 196 sold for 1,155,399 gold (newest first)",
+  "when": "Sold log: 197 sold for 1,166,654 gold (newest first)",
   "items": [
+   {
+    "t": "4:26 AM  SOLD Breast Plate of Equilibrium for 11,255 gold - it had: +17% Faster Hit Recovery",
+    "done": true
+   },
+   {
+    "t": "4:26 AM  KEPT Pure Brandistock of Burning (ethereal) - +123% Damage to Undead, +87 to Attack Rating against Unde",
+    "done": false
+   },
    {
     "t": "4:24 AM  SOLD Short Spear of Quality for 545 gold - it had: +2 to Maximum Damage",
     "done": true
@@ -183,20 +191,16 @@
    {
     "t": "12:53 AM  KEPT Kris of Slaying (ethereal) - +5 to Maximum Damage, Ethereal (Cannot be Repaired)",
     "done": false
-   },
-   {
-    "t": "12:50 AM  SOLD Wailing War Dart of Regeneration for 7,995 gold - it had: Hit Causes Monster to Flee 100",
-    "done": true
-   },
-   {
-    "t": "12:50 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Gothic Sword of the Lamprey (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 8% Life stolen per hit",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 72 items since the last full inventory, scored as they came in",
+  "when": "Just found: 74 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:26 AM  Bone Rend War Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:24 AM  Dread Stinger Pilum (rare): kept in the shared box",
     "done": false
@@ -292,10 +296,6 @@
    {
     "t": "3:41 AM  Pain Pelt Embossed Plate (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:39 AM  Wraith Reaver Axe (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,11 +303,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, poison +38, skills -2, mf +23",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mana +38, mf +23, skills -2",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mana +43, mf -13, dex +11",
     "done": false
    },
    {
@@ -315,11 +315,11 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, cold +20, mf +24, fcr +30, fire -6, skills +1, light -5",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, fcr +30, fire -6, poison +20, light -5, mf +24, skills +1",
     "done": false
    }
   ]
