@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:08 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:16 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,14 +9,14 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:13 PM)",
+  "when": "Her numbers now (Dec 15, 4:17 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 75, lightning 75, poison 17 (75 is the cap)",
+    "t": "Resistances in Hell: fire 84, cold 83, lightning 75, poison 17 (75 is the cap)",
     "done": true
    },
    {
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 149 sold for 1,628,932 gold (newest first)",
+  "when": "Sold log: 148 sold for 1,624,391 gold (newest first)",
   "items": [
    {
     "t": "3:54 PM  KEPT Viridian Hydraskull of the Mammoth (40+ life) - +40 to Life, Poison Resist +20%",
@@ -191,79 +191,22 @@
   ]
  },
  {
-  "when": "Just found: 135 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "4:12 PM  Brimstone Bludgeon Mace (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:12 PM  Fiend Stinger Sabre (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:09 PM  Raven Horn Long Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:07 PM  Gale Scratch Stygian Pike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:04 PM  Beast Ward Overseer Skull (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:04 PM  Beast Hood Hunter's Guise (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:02 PM  Bramble Grip Vampirebone Gloves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:58 PM  Skull Gutter Glaive (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:57 PM  Eagle Needle Stag Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:56 PM  Bone Horn Light Crossbow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:52 PM  Fiend Prod Spiculum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:50 PM  Raven Tread Greaves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:50 PM  Soul Fringe Mesh Belt (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:49 PM  Havoc Skewer Great Sword (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, cold -1, poison -14, life +6, mf +15, light +15",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, dex -7, fcr +10",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "done": false
+   },
+   {
+    "t": "Swap Raven Frost Ring for Dread Touch Ring: fire +22, str +1, mana -16, fcr +10, dex -18",
     "done": false
    }
   ]
@@ -272,7 +215,11 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +14.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +15.2% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "done": false
+   },
+   {
+    "t": "Sanctuary runeword (Ko Ko Mal): +7.1% better. Make it in Blade Barrier @ shared p10 (0,0)",
     "done": false
    }
   ]
@@ -326,7 +273,23 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +17.6% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +18.4% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Harlequin Crest (unique, Shako): +10.5% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Mara's Kaleidoscope (unique, Amulet): +10.2% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +9.0% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "The Stone of Jordan (unique, Ring): +6.1% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -334,19 +297,7 @@
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +4.9% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "The Stone of Jordan (unique, Ring): +4.2% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +4.0% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +3.0% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Bul Katho's Wedding Band (unique, Ring): +5.0% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -491,6 +442,10 @@
    {
     "t": "Keep Small Charm of Vita",
     "done": true
+   },
+   {
+    "t": "To the shared box: Cobalt Small Charm of Anthrax - does nothing for her",
+    "done": false
    },
    {
     "t": "To the shared box: Small Charm of Vita - weakest per bag cell - room for loot matters more",
