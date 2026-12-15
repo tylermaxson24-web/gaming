@@ -1,7 +1,19 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 6:11 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 6:21 AM)",
   "items": [
+   {
+    "t": "fire resistance 74 (needs 75)",
+    "done": false
+   },
+   {
+    "t": "lightning resistance 65 (needs 75)",
+    "done": false
+   },
+   {
+    "t": "broken gear on slot 3",
+    "done": false
+   },
    {
     "t": "skill bonus +4 (was +5)",
     "done": false
@@ -9,18 +21,26 @@
    {
     "t": "magic find 89 (was 105)",
     "done": false
+   },
+   {
+    "t": "88619 gold carried, not banked",
+    "done": false
+   },
+   {
+    "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
+    "done": true
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:16 AM)",
+  "when": "Her numbers now (Dec 15, 6:22 AM)",
   "items": [
    {
-    "t": "+4 to all skills, 50% faster cast, 89% magic find",
+    "t": "+5 to all skills, 80% faster cast, 89% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 90, cold 52, lightning 80, poison -3 (75 is the cap)",
+    "t": "Resistances in Hell: fire 84, cold 72, lightning 75, poison 17 (75 is the cap)",
     "done": true
    },
    {
@@ -195,91 +215,18 @@
   ]
  },
  {
-  "when": "Just found: 38 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "6:15 AM  Imp Slayer Large Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:15 AM  Stone Rend Great Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:07 AM  Raven Visor Great Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:07 AM  Wraith Crack Tyrant Club (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:01 AM  Raven Stake Trident (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:01 AM  Soul Song Double Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:57 AM  Storm Flange Breast Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:49 AM  Storm Flight Crossbow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:48 AM  Bitter Bar Cudgel (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:47 AM  Carrion Pelt Ring Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:46 AM  Gale Hew Ataghan (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:45 AM  Stone Bar Lochaber Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:05 AM  Rockfleece Field Plate (unique): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, life +15, cold +20",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, light +15, poison -14, mf +15, life +6, cold -1",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, str +1, fcr +10, fire +22, mf -19",
-    "done": false
-   },
-   {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: fire -18, light -21, mana +20, str -25, poison +10, cold +10",
-    "done": false
-   },
-   {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
-    "done": false
-   },
-   {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mana -13, mf -16, cold -23",
-    "done": false
-   },
-   {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, light -5, fcr +30, cold +20, fire -6, poison +20, mf +24",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    }
   ]
@@ -288,13 +235,13 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +35.4% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +11.9% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
  },
  {
-  "when": "Runewords she can make today: 34 of 78 in the game",
+  "when": "Runewords she can make today: 24 of 78 in the game",
   "items": [
    {
     "t": "Ancient's Pledge (Ral Ort Tal)",
@@ -321,19 +268,19 @@
     "done": false
    },
    {
-    "t": "Wealth (Lem Ko Tir)",
-    "done": false
-   },
-   {
     "t": "White (Dol Io)",
     "done": false
    },
    {
-    "t": "Delirium (Lem Ist Io)",
+    "t": "Sanctuary (Ko Ko Mal)",
     "done": false
    },
    {
-    "t": "Sanctuary (Ko Ko Mal)",
+    "t": "Spirit (Tal Thul Ort Amn)",
+    "done": false
+   },
+   {
+    "t": "Insight (Ral Tir Tal Sol)",
     "done": false
    }
   ]
@@ -342,43 +289,43 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +35.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +15.2% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +28.6% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +10.0% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +24.2% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +9.8% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Wizardspike (unique, Bone Knife): +23.7% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +8.1% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +23.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +7.6% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "The Stone of Jordan (unique, Ring): +22.0% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +5.9% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Crescent Moon (unique, Amulet): +20.7% better. 11-15% Mana Stolen per Hit, Magic Damage Reduced by 10, +-2 Light Radius, +45 Mana, 3-6% Life Stolen per Hit Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +4.8% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +20.6% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Eye of Etlich (unique, Amulet): +4.6% better. +10-40 Defense vs. Missile, +1-5 Light Radius, +1 All Skills, 3-7% Life Stolen per Hit Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Lenyms Cord (unique, Sash): +18.7% better. +15 Mana, Regenerate Mana 30%, All Resistances +5, +1 Light Radius Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Highlord's Wrath (unique, Amulet): +3.9% better. Lightning Resist +35%, +20% Attack Speed, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Arachnid Mesh (unique, Spiderweb Sash): +18.4% better. +90-120% Enhanced Defense, +20% Faster Cast Rate, +1 All Skills, Slows Target by 10%, +5% Maximum Mana Drops from: only champion and unique packs where she farms now, or act bosses.",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +3.4% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -387,19 +334,15 @@
   "when": "Her mercenary (Act 2, Holy Freeze aura + Meditation from Insight)",
   "items": [
    {
-    "t": "He wears Undead Crown Crown, Rockfleece Field Plate, Insight Cryptic Axe",
+    "t": "He wears Undead Crown Crown, Treachery Linked Mail, Insight Cryptic Axe",
     "done": true
    },
    {
-    "t": "Swap his helm: Undead Crown Crown for Tal Rasha's Horadric Crest Death Mask",
+    "t": "Swap his helm: Undead Crown Crown for Shadow Casque Coronet",
     "done": false
    },
    {
-    "t": "Swap his armor: Rockfleece Field Plate for Skin of the Vipermagi Serpentskin Armor",
-    "done": false
-   },
-   {
-    "t": "Make Treachery (Shael Thul Lem) in a 3-socket body armor: Fade: resistances and damage reduction for him, +45% attack speed (more hits = more life leech) She has the runes.",
+    "t": "Make Treachery (Shael Thul Lem) in a 3-socket body armor: Fade: resistances and damage reduction for him, +45% attack speed (more hits = more life leech) Missing runes: Lem x1.",
     "done": false
    },
    {
@@ -423,15 +366,15 @@
     "done": false
    },
    {
-    "t": "Hunt for him: Goldskin (Full Plate Mail): +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find",
-    "done": false
-   },
-   {
     "t": "Hunt for him: Rockstopper (Sallet): Lightning Resist +20-40%, Damage Reduced by 10%, +30% Faster Hit Recovery, +160-220% Enhanced Defense, Fire Re",
     "done": false
    },
    {
-    "t": "Hunt for him: Duriel's Shell (Cuirass): +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Re",
+    "t": "Hunt for him: Crown of Thieves (Grand Crown): +25 Dexterity, 9-12% Life Stolen per Hit, +50 Life, +35 Mana, Fire Resist +33%, +160-200% Enhanced Defense, +8",
+    "done": false
+   },
+   {
+    "t": "Hunt for him: Sazabi's Mental Sheath (Basinet): +100 Defense, +1 All Skills, Fire Resist +15-20%, Lightning Resist +15-20%",
     "done": false
    }
   ]
@@ -505,15 +448,11 @@
     "done": true
    },
    {
-    "t": "Keep Azure Large Charm",
+    "t": "Keep Tangerine Large Charm",
     "done": true
    },
    {
     "t": "Keep Gheed's Fortune Grand Charm",
-    "done": true
-   },
-   {
-    "t": "Keep Tangerine Large Charm",
     "done": true
    },
    {
@@ -525,23 +464,19 @@
     "done": true
    },
    {
-    "t": "To the shared box: Grand Charm of Frost - does nothing for her",
+    "t": "Keep Small Charm of Vita",
+    "done": true
+   },
+   {
+    "t": "Keep Small Charm of Vita",
+    "done": true
+   },
+   {
+    "t": "To the shared box: Small Charm of Inertia - weakest per bag cell - room for loot matters more",
     "done": false
    },
    {
-    "t": "To the shared box: Grand Charm of the Glacier - does nothing for her",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Red Grand Charm - does nothing for her",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Small Charm of Vita - weakest per bag cell - room for loot matters more",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Small Charm of Vita - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Azure Large Charm - weakest per bag cell - room for loot matters more",
     "done": false
    }
   ]
