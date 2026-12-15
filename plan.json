@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:18 PM)",
+  "when": "Her numbers now (Dec 15, 3:19 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "when": "Just found: 17 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:16 PM  Storm Touch Vampirebone Gloves (rare): kept in the shared box",
@@ -223,15 +223,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, mana +3, fcr +10",
     "done": false
    }
   ]
@@ -494,7 +494,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x10, Chipped Amethyst x3, Chipped Diamond x4, Chipped Ruby x4, Chipped Sapphire x3, Chipped Topaz x6, Diamond x18, Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x11, Chipped Amethyst x3, Chipped Diamond x4, Chipped Ruby x4, Chipped Sapphire x3, Chipped Topaz x6, Diamond x18, Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
