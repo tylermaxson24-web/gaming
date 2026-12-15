@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:28 AM)",
+  "when": "Her numbers now (Dec 15, 3:30 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -36,6 +36,14 @@
  {
   "when": "Sold log: 187 sold for 1,087,922 gold (newest first)",
   "items": [
+   {
+    "t": "3:29 AM  KEPT Slayer's Two-Handed Sword (skill bonus) - +1 to Barbarian Skill Levels",
+    "done": false
+   },
+   {
+    "t": "3:29 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Silver Broad Axe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +80 to Attack Rating, 6% Life stolen per hit",
+    "done": false
+   },
    {
     "t": "2:37 AM  KEPT Veteran's Giant Conch of Nova Shield (skill bonus) - 12% Chance to cast level 4 Nova when struck, +2 to Combat Skills (Barbarian Only), Ethereal (Cannot be Repaired)",
     "done": false
@@ -187,14 +195,15 @@
    {
     "t": "11:10 PM  SOLD Large Shield of the Jackal for 558 gold - it had: +1 to Life",
     "done": true
-   },
+   }
+  ]
+ },
+ {
+  "when": "Just found: 3 items since the last full inventory, scored as they came in",
+  "items": [
    {
-    "t": "11:07 PM  SOLD Arcing Tabar for 8,122 gold - it had: Adds 1-303 lightning damage",
+    "t": "Nothing set, unique or rare among them yet",
     "done": true
-   },
-   {
-    "t": "11:05 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Broad Sword of Quickness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +40% Increased Attack Speed",
-    "done": false
    }
   ]
  },
@@ -202,23 +211,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mf +23, mana +38, skills -2, poison +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, skills -2, mf +23, mana +38",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mf -13, mana +43, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, fire -6, poison +20, mf +24, light -5, skills +1, fcr +30",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, skills +1, cold +20, mf +24, light -5, poison +20, fire -6",
     "done": false
    }
   ]
