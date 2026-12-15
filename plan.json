@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:35 PM)",
+  "when": "Her numbers now (Dec 15, 6:38 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 124 sold for 1,668,528 gold (newest first)",
+  "when": "Sold log: 125 sold for 1,703,528 gold (newest first)",
   "items": [
+   {
+    "t": "6:36 PM  SOLD Armet of Balance for 35,000 gold - it had: +10% Faster Hit Recovery",
+    "done": true
+   },
    {
     "t": "5:48 PM  SOLD Sturdy Monarch for 35,000 gold - it had: +17% Enhanced Defense",
     "done": true
@@ -183,16 +187,20 @@
    {
     "t": "4:29 AM  SOLD Kite Shield of the Jackal for 1,113 gold - it had: +1 to Life",
     "done": true
-   },
-   {
-    "t": "4:28 AM  SOLD Bastard Sword of Frost for 2,652 gold - it had: Adds 1-2 cold damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 20 items since the last full inventory, scored as they came in",
+  "when": "Just found: 28 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:37 PM  Soul Badge Kite Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:36 PM  Wraith Brow Lion Helm (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:34 PM  Demon Hew Kris (rare): kept in the shared box",
     "done": false
@@ -231,7 +239,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
@@ -239,7 +247,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, mana +3, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, fcr +10, mf +6",
     "done": false
    }
   ]
@@ -510,7 +518,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x9, Eld x5, Eth x20, Ith x18, Nef x8, Ort x30, Ral x22, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x9, Eld x5, Eth x21, Ith x18, Nef x8, Ort x30, Ral x22, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
