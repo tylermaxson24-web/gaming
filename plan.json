@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:18 AM)",
+  "when": "Her numbers now (Dec 15, 5:20 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -195,8 +195,12 @@
   ]
  },
  {
-  "when": "Just found: 69 items since the last full inventory, scored as they came in",
+  "when": "Just found: 73 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:19 AM  Rune Strap Plated Belt (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:13 AM  Dire Bar Knout (rare): kept in the shared box",
     "done": false
@@ -276,10 +280,6 @@
    {
     "t": "4:44 AM  Shadow Stinger Hyperion Spear (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "4:39 AM  Spirit Shell Ancient Shield (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -291,27 +291,27 @@
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, life +6, light +15, poison -14, fire -14, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, cold -1, mf +15, light +15, poison -14, fire -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mana +24, fcr +10, mf -19, fire +22",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mana +24, fcr +10, mf -19, str +1",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: mana +20, light -21, poison +10, str -25, fire -18, cold +10",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: mana +20, cold +10, light -21, str -25, poison +10, fire -18",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mf -16, cold -23, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: cold -23, mf -16, mana -13",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, fcr +30, mf +24, light -5, poison +20, fire -6, cold +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, light -5, poison +20, fire -6, fcr +30, skills +1, mf +24",
     "done": false
    }
   ]
