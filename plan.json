@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:48 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 11:56 AM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 11:53 AM)",
+  "when": "Her numbers now (Dec 15, 11:57 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -20,7 +20,7 @@
     "done": true
    },
    {
-    "t": "Life 1026, mana 381, about 16 mana back per second",
+    "t": "Life 1026, mana 368, about 15 mana back per second",
     "done": true
    }
   ]
@@ -191,111 +191,18 @@
   ]
  },
  {
-  "when": "Just found: 114 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "11:52 AM  Death Impaler Poignard (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:52 AM  Doom Razor War Spike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:48 AM  Corpse Fang War Dart (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:47 AM  Shadow Pelt Tigulated Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:43 AM  Storm Hood Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:42 AM  Demon Stinger Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:41 AM  Storm Bite Fuscina (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:40 AM  Armageddon Scratch Long Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:40 AM  Brimstone Sever Giant Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:33 AM  Imp Thirst Silver-edged Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:33 AM  Imp Song Greater Claws (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:33 AM  Dire Horn Fanged Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:31 AM  Viper Quarrel Blade Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:31 AM  Eagle Shell Chain Mail (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:26 AM  Storm Sever Ancient Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:24 AM  Storm Shell Field Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:23 AM  Death Scratch Espandon (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:23 AM  Bone Rock Ancient Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:18 AM  Cruel Hide Breast Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:17 AM  Plague Song Claws (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:17 AM  Imp Scratch Hatchet Hands (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:16 AM  Bitter Rend Giant Axe (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, fire -14, cold -14, poison -14, enr +14, light -3, gold +38",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: light -3, gold +38, enr +14, poison -14, mana +30, fire -14, cold -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, fire -23, mana regen +30, cold +5, poison +5, str -25, light -26",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: light -26, poison +5, mana +15, fire -23, mana regen +30, str -25, cold +5",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
@@ -303,11 +210,11 @@
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: cold +30, fcr -30, light +30, mf -24, fire +30, fhr +20, poison +30, enr +10, skills -1",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: enr +10, poison +30, fcr -30, fire +30, skills -1, mf -24, light +30, fhr +20, cold +30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, fcr +10, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, fcr +10, mf +6",
     "done": false
    }
   ]
@@ -316,7 +223,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +14.5% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +12.4% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    },
    {
@@ -374,7 +281,7 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +12.6% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +12.8% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -394,11 +301,11 @@
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +4.6% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +4.6% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +4.5% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +4.6% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -549,19 +456,15 @@
     "done": true
    },
    {
-    "t": "To the shared box: Grand Charm of the Icicle - does nothing for her",
+    "t": "To the shared box: Burly Grand Charm of Storms - does nothing for her",
     "done": false
    },
    {
-    "t": "To the shared box: Grand Charm of Fire - does nothing for her",
+    "t": "To the shared box: Grand Charm of Pestilence - does nothing for her",
     "done": false
    },
    {
-    "t": "To the shared box: Small Charm of Frost - does nothing for her",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Lizard's Grand Charm - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Grand Charm of Shock - does nothing for her",
     "done": false
    },
    {
