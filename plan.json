@@ -1,19 +1,19 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:37 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 5:11 AM)",
   "items": [
    {
-    "t": "a worn piece is at 4% durability",
+    "t": "skill bonus +4 (was +5)",
     "done": false
    },
    {
-    "t": "mercenary dead, revive 50000 not affordable",
+    "t": "magic find 89 (was 105)",
     "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:12 AM)",
+  "when": "Her numbers now (Dec 15, 5:14 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -30,173 +30,177 @@
   ]
  },
  {
-  "when": "Sold log: 188 sold for 813,729 gold (newest first)",
+  "when": "Sold log: 200 sold for 1,205,235 gold (newest first)",
   "items": [
    {
-    "t": "10:39 AM  SOLD Artisan's Field Plate of the Tiger for 17,824 gold - it had: +26 to Life, Socketed (2)",
+    "t": "4:45 AM  SOLD Viridian Luna for 34,816 gold - it had: Poison Resist +12%",
     "done": true
    },
    {
-    "t": "10:27 AM  SOLD Platinum War Axe for 2,164 gold - it had: +106 to Attack Rating",
+    "t": "4:29 AM  SOLD Kite Shield of the Jackal for 1,113 gold - it had: +1 to Life",
     "done": true
    },
    {
-    "t": "10:24 AM  KEPT Shaman's Barbed Club of Swiftness (skill bonus) - +1 to Druid Skills, +30% Increased Attack Speed, +50% Damage to Undead",
+    "t": "4:28 AM  SOLD Bastard Sword of Frost for 2,652 gold - it had: Adds 1-2 cold damage",
+    "done": true
+   },
+   {
+    "t": "4:26 AM  SOLD Breast Plate of Equilibrium for 11,255 gold - it had: +17% Faster Hit Recovery",
+    "done": true
+   },
+   {
+    "t": "4:26 AM  KEPT Pure Brandistock of Burning (ethereal) - +123% Damage to Undead, +87 to Attack Rating against Unde",
     "done": false
    },
    {
-    "t": "10:18 AM  SOLD Edge Bow of Gore for 368 gold - it had: +8 to Maximum Damage",
+    "t": "4:24 AM  SOLD Short Spear of Quality for 545 gold - it had: +2 to Maximum Damage",
     "done": true
    },
    {
-    "t": "10:16 AM  SOLD Hatchet of Shock for 450 gold - it had: Adds 1-7 lightning damage",
+    "t": "4:23 AM  SOLD Glowing Poleaxe of Gore for 2,466 gold - it had: +10 to Maximum Damage, Adds 1-176 lightning damage",
     "done": true
    },
    {
-    "t": "10:16 AM  SOLD Beryl War Spear for 703 gold - it had: Poison Resist +7%",
-    "done": true
-   },
-   {
-    "t": "10:13 AM  SOLD Platinum Composite Bow for 786 gold - it had: +117 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "10:11 AM  SOLD Pilum of Burning for 406 gold - it had: Adds 6-11 fire damage",
-    "done": true
-   },
-   {
-    "t": "10:08 AM  SOLD Brutal Short Siege Bow for 2,173 gold - it had: +45% Enhanced Damage",
-    "done": true
-   },
-   {
-    "t": "10:06 AM  SOLD Bearded Axe of the Icicle for 4,569 gold - it had: Adds 1-4 cold damage",
-    "done": true
-   },
-   {
-    "t": "10:04 AM  KEPT Hawk Branded Dacian Falx (skill bonus) - +2 to Combat Skills (Paladin Only)",
+    "t": "4:23 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Great Axe of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed",
     "done": false
    },
    {
-    "t": "10:02 AM  SOLD Double Bow of Gore for 1,389 gold - it had: +8 to Maximum Damage",
+    "t": "4:22 AM  SOLD Armet of Charged Bolt for 35,000 gold - it had: 12% Chance to cast level 4 Charged Bolt when struck",
     "done": true
    },
    {
-    "t": "10:01 AM  SOLD Foul Large Siege Bow for 9,308 gold - it had: +12 poison damage over 3 seconds",
+    "t": "4:19 AM  SOLD Breast Plate of the Whale for 13,032 gold - it had: +83 to Life",
     "done": true
    },
    {
-    "t": "9:56 AM  KEPT Crimson Ornate Plate (priced 30,000 or more) - Fire Resist +5%",
+    "t": "4:19 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  War Axe of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed",
     "done": false
    },
    {
-    "t": "9:53 AM  SOLD War Spear of Frost for 1,544 gold - it had: +1 cold damage",
+    "t": "4:18 AM  SOLD Strange Lochaber Axe for 1,660 gold - it had: +179 to Attack Rating",
     "done": true
    },
    {
-    "t": "9:53 AM  SOLD Weird Broad Axe for 1,630 gold - it had: +311 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "9:53 AM  SOLD Bearded Axe of Performance for 1,606 gold - it had: +10 to Minimum Damage",
-    "done": true
-   },
-   {
-    "t": "9:51 AM  SOLD Howling Flail for 1,173 gold - it had: Hit Causes Monster to Flee 50%, +50% Damage to Undead",
-    "done": true
-   },
-   {
-    "t": "9:47 AM  SOLD Iron Cleaver for 975 gold - it had: +29 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "9:45 AM  SOLD Sallet of Light for 10,142 gold - it had: +15 to Attack Rating, +1 to Light Radius",
-    "done": true
-   },
-   {
-    "t": "9:40 AM  SOLD Pure Great Maul for 4,541 gold - it had: +154% Damage to Undead, +88 to Attack Rating against Undead",
-    "done": true
-   },
-   {
-    "t": "9:38 AM  SOLD Splint Mail of the Squid for 18,166 gold - it had: +74 to Life",
-    "done": true
-   },
-   {
-    "t": "9:34 AM  SOLD Ferocious Great Sword of the Giant for 6,589 gold - it had: +138% Enhanced Damage, +14 to Strength",
-    "done": true
-   },
-   {
-    "t": "9:30 AM  SOLD Sturdy Plate Mail for 14,127 gold - it had: +23% Enhanced Defense",
-    "done": true
-   },
-   {
-    "t": "9:08 AM  KEPT Holy Russet Armor of Might (priced 30,000 or more) - +96% Enhanced Defense, +4 to Strength",
+    "t": "4:14 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Short Spear of Alacrity (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +20% Increased Attack Speed",
     "done": false
    },
    {
-    "t": "9:05 AM  SOLD Jagged War Hammer of Slaughter for 1,598 gold - it had: +18% Enhanced Damage, +18 to Maximum Damage, +50% Damage to Undead",
-    "done": true
-   },
-   {
-    "t": "9:05 AM  KEPT Strong Light Plate of Life (ethereal) - +36% Enhanced Defense, Damage Reduced by 5, Ethereal (Cannot be Repaired)",
+    "t": "4:11 AM  KEPT Studded Leather of Swords (ethereal) - Attacker Takes Damage of 19, Ethereal (Cannot be Repaired)",
     "done": false
    },
    {
-    "t": "9:01 AM  SOLD Edge Bow of Craftmanship for 345 gold - it had: +1 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "8:59 AM  SOLD Iron Composite Bow for 502 gold - it had: +37 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "8:59 AM  SOLD Francisca of Frost for 5,494 gold - it had: Adds 1-2 cold damage",
-    "done": true
-   },
-   {
-    "t": "8:55 AM  SOLD Azure Short War Bow of Alacrity for 5,747 gold - it had: +20% Increased Attack Speed, Cold Resist +6%",
-    "done": true
-   },
-   {
-    "t": "8:55 AM  KEPT Grinding Flamberge (ethereal) - +65 to Maximum Damage (Based on Character Level), Ethereal (Cann",
+    "t": "4:07 AM  KEPT Artisan's Kris of Quality (3 or more sockets) - +2 to Maximum Damage, Socketed (3)",
     "done": false
    },
    {
-    "t": "8:47 AM  SOLD Strange Fuscina of Measure for 3,552 gold - it had: +3 to Minimum Damage, +198 to Attack Rating",
+    "t": "4:05 AM  SOLD Blessed Scale Mail for 4,446 gold - it had: +58% Enhanced Defense",
     "done": true
    },
    {
-    "t": "8:46 AM  SOLD Executioner Sword of Firebolts for 7,158 gold - it had: 10% Chance to cast level 4 Fire Bolt on attack",
+    "t": "4:05 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Brutal Morning Star of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +44% Enhanced Damage, 6% Life stolen per hit, +50% Damage to Undead",
+    "done": false
+   },
+   {
+    "t": "4:04 AM  SOLD Kris of Regeneration for 2,067 gold - it had: Replenish Life +5",
     "done": true
    },
    {
-    "t": "8:45 AM  SOLD Great Axe of Strength for 1,071 gold - it had: +1 to Strength",
+    "t": "3:46 AM  KEPT Venomous Cinquedeas of Winter (skill bonus) - +3 to Poison and Bone Skills (Necromancer Only)",
+    "done": false
+   },
+   {
+    "t": "3:41 AM  SOLD Long Bow of Measure for 304 gold - it had: +3 to Minimum Damage",
     "done": true
    },
    {
-    "t": "8:40 AM  SOLD Jagged Poleaxe of the Wraith for 3,269 gold - it had: +10% Enhanced Damage, 6% Mana stolen per hit",
+    "t": "3:41 AM  KEPT Studded Leather of Razors (ethereal) - Attacker Takes Damage of 9, Ethereal (Cannot be Repaired)",
+    "done": false
+   },
+   {
+    "t": "3:34 AM  SOLD Platinum Great Maul of Lightning for 7,957 gold - it had: +111 to Attack Rating, Level 3 Lightning (21/27 Charges), +50% Damage to Un",
     "done": true
    },
    {
-    "t": "8:40 AM  SOLD War Scythe of the Leech for 5,036 gold - it had: 5% Life stolen per hit",
+    "t": "3:29 AM  KEPT Slayer's Two-Handed Sword (skill bonus) - +1 to Barbarian Skill Levels",
+    "done": false
+   },
+   {
+    "t": "3:29 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Silver Broad Axe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +80 to Attack Rating, 6% Life stolen per hit",
+    "done": false
+   },
+   {
+    "t": "2:37 AM  KEPT Veteran's Giant Conch of Nova Shield (skill bonus) - 12% Chance to cast level 4 Nova when struck, +2 to Combat Skills (Barbarian Only), Ethereal (Cannot be Repaired)",
+    "done": false
+   },
+   {
+    "t": "2:15 AM  KEPT Loricated Mail of Health (a stat worth keeping) - Damage Reduced by 1",
+    "done": false
+   },
+   {
+    "t": "2:02 AM  SOLD Archon Plate of Precision for 35,000 gold - it had: +12 to Dexterity",
     "done": true
    },
    {
-    "t": "8:39 AM  SOLD Bronze Throwing Axe for 602 gold - it had: +17 to Attack Rating",
+    "t": "2:02 AM  KEPT Scintillating Monarch (good resists) - All Resistances +14",
+    "done": false
+   },
+   {
+    "t": "1:49 AM  SOLD War Club of Blight for 7,286 gold - it had: +7 poison damage over 3 seconds, +50% Damage to Undead",
     "done": true
    },
    {
-    "t": "8:39 AM  SOLD Siege Crossbow of Venom for 17,077 gold - it had: +21 poison damage over 4 seconds",
+    "t": "1:49 AM  SOLD Brutal Throwing Spear for 1,944 gold - it had: +46% Enhanced Damage",
     "done": true
    },
    {
-    "t": "8:34 AM  SOLD Basinet of Remedy for 17,024 gold - it had: Poison Length Reduced by 25%",
+    "t": "1:46 AM  SOLD Short Siege Bow of Dexterity for 1,872 gold - it had: +1 to Dexterity",
+    "done": true
+   },
+   {
+    "t": "1:42 AM  SOLD Death Mask of Nova Shield for 22,459 gold - it had: 10% Chance to cast level 3 Nova when struck",
+    "done": true
+   },
+   {
+    "t": "1:36 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Snowy Axe of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed, Adds 8-23 cold damage",
+    "done": false
+   },
+   {
+    "t": "1:34 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Sharp Pilum of the Wraith (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +14% Enhanced Damage, +17 to Attack Rating, 6% Mana stolen per hi",
+    "done": false
+   },
+   {
+    "t": "1:31 AM  SOLD Light Plate of Nova Shield for 24,810 gold - it had: 12% Chance to cast level 4 Nova when struck",
+    "done": true
+   },
+   {
+    "t": "1:30 AM  SOLD Hunter's Bow of Regeneration for 610 gold - it had: Replenish Life +3",
+    "done": true
+   },
+   {
+    "t": "1:30 AM  SOLD Deadly Brandistock for 705 gold - it had: +28% Enhanced Damage",
+    "done": true
+   },
+   {
+    "t": "1:28 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Master's Spetum of Butchery (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +102% Enhanced Damage, +34 to Maximum Damage, +225 to At",
+    "done": false
+   },
+   {
+    "t": "1:27 AM  SOLD Jagged Hunter's Bow of the Icicle for 917 gold - it had: +1 to Maximum Damage, Adds 1-4 cold damage",
+    "done": true
+   },
+   {
+    "t": "1:27 AM  SOLD Silver Espandon of the Icicle for 4,587 gold - it had: +71 to Attack Rating, Adds 1-4 cold damage",
     "done": true
    }
   ]
  },
  {
-  "when": "Just found: 61 items since the last full inventory, scored as they came in",
+  "when": "Just found: 63 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:13 AM  Dire Bar Knout (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:10 AM  Wraith Talisman Jewel (rare): kept in the shared box",
     "done": false
@@ -280,14 +284,6 @@
    {
     "t": "4:38 AM  Gale Thirst Kris (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "5:10 AM  Sigon's Sabot Greaves (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:45 AM  Hwanin's Blessing Belt (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -295,31 +291,31 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, skills -2, life +15",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, life +15, cold +20",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, cold -1, fire -14, mf +15, life +6, poison -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, fire -14, life +6, poison -14, mf +15, cold -1",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mf -19, fcr +10, fire +22, mana +24",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, str +1, mana +24, fcr +10, mf -19",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: light -21, cold +10, fire -18, str -25, poison +10, mana +20",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: fire -18, light -21, mana +20, str -25, poison +10, cold +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: cold -23, mf -16, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mf -16, mana -13, cold -23",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, cold +20, mf +24, fcr +30, fire -6, skills +1, poison +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, fire -6, cold +20, light -5, fcr +30, poison +20, mf +24",
     "done": false
    }
   ]
