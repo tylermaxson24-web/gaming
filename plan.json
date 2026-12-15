@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:04 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:07 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,15 +13,11 @@
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
-   },
-   {
-    "t": "belt has 0 healing potions",
-    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:07 PM)",
+  "when": "Her numbers now (Dec 14, 8:08 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -203,7 +199,7 @@
   ]
  },
  {
-  "when": "Just found: 33 items since the last full inventory, scored as they came in",
+  "when": "Just found: 35 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "8:06 PM  Loath Stinger Repeating Crossbow (rare): kept in the shared box",
@@ -303,23 +299,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, skills -2, mf +23, poison +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, poison +38, skills -2, mf +23",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, life +6, mf +15, fire -14, poison -14, light +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, fire -14, poison -14, cold -1, mf +15, life +6",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, str +1, mana +24, mf -19, fire +22",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, fire +22, mf -19, str +1, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, fcr +30, cold +10, mf +24, fire +10, poison +10, light +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, poison +10, skills +1, mf +24, light +10, cold +10, fcr +30",
     "done": false
    },
    {
@@ -327,7 +323,7 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, str +10, fire -2, poison -2, light -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, str +10, fire -2, poison -2, cold +3",
     "done": false
    }
   ]
