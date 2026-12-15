@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 1:26 AM)",
+  "when": "Her numbers now (Dec 15, 1:28 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,20 @@
   ]
  },
  {
-  "when": "Sold log: 179 sold for 990,969 gold (newest first)",
+  "when": "Sold log: 179 sold for 993,236 gold (newest first)",
   "items": [
+   {
+    "t": "1:28 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Master's Spetum of Butchery (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +102% Enhanced Damage, +34 to Maximum Damage, +225 to At",
+    "done": false
+   },
+   {
+    "t": "1:27 AM  SOLD Jagged Hunter's Bow of the Icicle for 917 gold - it had: +1 to Maximum Damage, Adds 1-4 cold damage",
+    "done": true
+   },
+   {
+    "t": "1:27 AM  SOLD Silver Espandon of the Icicle for 4,587 gold - it had: +71 to Attack Rating, Adds 1-4 cold damage",
+    "done": true
+   },
    {
     "t": "1:20 AM  SOLD Jagged Spetum of Venom for 4,043 gold - it had: +15% Enhanced Damage, +21 poison damage over 4 seconds",
     "done": true
@@ -183,23 +195,11 @@
    {
     "t": "9:51 PM  SOLD Warrior's Broad Sword for 913 gold - it had: +33% Enhanced Damage, +45 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "9:45 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Cruel War Javelin of the Bear (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +203% Enhanced Damage, Knockback",
-    "done": false
-   },
-   {
-    "t": "9:32 PM  KEPT Static Short Spear (ethereal) - Adds 1-110 lightning damage, Ethereal (Cannot",
-    "done": false
-   },
-   {
-    "t": "9:30 PM  SOLD Pestilent Morning Star of Regeneration for 13,746 gold - it had: +275 poison damage over 6 seconds, Replenish Life +5, +50% Damage to",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 15 items since the last full inventory, scored as they came in",
+  "when": "Just found: 17 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:20 AM  Glyph Emblem Unraveller Head (rare): kept in the shared box",
@@ -259,35 +259,35 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: life +15, cold +20, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, life +15, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, life +6, cold -1, fire -14, poison -14, light +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, life +6, fire -14, light +15, cold -1, poison -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, mf -19, fcr +10, str +1, fire +22",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, fire +22, str +1, fcr +10, mana +24",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: mana +20, cold +10, str -25, fire -18, poison +10, light -21",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: str -25, cold +10, mana +20, fire -18, light -21, poison +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mana -13, mf -16, cold -23",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mf -16, mana -13, cold -23",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, str +10, fire -2, poison -2, light -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, fire -2, light -2, cold +3, poison -2",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, cold +20, light -5, skills +1, fcr +30, fire -6, poison +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, fire -6, cold +20, skills +1, fcr +30, light -5, poison +20",
     "done": false
    }
   ]
