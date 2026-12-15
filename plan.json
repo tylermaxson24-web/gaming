@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 6:40 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 6:46 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:45 PM)",
+  "when": "Her numbers now (Dec 15, 6:47 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,20 @@
   ]
  },
  {
-  "when": "Just found: 38 items since the last full inventory, scored as they came in",
+  "when": "Just found: 41 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:45 PM  Glyph Bolt Harpoon (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:45 PM  Bramble Visage Bone Helm (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:45 PM  Demon Stinger War Dart (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:44 PM  Loath Mangler War Club (rare): kept in the shared box",
     "done": false
@@ -255,15 +267,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, dex -7, fcr +10, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, fcr +10, dex -7, mana +3",
     "done": false
    }
   ]
