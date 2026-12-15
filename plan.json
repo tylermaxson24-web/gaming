@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:35 AM)",
+  "when": "Her numbers now (Dec 15, 4:39 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -195,34 +195,43 @@
   ]
  },
  {
+  "when": "Just found: 6 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "4:38 AM  Gale Thirst Kris (rare): kept in the shared box",
+    "done": false
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, skills -2, life +15",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, life +15, cold +20",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, poison -14, life +6, light +15, mf +15, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, poison -14, life +6, light +15, fire -14, cold -1",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mf -19, fcr +10, mana +24, fire +22",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, mf -19, mana +24, str +1",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: cold +10, str -25, poison +10, light -21, mana +20, fire -18",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, mana +20, light -21, fire -18, str -25, cold +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: cold -23, mf -16, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mf -16, mana -13, cold -23",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, light -5, mf +24, skills +1, fcr +30, poison +20, fire -6",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, skills +1, fire -6, cold +20, mf +24, poison +20, light -5",
     "done": false
    }
   ]
