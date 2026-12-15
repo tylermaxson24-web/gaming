@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:23 PM)",
+  "when": "Her numbers now (Dec 15, 4:25 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 148 sold for 1,649,249 gold (newest first)",
+  "when": "Sold log: 147 sold for 1,648,274 gold (newest first)",
   "items": [
    {
     "t": "4:18 PM  SOLD Lizard's Hydraskull of the Jackal for 35,000 gold - it had: +4 to Life, +5 to Mana",
@@ -211,19 +211,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, mf +15, cold -1, light +15, poison -14, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, cold -1, mf +15, light +15, life +6, fire -14",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Dread Touch Ring: fcr +10, dex -18, str +1, mana -16, fire +22",
+    "t": "Swap Raven Frost Ring for Dread Touch Ring: str +1, dex -18, mana -16, fire +22, fcr +10",
     "done": false
    }
   ]
