@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:52 PM)",
+  "when": "Her numbers now (Dec 15, 12:54 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 179 sold for 1,545,638 gold (newest first)",
+  "when": "Sold log: 178 sold for 1,544,605 gold (newest first)",
   "items": [
+   {
+    "t": "12:52 PM  KEPT Glorious Blade Barrier of Amicae (a stat worth keeping) - +43% Enhanced Defense, Damage Reduced by 12",
+    "done": false
+   },
    {
     "t": "12:50 PM  SOLD Giant Conch of Nova Shield for 35,000 gold - it had: 12% Chance to cast level 4 Nova when struck",
     "done": true
@@ -183,15 +187,11 @@
    {
     "t": "3:41 AM  SOLD Long Bow of Measure for 304 gold - it had: +3 to Minimum Damage",
     "done": true
-   },
-   {
-    "t": "3:41 AM  KEPT Studded Leather of Razors (ethereal) - Attacker Takes Damage of 9, Ethereal (Cannot be Repaired)",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 122 items since the last full inventory, scored as they came in",
+  "when": "Just found: 127 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:50 PM  Carrion Song Heavenly Stone (rare): kept in the shared box",
@@ -256,10 +256,6 @@
    {
     "t": "12:24 PM  Ghoul Stinger Balanced Knife (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "12:24 PM  Ghoul Cry Yew Wand (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -267,27 +263,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: enr +14, cold -14, light -3, poison -14, mana +30, gold +38, fire -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: enr +14, cold -14, mana +30, fire -14, light -3, gold +38, poison -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, cold +5, light -26, poison +5, mana +15, fire -23, str -25",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: str -25, mana regen +30, cold +5, mana +15, fire -23, light -26, poison +5",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: enr +10, skills -1, fhr +20, fire +30, mf -24, cold +30, fcr -30, light +30, poison +30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: enr +10, fhr +20, fcr -30, cold +30, fire +30, light +30, mf -24, poison +30, skills -1",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, dex -7, fcr +10, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, fcr +10, mana +3",
     "done": false
    }
   ]
@@ -570,7 +566,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x10, Chipped Amethyst x3, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x6, Diamond x16, Emerald x8, Flawed Amethyst x6: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x10, Chipped Amethyst x3, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x6, Diamond x17, Emerald x8, Flawed Amethyst x6: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
