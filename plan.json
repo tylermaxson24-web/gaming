@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:26 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:32 AM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 8:32 AM)",
+  "when": "Her numbers now (Dec 15, 8:33 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 91 items since the last full inventory, scored as they came in",
+  "when": "Just found: 92 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "8:31 AM  Dread Barb Brandistock (rare): kept in the shared box",
@@ -283,15 +283,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, poison -14, mana +30, light -3, fire -14, enr +14, cold -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, poison -14, light -3, enr +14, gold +38, cold -14, fire -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, mana +15, light -26, str -25, mana regen +30, fire -23, cold +5",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: str -25, mana +15, poison +5, light -26, mana regen +30, cold +5, fire -23",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
@@ -299,11 +299,11 @@
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fcr -30, skills -1, fire +30, enr +10, cold +30, poison +30, light +30, mf -24, fhr +20",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, light +30, mf -24, fhr +20, fire +30, skills -1, fcr -30, enr +10, cold +30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, fcr +10, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, dex -7, mf +6",
     "done": false
    }
   ]
