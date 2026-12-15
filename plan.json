@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:11 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:15 AM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -11,13 +11,13 @@
     "done": false
    },
    {
-    "t": "mercenary dead, revive 50000 not affordable",
+    "t": "mercenary dead",
     "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:12 AM)",
+  "when": "Her numbers now (Dec 15, 4:16 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -36,6 +36,10 @@
  {
   "when": "Sold log: 191 sold for 1,102,696 gold (newest first)",
   "items": [
+   {
+    "t": "4:14 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Short Spear of Alacrity (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +20% Increased Attack Speed",
+    "done": false
+   },
    {
     "t": "4:11 AM  KEPT Studded Leather of Swords (ethereal) - Attacker Takes Damage of 19, Ethereal (Cannot be Repaired)",
     "done": false
@@ -191,16 +195,20 @@
    {
     "t": "12:10 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Weird Giant Axe of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed, +419 to Attack Rating",
     "done": false
-   },
-   {
-    "t": "12:08 AM  SOLD Short Battle Bow of Quality for 576 gold - it had: +2 to Maximum Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 57 items since the last full inventory, scored as they came in",
+  "when": "Just found: 61 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:14 AM  Dire Ward Demon Head (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:14 AM  Rune Impaler Cutlass (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:11 AM  Fiend Razor Claws (rare): kept in the shared box",
     "done": false
@@ -292,14 +300,6 @@
    {
     "t": "3:35 AM  Spirit Pelt Cuirass (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "4:04 AM  Hwanin's Splendor Grand Crown (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:39 AM  Sander's Superstition Bone Wand (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,23 +307,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mf +23, mana +38, skills -2, poison +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mf +23, mana +38, poison +38",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -13, dex +11",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, cold +20, poison +20, light -5, skills +1, fire -6, fcr +30",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, light -5, fire -6, skills +1, fcr +30, mf +24, poison +20",
     "done": false
    }
   ]
