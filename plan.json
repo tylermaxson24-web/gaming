@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:59 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:05 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:03 PM)",
+  "when": "Her numbers now (Dec 15, 4:05 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 152 sold for 1,667,814 gold (newest first)",
+  "when": "Sold log: 151 sold for 1,653,687 gold (newest first)",
   "items": [
    {
     "t": "3:54 PM  KEPT Viridian Hydraskull of the Mammoth (40+ life) - +40 to Life, Poison Resist +20%",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 113 items since the last full inventory, scored as they came in",
+  "when": "Just found: 120 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:04 PM  Beast Ward Overseer Skull (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:04 PM  Beast Hood Hunter's Guise (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:02 PM  Bramble Grip Vampirebone Gloves (rare): kept in the shared box",
     "done": false
@@ -228,14 +236,6 @@
    {
     "t": "3:37 PM  Raven Gnash Axe (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:37 PM  Viper Rock Small Shield (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:34 PM  Gale Slayer Broad Axe (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -247,11 +247,11 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, fcr +10, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, mana +3, fcr +10",
     "done": false
    }
   ]
@@ -514,7 +514,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x11, Chipped Amethyst x3, Chipped Diamond x4, Chipped Ruby x4, Chipped Sapphire x3, Chipped Topaz x6, Diamond x20, Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x11, Chipped Amethyst x3, Chipped Diamond x4, Chipped Ruby x4, Chipped Sapphire x3, Chipped Topaz x6, Diamond x21, Emerald x9: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
