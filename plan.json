@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 1:46 AM)",
+  "when": "Her numbers now (Dec 15, 1:47 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 183 sold for 1,041,820 gold (newest first)",
+  "when": "Sold log: 184 sold for 1,043,692 gold (newest first)",
   "items": [
+   {
+    "t": "1:46 AM  SOLD Short Siege Bow of Dexterity for 1,872 gold - it had: +1 to Dexterity",
+    "done": true
+   },
    {
     "t": "1:42 AM  SOLD Death Mask of Nova Shield for 22,459 gold - it had: 10% Chance to cast level 3 Nova when struck",
     "done": true
@@ -191,16 +195,20 @@
    {
     "t": "10:20 PM  KEPT Tangerine Dirk (ethereal) - Lightning Resist +10%, Ethereal (Cannot be Repaired)",
     "done": false
-   },
-   {
-    "t": "10:17 PM  SOLD Fiery Claymore for 1,083 gold - it had: Adds 23-48 fire damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 39 items since the last full inventory, scored as they came in",
+  "when": "Just found: 41 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:46 AM  Bone Harp Composite Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:46 AM  Pain Song Cedar Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:42 AM  Death Bolt Colossus Crossbow (rare): kept in the shared box",
     "done": false
@@ -287,19 +295,19 @@
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, light +15, life +6, mf +15, poison -14, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, mf +15, fire -14, life +6, light +15, poison -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, mf -19, mana +24, fire +22, str +1",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, mf -19, fire +22, mana +24, str +1",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: light -21, cold +10, mana +20, poison +10, str -25, fire -18",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: cold +10, fire -18, light -21, mana +20, poison +10, str -25",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
@@ -307,11 +315,11 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, light -2, poison -2, str +10, fire -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, fire -2, light -2, poison -2, str +10",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, fcr +30, mf +24, skills +1, fire -6, light -5, poison +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, fcr +30, mf +24, fire -6, poison +20, light -5, skills +1",
     "done": false
    }
   ]
