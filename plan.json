@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:32 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:38 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:37 PM)",
+  "when": "Her numbers now (Dec 15, 4:38 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 143 sold for 1,642,321 gold (newest first)",
+  "when": "Sold log: 141 sold for 1,631,624 gold (newest first)",
   "items": [
    {
     "t": "4:36 PM  KEPT Dusk Shroud of Protection (a stat worth keeping) - Damage Reduced by 2",
@@ -191,8 +191,20 @@
   ]
  },
  {
-  "when": "Just found: 40 items since the last full inventory, scored as they came in",
+  "when": "Just found: 44 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:37 PM  Eagle Horn Stag Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:37 PM  Storm Needle Balrog Spear (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:36 PM  Brimstone Fang Halberd (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:34 PM  Eagle Quill Hunter's Bow (rare): kept in the shared box",
     "done": false
@@ -243,19 +255,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, light +15, mf +15, cold -1, poison -14, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, mf +15, light +15, life +6, fire -14, cold -1",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Dread Touch Ring: mana -16, dex -18, fcr +10, str +1, fire +22",
+    "t": "Swap Raven Frost Ring for Dread Touch Ring: str +1, dex -18, mana -16, fire +22, fcr +10",
     "done": false
    }
   ]
