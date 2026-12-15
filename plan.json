@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:37 PM)",
+  "when": "Her numbers now (Dec 15, 5:39 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 24 items since the last full inventory, scored as they came in",
+  "when": "Just found: 27 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:38 PM  Skull Bludgeon Battle Staff (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:38 PM  Storm Circlet Giant Conch (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:32 PM  Skull Thirst Battle Axe (rare): kept in the shared box",
     "done": false
@@ -239,15 +247,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mf +6, mana +3, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, fcr +10, mana +3",
     "done": false
    }
   ]
