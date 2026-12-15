@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:30 AM)",
+  "when": "Her numbers now (Dec 15, 5:32 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -195,8 +195,12 @@
   ]
  },
  {
-  "when": "Just found: 85 items since the last full inventory, scored as they came in",
+  "when": "Just found: 87 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:31 AM  Plague Touch Ring (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:25 AM  Dire Quill Spider Bow (rare): kept in the shared box",
     "done": false
@@ -268,10 +272,6 @@
    {
     "t": "4:48 AM  Imp Prod Bill (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "4:48 AM  Viper Branch Shadow Bow (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -279,23 +279,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, cold +20, life +15",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, skills -2, life +15",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, cold -1, light +15, fire -14, life +6, mf +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, poison -14, fire -14, life +6, mf +15, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fcr +10, fire +22, mana +24, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, fire +22, mf -19, fcr +10, str +1",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, cold +10, light -21, str -25, fire -18, mana +20",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: cold +10, poison +10, mana +20, fire -18, light -21, str -25",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
@@ -303,7 +303,7 @@
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, poison +20, cold +20, light -5, fcr +30, fire -6, mf +24",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, cold +20, poison +20, skills +1, fire -6, mf +24, fcr +30",
     "done": false
    }
   ]
