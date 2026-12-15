@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 2:00 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 2:07 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:04 PM)",
+  "when": "Her numbers now (Dec 15, 2:07 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -20,7 +20,7 @@
     "done": true
    },
    {
-    "t": "Life 1058, mana 368, about 15 mana back per second",
+    "t": "Life 1051, mana 368, about 15 mana back per second",
     "done": true
    }
   ]
@@ -191,123 +191,30 @@
   ]
  },
  {
-  "when": "Just found: 77 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "1:43 PM  Blood Emblem Amulet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:43 PM  Glyph Splitter Cleaver (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:43 PM  Viper Casque Hawk Helm (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:37 PM  Bone Barb Ancient Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:37 PM  Ghoul Flight Blade Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:37 PM  Death Wing Unraveller Head (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:36 PM  Beast Shroud Field Plate (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:31 PM  Grim Bite Pilum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:30 PM  Demon Skewer Tusk Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:25 PM  Wraith Stinger Long Sword (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:25 PM  Storm Coat Sacred Armor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:18 PM  Hailstone Goad Lance (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:18 PM  Brimstone Brogues Greaves (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:15 PM  Storm Spire War Staff (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:14 PM  Skull Spur Chain Boots (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:13 PM  Grim Splitter Broad Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:12 PM  Eagle Circlet Coronet (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:12 PM  Beast Hew Battle Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:11 PM  Brimstone Mask Antlers (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:11 PM  Grim Rend Double Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:10 PM  Dread Razor Balanced Knife (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:10 PM  Death Gyre Jared's Stone (rare): kept in the shared box",
-    "done": false
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, poison -14, fire -14, mana +30, cold -14, light -3, enr +14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: light -3, fire -14, gold +38, cold -14, enr +14, poison -14, mana +30",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, fire -23, mana +15, cold +5, light -26, str -25, mana regen +30",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: light -26, fire -23, cold +5, mana regen +30, poison +5, mana +15, str -25",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, fhr +20, mf -24, skills -1, fire +30, cold +30, light +30, enr +10, fcr -30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: skills -1, mf -24, cold +30, fhr +20, enr +10, fcr -30, light +30, fire +30, poison +30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, dex -7, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, mana +3, fcr +10",
     "done": false
    }
   ]
@@ -549,11 +456,7 @@
     "done": true
    },
    {
-    "t": "To the shared box: Burly Small Charm - does nothing for her",
-    "done": false
-   },
-   {
-    "t": "To the shared box: Large Charm of Vita - weakest per bag cell - room for loot matters more",
+    "t": "To the shared box: Large Charm of Sustenance - weakest per bag cell - room for loot matters more",
     "done": false
    },
    {
