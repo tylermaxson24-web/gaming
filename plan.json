@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:40 PM)",
+  "when": "Her numbers now (Dec 15, 2:43 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,24 @@
   ]
  },
  {
-  "when": "Just found: 62 items since the last full inventory, scored as they came in",
+  "when": "Just found: 71 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "2:42 PM  Viper Hide Great Hauberk (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:42 PM  Cruel Pelt Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:41 PM  Doom Trample Chain Boots (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:41 PM  Soul Saw Claymore (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "2:34 PM  Glyph Bite Balanced Axe (rare): kept in the shared box",
     "done": false
@@ -260,26 +276,6 @@
    {
     "t": "2:11 PM  Imp Barb Claymore (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "2:10 PM  Grim Song Blade Talons (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:39 PM  Cleglaw's Tooth Long Sword (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:21 PM  Civerb's Ward Large Shield (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:34 PM  The Chieftain Battle Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:34 PM  Atma's Scarab Amulet (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -287,27 +283,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, fire -14, poison -14, gold +38, light -3, cold -14, enr +14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: fire -14, poison -14, mana +30, gold +38, cold -14, light -3, enr +14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, str -25, fire -23, poison +5, mana regen +30, light -26, cold +5",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: fire -23, poison +5, mana +15, mana regen +30, str -25, cold +5, light -26",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fcr -30, fire +30, mf -24, light +30, fhr +20, enr +10, poison +30, skills -1, cold +30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, fhr +20, skills -1, light +30, fire +30, mf -24, fcr -30, cold +30, enr +10",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, dex -7, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, mana +3, fcr +10, dex -7",
     "done": false
    }
   ]
@@ -326,7 +322,7 @@
   ]
  },
  {
-  "when": "Runewords she can make today: 29 of 78 in the game",
+  "when": "Runewords she can make today: 30 of 78 in the game",
   "items": [
    {
     "t": "Ancient's Pledge (Ral Ort Tal)",
