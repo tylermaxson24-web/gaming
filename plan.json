@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:34 PM)",
+  "when": "Her numbers now (Dec 15, 3:36 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 47 items since the last full inventory, scored as they came in",
+  "when": "Just found: 49 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:34 PM  Gale Slayer Broad Axe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:30 PM  Demon Bar Yari (rare): kept in the shared box",
     "done": false
@@ -259,11 +263,11 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, fcr +10, mana +3, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
     "done": false
    }
   ]
