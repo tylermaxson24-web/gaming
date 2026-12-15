@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:30 AM)",
+  "when": "Her numbers now (Dec 15, 4:31 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -195,8 +195,20 @@
   ]
  },
  {
-  "when": "Just found: 77 items since the last full inventory, scored as they came in",
+  "when": "Just found: 84 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:30 AM  Plague Shank Greaves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:30 AM  Beast Knuckle Chain Gloves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:29 AM  Bramble Stinger Heavy Crossbow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:29 AM  Glyph Hood Hunter's Guise (rare): kept in the shared box",
     "done": false
@@ -284,18 +296,6 @@
    {
     "t": "3:46 AM  Rune Bar Harpoon (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:46 AM  Wraith Spike Gladius (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:44 AM  Rune Coat Sharktooth Armor (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:44 AM  Stone Slayer Hurlbat (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,15 +303,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, poison +38, skills -2, mf +23",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, skills -2, mf +23, poison +38",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, dex +11, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
@@ -319,7 +319,7 @@
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire -6, light -5, skills +1, cold +20, poison +20, fcr +30, mf +24",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, mf +24, light -5, fire -6, cold +20, fcr +30, poison +20",
     "done": false
    }
   ]
@@ -610,7 +610,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x7, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x5, Diamond x13, Emerald x6, Flawed Amethyst x4, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x7, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x5, Diamond x13, Emerald x6, Flawed Amethyst x5, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
