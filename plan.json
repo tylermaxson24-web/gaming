@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 7:41 AM)",
+  "when": "Her numbers now (Dec 15, 7:44 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 21 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:43 AM  Soul Cleaver Giant Sword (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:37 AM  Soul Sever Broad Axe (rare): kept in the shared box",
     "done": false
@@ -211,15 +215,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: light -3, mana +30, enr +14, gold +38, fire -14, poison -14, cold -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: fire -14, poison -14, gold +38, mana +30, light -3, enr +14, cold -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: light -26, mana +15, fire -23, poison +5, mana regen +30, cold +5, str -25",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: fire -23, poison +5, str -25, mana +15, mana regen +30, light -26, cold +5",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
@@ -227,11 +231,11 @@
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, cold +30, fhr +20, light +30, enr +10, fire +30, mf -24, fcr -30, skills -1",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fire +30, skills -1, poison +30, fcr -30, light +30, enr +10, fhr +20, cold +30, mf -24",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, mf +6, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, fcr +10, mf +6",
     "done": false
    }
   ]
