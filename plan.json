@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:03 AM)",
+  "when": "Her numbers now (Dec 15, 2:05 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,7 +199,7 @@
   ]
  },
  {
-  "when": "Just found: 65 items since the last full inventory, scored as they came in",
+  "when": "Just found: 69 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:54 AM  Brimstone Thirst Crystal Sword (rare): kept in the shared box",
@@ -284,18 +284,6 @@
    {
     "t": "1:50 AM  Sander's Riprap Heavy Boots (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "1:34 AM  Milabrega's Orb Kite Shield (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:34 AM  Tal Rasha's Lidless Eye Swirling Crystal (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:13 AM  Berserker's Hatchet Double Axe (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,23 +291,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, cold +20, life +15",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, life +15, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, cold -1, light +15, fire -14, mf +15, life +6",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, poison -14, mf +15, life +6, light +15, fire -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fcr +10, mana +24, fire +22, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mf -19, str +1, fcr +10, mana +24",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, cold +10, light -21, fire -18, str -25, mana +20",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: cold +10, poison +10, str -25, mana +20, light -21, fire -18",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
@@ -327,11 +315,11 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, cold +3, light -2, fire -2, str +10",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, poison -2, str +10, light -2, fire -2",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, cold +20, light -5, fcr +30, skills +1, fire -6, mf +24",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, light -5, fire -6, cold +20, poison +20, mf +24, fcr +30",
     "done": false
    }
   ]
