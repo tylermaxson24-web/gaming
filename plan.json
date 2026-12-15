@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:31 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:34 AM)",
   "items": [
    {
     "t": "a worn piece is at 8% durability",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:34 AM)",
+  "when": "Her numbers now (Dec 15, 12:37 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -38,8 +38,12 @@
   ]
  },
  {
-  "when": "Sold log: 192 sold for 1,051,828 gold (newest first)",
+  "when": "Sold log: 189 sold for 1,043,649 gold (newest first)",
   "items": [
+   {
+    "t": "12:36 AM  KEPT Maiden's Long Bow of Venom (skill bonus) - +1 to Amazon Skill Levels, +21 poison damage over 4 seconds",
+    "done": false
+   },
    {
     "t": "12:33 AM  SOLD Great Helm of the Tiger for 4,171 gold - it had: +24 to Life",
     "done": true
@@ -195,16 +199,16 @@
    {
     "t": "8:29 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Fiery Short Spear of the Bat (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - Adds 17-38 fire damage, 5% Mana stol",
     "done": false
-   },
-   {
-    "t": "8:29 PM  KEPT Heater of Warding (a stat worth keeping) - Magic Damage Reduced by 1",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 37 items since the last full inventory, scored as they came in",
+  "when": "Just found: 40 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:36 AM  Bone Badge Mummified Trophy (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:33 AM  Spirit Knuckle Light Gauntlets (rare): kept in the shared box",
     "done": false
@@ -268,6 +272,14 @@
    {
     "t": "11:57 PM  Isenhart's Lightbrand Broad Sword (set): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "12:36 AM  Hawkmail Scale Mail (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "12:36 AM  Hellcast Heavy Crossbow (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -279,27 +291,27 @@
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, poison -14, life +6, mf +15, fire -14, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, life +6, light +15, fire -14, poison -14, mf +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, mf -19, fire +22, mana +24, str +1",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, fcr +10, mf -19, str +1, fire +22",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, skills +1, mf +24, fire +10, light +10, poison +10, cold +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, poison +10, fcr +30, mf +24, cold +10, fire +10, skills +1",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, poison -2, str +10, fire -2, cold +3",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, str +10, light -2, fire -2, poison -2",
     "done": false
    }
   ]
