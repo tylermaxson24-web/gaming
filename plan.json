@@ -1,6 +1,6 @@
 [
  {
-  "when": "Her numbers now (read by her own check at 7:09 AM)",
+  "when": "Her numbers now (read by her own check at 7:12 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 113% magic find",
@@ -15,7 +15,7 @@
     "done": true
    },
    {
-    "t": "Vital signs at 7:09 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
+    "t": "Vital signs at 7:12 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "when": "Just found: 74 items since the last full inventory, scored as they came in",
+  "when": "Just found: 78 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:11 AM  Ghoul Circle Ring (rare): kept in the shared box",
@@ -251,14 +251,6 @@
    {
     "t": "6:29 AM  Eagle Bite Spiculum (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:29 AM  Brimstone Breaker War Hammer (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:29 AM  Imp Scratch War Sword (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -266,11 +258,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, dex +11, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
