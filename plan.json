@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:53 PM)",
+  "when": "Her numbers now (Dec 15, 5:55 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 135 sold for 1,738,636 gold (newest first)",
+  "when": "Sold log: 133 sold for 1,729,385 gold (newest first)",
   "items": [
    {
     "t": "5:48 PM  SOLD Sturdy Monarch for 35,000 gold - it had: +17% Enhanced Defense",
@@ -191,8 +191,24 @@
   ]
  },
  {
-  "when": "Just found: 56 items since the last full inventory, scored as they came in",
+  "when": "Just found: 64 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:54 PM  Soul Shell Grim Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:53 PM  Blood Impaler War Javelin (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:53 PM  Wraith Scourge Colossus Voulge (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:53 PM  Brimstone Stinger Crystal Sword (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:50 PM  Death Claw Battle Cestus (rare): kept in the shared box",
     "done": false
@@ -268,14 +284,6 @@
    {
     "t": "5:43 PM  Cathan's Visage Mask (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "5:48 PM  Crainte Vomir Espandon (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:43 PM  Duskdeep Full Helm (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -283,15 +291,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, fcr +10, mana +3, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, mf +6, fcr +10",
     "done": false
    }
   ]
