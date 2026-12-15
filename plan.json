@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:59 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:05 AM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:59 AM)",
+  "when": "Her numbers now (Dec 15, 4:06 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,20 @@
   ]
  },
  {
-  "when": "Sold log: 189 sold for 1,096,183 gold (newest first)",
+  "when": "Sold log: 191 sold for 1,102,696 gold (newest first)",
   "items": [
+   {
+    "t": "4:05 AM  SOLD Blessed Scale Mail for 4,446 gold - it had: +58% Enhanced Defense",
+    "done": true
+   },
+   {
+    "t": "4:05 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Brutal Morning Star of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +44% Enhanced Damage, 6% Life stolen per hit, +50% Damage to Undead",
+    "done": false
+   },
+   {
+    "t": "4:04 AM  SOLD Kris of Regeneration for 2,067 gold - it had: Replenish Life +5",
+    "done": true
+   },
    {
     "t": "3:46 AM  KEPT Venomous Cinquedeas of Winter (skill bonus) - +3 to Poison and Bone Skills (Necromancer Only)",
     "done": false
@@ -183,23 +195,11 @@
    {
     "t": "11:59 PM  SOLD Sharp Sabre of Butchery for 438 gold - it had: +20% Enhanced Damage, +30 to Maximum Damage, +17 to Attack Ra",
     "done": true
-   },
-   {
-    "t": "11:57 PM  SOLD Kris of Worth for 689 gold - it had: +1 to Minimum Damage",
-    "done": true
-   },
-   {
-    "t": "11:32 PM  SOLD Silver Battle Sword for 2,806 gold - it had: +67 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "11:32 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Scythe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 6% Life stolen per hit",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 42 items since the last full inventory, scored as they came in",
+  "when": "Just found: 48 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:58 AM  Armageddon Cowl Avenger Guard (rare): kept in the shared box",
@@ -270,11 +270,23 @@
     "done": false
    },
    {
+    "t": "4:04 AM  Hwanin's Splendor Grand Crown (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "3:39 AM  Sander's Superstition Bone Wand (set): kept in the shared box",
     "done": false
    },
    {
     "t": "3:35 AM  Isenhart's Case Breast Plate (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:05 AM  Bladebone Double Axe (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:04 AM  Wizendraw Long Battle Bow (unique): kept in the shared box",
     "done": false
    },
    {
@@ -288,10 +300,6 @@
    {
     "t": "3:35 AM  The Impaler War Spear (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:34 AM  Que-Hegan's Wisdom Mage Plate (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,11 +311,11 @@
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, mf -13, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
@@ -315,7 +323,7 @@
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, poison +20, skills +1, mf +24, fire -6, fcr +30, light -5",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, mf +24, skills +1, fire -6, poison +20, cold +20, fcr +30",
     "done": false
    }
   ]
