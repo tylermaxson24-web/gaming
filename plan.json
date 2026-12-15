@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:18 PM)",
+  "when": "Her numbers now (Dec 15, 12:19 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 42 items since the last full inventory, scored as they came in",
+  "when": "Just found: 50 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:19 PM  Bitter Thirst Falchion (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:15 PM  Armageddon Guard Aerin Shield (rare): kept in the shared box",
     "done": false
@@ -279,27 +283,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: enr +14, gold +38, cold -14, mana +30, fire -14, light -3, poison -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, cold -14, fire -14, poison -14, gold +38, light -3, enr +14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, cold +5, mana +15, str -25, fire -23, light -26, poison +5",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, cold +5, str -25, fire -23, poison +5, mana regen +30, light -26",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: mf -24, enr +10, skills -1, cold +30, fcr -30, fhr +20, fire +30, light +30, poison +30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: cold +30, skills -1, fire +30, poison +30, fcr -30, light +30, enr +10, mf -24, fhr +20",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, fcr +10, dex -7, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, fcr +10, dex -7",
     "done": false
    }
   ]
