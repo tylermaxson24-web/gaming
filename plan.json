@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:26 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:28 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:27 PM)",
+  "when": "Her numbers now (Dec 14, 8:28 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,8 +199,20 @@
   ]
  },
  {
-  "when": "Just found: 55 items since the last full inventory, scored as they came in",
+  "when": "Just found: 59 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:27 PM  Grim Prod Trident (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:27 PM  Doom Mar Tulwar (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:27 PM  Beast Mar Kris (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:23 PM  Grim Shroud Serpentskin Armor (rare): kept in the shared box",
     "done": false
@@ -288,18 +300,6 @@
    {
     "t": "7:46 PM  Skull Wrack Spiculum (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "7:39 PM  Brimstone Gyre Sparkling Ball (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:37 PM  Hailstone Edge Tulwar (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:34 PM  Carrion Bar Bill (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -311,27 +311,27 @@
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, fire -14, mf +15, cold -1, poison -14, life +6",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, fire -14, cold -1, mf +15, life +6, poison -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, mf -19, str +1, fire +22, fcr +10",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, fcr +10, str +1, mana +24, mf -19",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, mf +24, cold +10, light +10, fire +10, poison +10, fcr +30",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, cold +10, fcr +30, skills +1, light +10, mf +24, poison +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, fire -2, cold +3, str +10, poison -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, light -2, fire -2, cold +3, poison -2",
     "done": false
    }
   ]
