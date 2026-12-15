@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:48 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:51 AM)",
   "items": [
    {
     "t": "a worn piece is at 4% durability",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:49 AM)",
+  "when": "Her numbers now (Dec 15, 12:51 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -38,8 +38,16 @@
   ]
  },
  {
-  "when": "Sold log: 183 sold for 1,000,796 gold (newest first)",
+  "when": "Sold log: 184 sold for 1,008,791 gold (newest first)",
   "items": [
+   {
+    "t": "12:50 AM  SOLD Wailing War Dart of Regeneration for 7,995 gold - it had: Hit Causes Monster to Flee 100",
+    "done": true
+   },
+   {
+    "t": "12:50 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Gothic Sword of the Lamprey (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 8% Life stolen per hit",
+    "done": false
+   },
    {
     "t": "12:45 AM  SOLD Great Pilum of Maiming for 3,106 gold - it had: +4 to Maximum Damage",
     "done": true
@@ -191,14 +199,23 @@
    {
     "t": "9:15 PM  SOLD Grim Scythe of Frost for 10,933 gold - it had: +1 cold damage",
     "done": true
-   },
+   }
+  ]
+ },
+ {
+  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "items": [
    {
-    "t": "9:10 PM  KEPT Hawk Branded Hyperion of Equilibrium (skill bonus) - +2 to Combat Skills (Paladin Only), +17% Faster Hit Recovery, Ethereal (Cannot be Repaired)",
+    "t": "12:50 AM  Soul Lance Partizan (rare): kept in the shared box",
     "done": false
    },
    {
-    "t": "8:41 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Cruel Lochaber Axe (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +203% Enhanced Damage",
+    "t": "12:50 AM  Stone Barb Glaive (rare): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "12:50 AM  Tal Rasha's Adjudication Amulet (set): an upgrade for her - in her best outfit",
+    "done": true
    }
   ]
  },
@@ -206,31 +223,36 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mana +38, mf +23, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Tal Rasha's Adjudication Amulet: light +33, life +50, mana +42",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, fire -14, cold -1, poison -14, mf +15, life +6",
+    "t": "Swap Scintillating Ring for Raven Turn Ring: light -14, cold -14, poison -14, fire -14, mf +6, mana +43, dex +11, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mf -19, mana +24, fcr +10, str +1",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, light -26, str -25, cold +5, poison +5, mana regen +30, fire -23",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, poison +10, mf +24, skills +1, light +10, cold +10, fcr +30",
+    "t": "Swap Darkglow Ring Mail for Smoke Field Plate: enr +10, light +40, fhr +20, poison +40, cold +40, fire +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
-   },
+   }
+  ]
+ },
+ {
+  "when": "Worth making (permanent, waits for the owner)",
+  "items": [
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, fire -2, cold +3, poison -2, str +10",
+    "t": "Sanctuary runeword (Ko Ko Mal): +52.3% better. Make it in Blade Barrier @ shared p10 (0,0)",
     "done": false
    }
   ]
@@ -284,7 +306,11 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +56.9% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +57.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Wizardspike (unique, Bone Knife): +54.7% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -292,15 +318,11 @@
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +52.7% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
     "t": "Harlequin Crest (unique, Shako): +50.6% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Wizardspike (unique, Bone Knife): +48.5% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +49.8% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -308,7 +330,7 @@
     "done": false
    },
    {
-    "t": "Tal Rasha's Adjudication (set piece, Amulet): +45.4% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Duriel's Shell (unique, Cuirass): +44.7% better. +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Resist +50%, Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -320,7 +342,7 @@
     "done": false
    },
    {
-    "t": "Wartraveler (unique, Battle Boots): +41.5% better. +10 Vitality, +10 Strength, +30-50% Magic Find, +25% Faster Run/Walk, +150-190% Enhanced Defense, Attacker Takes Damage  Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Wartraveler (unique, Battle Boots): +41.9% better. +10 Vitality, +10 Strength, +30-50% Magic Find, +25% Faster Run/Walk, +150-190% Enhanced Defense, Attacker Takes Damage  Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -402,15 +424,15 @@
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Cold Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast)",
+    "t": "Blizzard Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Cold Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Tal Rasha's Adjudication Amulet (+2 skills, 50 life, resists up to +33); helm Gale Horn Coronet (+2 skills, 20% cast)",
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Fire Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Fire Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Fire Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Tal Rasha's Adjudication Amulet (+2 skills, 50 life, resists up to +33); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Lightning Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Lightning Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Lightning Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Tal Rasha's Adjudication Amulet (+2 skills, 50 life, resists up to +33); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
