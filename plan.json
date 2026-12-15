@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 5:43 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 5:49 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:47 PM)",
+  "when": "Her numbers now (Dec 15, 5:49 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 135 sold for 1,704,359 gold (newest first)",
+  "when": "Sold log: 136 sold for 1,739,359 gold (newest first)",
   "items": [
+   {
+    "t": "5:48 PM  SOLD Sturdy Monarch for 35,000 gold - it had: +17% Enhanced Defense",
+    "done": true
+   },
    {
     "t": "5:46 PM  KEPT Blade Barrier of Negation (a stat worth keeping) - Magic Damage Reduced by 6",
     "done": false
@@ -183,16 +187,20 @@
    {
     "t": "4:28 AM  SOLD Bastard Sword of Frost for 2,652 gold - it had: Adds 1-2 cold damage",
     "done": true
-   },
-   {
-    "t": "4:26 AM  SOLD Breast Plate of Equilibrium for 11,255 gold - it had: +17% Faster Hit Recovery",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 46 items since the last full inventory, scored as they came in",
+  "when": "Just found: 50 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:48 PM  Shadow Spike Dimensional Blade (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:47 PM  Eagle Visage Hunter's Guise (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:43 PM  Havoc Impaler Harpoon (rare): kept in the shared box",
     "done": false
@@ -258,6 +266,10 @@
     "done": false
    },
    {
+    "t": "5:48 PM  Crainte Vomir Espandon (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "5:43 PM  Duskdeep Full Helm (unique): kept in the shared box",
     "done": false
    }
@@ -267,15 +279,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mana +3, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, fcr +10, mf +6",
     "done": false
    }
   ]
