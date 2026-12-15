@@ -1,9 +1,17 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:51 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:56 AM)",
   "items": [
    {
-    "t": "a worn piece is at 4% durability",
+    "t": "fire resistance 74 (needs 75)",
+    "done": false
+   },
+   {
+    "t": "lightning resistance 65 (needs 75)",
+    "done": false
+   },
+   {
+    "t": "broken gear on slot 3",
     "done": false
    },
    {
@@ -17,11 +25,15 @@
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
+   },
+   {
+    "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
+    "done": true
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:54 AM)",
+  "when": "Her numbers now (Dec 15, 12:58 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -227,27 +239,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Tal Rasha's Adjudication Amulet: mana +42, light +33, life +50",
+    "t": "Swap Seraph's Hymn Amulet for Tal Rasha's Adjudication Amulet: mana +42, life +50, light +33",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Raven Turn Ring: poison -14, cold -14, mf +6, mana +43, fcr +10, fire -14, light -14, dex +11",
+    "t": "Swap Scintillating Ring for Raven Turn Ring: poison -14, mf +6, fcr +10, dex +11, mana +43, light -14, fire -14, cold -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, str -25, poison +5, mana +15, fire -23, light -26, cold +5",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, mana regen +30, light -26, fire -23, str -25, cold +5, mana +15",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Smoke Field Plate: fhr +20, poison +40, enr +10, cold +40, fire +40, light +40",
+    "t": "Swap Darkglow Ring Mail for Smoke Field Plate: poison +40, enr +10, light +40, fire +40, fhr +20, cold +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
