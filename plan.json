@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:28 PM)",
+  "when": "Her numbers now (Dec 14, 8:30 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -36,6 +36,14 @@
  {
   "when": "Sold log: 249 sold for 1,267,103 gold (newest first)",
   "items": [
+   {
+    "t": "8:29 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Fiery Short Spear of the Bat (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - Adds 17-38 fire damage, 5% Mana stol",
+    "done": false
+   },
+   {
+    "t": "8:29 PM  KEPT Heater of Warding (a stat worth keeping) - Magic Damage Reduced by 1",
+    "done": false
+   },
    {
     "t": "8:23 PM  KEPT Monk's Morning Star of the Ox (skill bonus) - +1 to Paladin Skill Levels, +9 to Strength, +50% Damage to Undead",
     "done": false
@@ -187,20 +195,20 @@
    {
     "t": "3:42 PM  SOLD Field Plate of Amicae for 29,460 gold - it had: Damage Reduced by 8",
     "done": true
-   },
-   {
-    "t": "3:37 PM  SOLD Short Spear of Butchery for 567 gold - it had: +29 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "3:37 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Dimensional Blade of the Wraith (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 7% Mana stolen per hit",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 59 items since the last full inventory, scored as they came in",
+  "when": "Just found: 64 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:29 PM  Dire Hew Falchion (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:29 PM  Shadow Whorl Sacred Globe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:27 PM  Grim Prod Trident (rare): kept in the shared box",
     "done": false
@@ -292,14 +300,6 @@
    {
     "t": "7:50 PM  Havoc Song Ballista (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "7:46 PM  Viper Wood War Scythe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:46 PM  Skull Wrack Spiculum (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -311,27 +311,27 @@
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, fire -14, cold -1, mf +15, life +6, poison -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, cold -1, mf +15, poison -14, light +15, life +6",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, fcr +10, str +1, mana +24, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, str +1, fire +22, mana +24, mf -19",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, cold +10, fcr +30, skills +1, light +10, mf +24, poison +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, poison +10, fire +10, cold +10, mf +24, skills +1, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, light -2, fire -2, cold +3, poison -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, cold +3, poison -2, light -2, str +10",
     "done": false
    }
   ]
