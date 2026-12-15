@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:43 AM)",
+  "when": "Her numbers now (Dec 15, 4:45 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 199 sold for 1,170,419 gold (newest first)",
+  "when": "Sold log: 200 sold for 1,205,235 gold (newest first)",
   "items": [
+   {
+    "t": "4:45 AM  SOLD Viridian Luna for 34,816 gold - it had: Poison Resist +12%",
+    "done": true
+   },
    {
     "t": "4:29 AM  SOLD Kite Shield of the Jackal for 1,113 gold - it had: +1 to Life",
     "done": true
@@ -187,16 +191,20 @@
    {
     "t": "1:27 AM  SOLD Silver Espandon of the Icicle for 4,587 gold - it had: +71 to Attack Rating, Adds 1-4 cold damage",
     "done": true
-   },
-   {
-    "t": "1:20 AM  SOLD Jagged Spetum of Venom for 4,043 gold - it had: +15% Enhanced Damage, +21 poison damage over 4 seconds",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 13 items since the last full inventory, scored as they came in",
+  "when": "Just found: 18 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:44 AM  Stone Cry Grand Scepter (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:44 AM  Shadow Stinger Hyperion Spear (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:39 AM  Spirit Shell Ancient Shield (rare): kept in the shared box",
     "done": false
@@ -215,31 +223,31 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, life +15, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, life +15, cold +20",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, mf +15, life +6, light +15, poison -14, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, fire -14, mf +15, life +6, cold -1, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, mana +24, fcr +10, fire +22, str +1",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, fcr +10, fire +22, mana +24, str +1",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: cold +10, str -25, light -21, poison +10, mana +20, fire -18",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, fire -18, mana +20, cold +10, str -25, light -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: cold -23, mf -16, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mf -16, mana -13, cold -23",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, mf +24, fcr +30, fire -6, poison +20, light -5, skills +1",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, skills +1, mf +24, light -5, fcr +30, fire -6, cold +20",
     "done": false
    }
   ]
