@@ -1,50 +1,21 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 6:21 AM)",
+  "when": "Her numbers now (read by her own check at 6:25 AM)",
   "items": [
    {
-    "t": "fire resistance 74 (needs 75)",
-    "done": false
-   },
-   {
-    "t": "lightning resistance 65 (needs 75)",
-    "done": false
-   },
-   {
-    "t": "broken gear on slot 3",
-    "done": false
-   },
-   {
-    "t": "skill bonus +4 (was +5)",
-    "done": false
-   },
-   {
-    "t": "magic find 89 (was 105)",
-    "done": false
-   },
-   {
-    "t": "88619 gold carried, not banked",
-    "done": false
-   },
-   {
-    "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
-    "done": true
-   }
-  ]
- },
- {
-  "when": "Her numbers now (Dec 15, 6:25 AM)",
-  "items": [
-   {
-    "t": "+5 to all skills, 80% faster cast, 89% magic find",
+    "t": "+5 to all skills, 80% faster cast, 113% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 84, cold 72, lightning 75, poison 17 (75 is the cap)",
+    "t": "Resistances in Hell: fire 94, cold 82, lightning 85 (her floors: fire and lightning 75, cold 50)",
     "done": true
    },
    {
     "t": "Life 998, mana 326, about 14 mana back per second",
+    "done": true
+   },
+   {
+    "t": "Vital signs at 6:25 AM: all ok (resistances, gear, cast rate, skills, mercenary, belt, scrolls)",
     "done": true
    }
   ]
@@ -227,15 +198,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mf -13, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    }
   ]
