@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 2:54 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:00 AM)",
   "items": [
    {
     "t": "a worn piece is at 6% durability",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:58 AM)",
+  "when": "Her numbers now (Dec 15, 3:01 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,8 +199,24 @@
   ]
  },
  {
-  "when": "Just found: 96 items since the last full inventory, scored as they came in",
+  "when": "Just found: 103 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "2:59 AM  Grim Brand Flail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:59 AM  Hailstone Scratch Wrist Blade (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:59 AM  Beast Song Sacred Globe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:58 AM  Bone Bludgeon Battle Hammer (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "2:53 AM  Glyph Grasp Demonhide Gloves (rare): kept in the shared box",
     "done": false
@@ -284,14 +300,6 @@
    {
     "t": "2:23 AM  Plague Wrack Ceremonial Javelin (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "2:23 AM  Grim Song Short War Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:23 AM  Skull Band Ring (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -299,35 +307,35 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: life +15, skills -2, cold +20",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, life +15, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, mf +15, poison -14, life +6, light +15, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, life +6, light +15, mf +15, fire -14, poison -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, str +1, mana +24, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, str +1, mf -19, mana +24, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: str -25, mana +20, fire -18, poison +10, light -21, cold +10",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: cold +10, str -25, light -21, fire -18, poison +10, mana +20",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mana -13, mf -16, cold -23",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: cold -23, mf -16, mana -13",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, fire -6, poison +20, skills +1, cold +20, mf +24, light -5",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, light -5, fire -6, mf +24, poison +20, skills +1, fcr +30",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, fire -2, poison -2, light -2, cold +3",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, str +10, light -2, fire -2, poison -2",
     "done": false
    }
   ]
