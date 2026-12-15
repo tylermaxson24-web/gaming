@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:55 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 2:00 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 1:55 AM)",
+  "when": "Her numbers now (Dec 15, 2:00 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,7 +199,7 @@
   ]
  },
  {
-  "when": "Just found: 58 items since the last full inventory, scored as they came in",
+  "when": "Just found: 63 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:54 AM  Brimstone Thirst Crystal Sword (rare): kept in the shared box",
@@ -274,6 +274,10 @@
     "done": false
    },
    {
+    "t": "1:59 AM  Cathan's Seal Ring (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "1:54 AM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
     "done": false
    },
@@ -296,10 +300,6 @@
    {
     "t": "1:13 AM  Angelic Mantle Ring Mail (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "1:50 AM  Saracen's Chance Amulet (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,19 +307,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, life +15, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, cold +20, life +15",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, mf +15, cold -1, life +6, light +15, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, mf +15, fire -14, poison -14, cold -1, life +6",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mf -19, mana +24, fire +22, fcr +10",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mana +24, mf -19, str +1, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, cold +10, light -21, fire -18, mana +20, str -25",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: light -21, poison +10, fire -18, str -25, cold +10, mana +20",
     "done": false
    },
    {
@@ -331,11 +331,11 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, cold +3, light -2, str +10, fire -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, fire -2, str +10, poison -2, cold +3",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, cold +20, skills +1, mf +24, light -5, fire -6, fcr +30",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire -6, poison +20, cold +20, light -5, mf +24, skills +1, fcr +30",
     "done": false
    }
   ]
