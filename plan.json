@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 10:46 AM)",
+  "when": "Her numbers now (Dec 15, 10:47 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 199 sold for 1,483,470 gold (newest first)",
+  "when": "Sold log: 198 sold for 1,483,064 gold (newest first)",
   "items": [
    {
     "t": "9:46 AM  KEPT Luna of Guarding (a stat worth keeping) - Magic Damage Reduced by 3",
@@ -191,8 +191,20 @@
   ]
  },
  {
-  "when": "Just found: 103 items since the last full inventory, scored as they came in",
+  "when": "Just found: 108 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:47 AM  Bone Spike War Javelin (rare): best in the stash for: Javelin Amazon",
+    "done": false
+   },
+   {
+    "t": "10:47 AM  Storm Horn Lion Helm (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:46 AM  Raven Prod Hyperion Javelin (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:38 AM  Plague Flange Plate Mail (rare): kept in the shared box",
     "done": false
@@ -256,14 +268,6 @@
    {
     "t": "10:06 AM  Dread Mangler Tyrant Club (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:04 AM  Death Wood Ceremonial Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "10:04 AM  Fiend Cowl Helm (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -271,27 +275,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, mana +30, fire -14, light -3, cold -14, poison -14, enr +14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, enr +14, fire -14, light -3, poison -14, gold +38, cold -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, fire -23, poison +5, light -26, str -25, cold +5, mana regen +30",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, fire -23, cold +5, str -25, poison +5, mana regen +30, light -26",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fhr +20, fire +30, mf -24, cold +30, skills -1, light +30, poison +30, enr +10, fcr -30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: skills -1, enr +10, cold +30, fhr +20, fire +30, poison +30, fcr -30, light +30, mf -24",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, mf +6, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, fcr +10, mf +6",
     "done": false
    }
   ]
@@ -460,7 +464,7 @@
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Demon Stinger Short Spear (185% damage, 52 avg weapon damage); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Javelin Amazon: weapon Bone Spike War Javelin (316% damage, 40% attack speed, 53 avg weapon damage); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
