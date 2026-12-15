@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:16 PM)",
+  "when": "Her numbers now (Dec 15, 5:18 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 137 sold for 1,689,715 gold (newest first)",
+  "when": "Sold log: 136 sold for 1,689,347 gold (newest first)",
   "items": [
    {
     "t": "5:14 PM  SOLD Wyrmhide of Charged Bolt for 35,000 gold - it had: 10% Chance to cast level 3 Charged Bolt when struck",
@@ -191,8 +191,24 @@
   ]
  },
  {
-  "when": "Just found: 76 items since the last full inventory, scored as they came in",
+  "when": "Just found: 81 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:17 PM  Havoc Hide Full Plate Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:17 PM  Cruel Mar Pilum (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:16 PM  Eagle Cowl Full Helm (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:16 PM  Dread Fletch Pellet Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:11 PM  Doom Bar Reinforced Mace (rare): kept in the shared box",
     "done": false
@@ -251,19 +267,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, life +6, poison -14, fire -14, mf +15, light +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, life +6, fire -14, poison -14, cold -1, mf +15",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Dread Touch Ring: mana -16, fire +22, str +1, fcr +10, dex -18",
+    "t": "Swap Raven Frost Ring for Dread Touch Ring: str +1, fire +22, dex -18, mana -16, fcr +10",
     "done": false
    }
   ]
