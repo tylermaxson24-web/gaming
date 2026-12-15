@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 9:39 AM)",
+  "when": "Her numbers now (Dec 15, 9:41 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 43 items since the last full inventory, scored as they came in",
+  "when": "Just found: 51 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:40 AM  Bitter Song Wrist Spike (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:39 AM  Havoc Wrack Harpoon (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:38 AM  Doom Tread Chain Boots (rare): kept in the shared box",
     "done": false
@@ -222,6 +230,14 @@
     "done": false
    },
    {
+    "t": "9:40 AM  Berserker's Headgear Helm (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:40 AM  Heart Carver Rondel (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "9:35 AM  Lance of Yaggai Spetum (unique): kept in the shared box",
     "done": false
    },
@@ -243,15 +259,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: cold -14, poison -14, gold +38, fire -14, enr +14, mana +30, light -3",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: poison -14, cold -14, mana +30, fire -14, enr +14, light -3, gold +38",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: cold +5, poison +5, fire -23, mana regen +30, mana +15, light -26, str -25",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, mana regen +30, cold +5, mana +15, fire -23, str -25, light -26",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
@@ -259,11 +275,11 @@
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, fcr -30, cold +30, fire +30, enr +10, light +30, fhr +20, mf -24, skills -1",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: skills -1, enr +10, mf -24, poison +30, fhr +20, cold +30, fcr -30, fire +30, light +30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mana +3, mf +6, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, dex -7, mf +6",
     "done": false
    }
   ]
