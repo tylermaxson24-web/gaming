@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:43 PM)",
+  "when": "Her numbers now (Dec 15, 4:47 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 53 items since the last full inventory, scored as they came in",
+  "when": "Just found: 57 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:46 PM  Plague Impaler Halberd (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:42 PM  Grim Song Scythe (rare): kept in the shared box",
     "done": false
@@ -267,19 +271,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, poison -14, cold -1, mf +15, life +6, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, cold -1, mf +15, poison -14, light +15, fire -14",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Dread Touch Ring: fcr +10, str +1, mana -16, dex -18, fire +22",
+    "t": "Swap Raven Frost Ring for Dread Touch Ring: dex -18, str +1, mana -16, fire +22, fcr +10",
     "done": false
    }
   ]
@@ -558,7 +562,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x9, Eld x3, Eth x20, Ith x17, Nef x8, Ort x30, Ral x22, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x9, Eld x4, Eth x20, Ith x17, Nef x8, Ort x30, Ral x22, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
