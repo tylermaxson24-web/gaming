@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:57 PM)",
+  "when": "Her numbers now (Dec 15, 6:58 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 124 sold for 1,736,172 gold (newest first)",
+  "when": "Sold log: 123 sold for 1,722,153 gold (newest first)",
   "items": [
    {
     "t": "6:45 PM  SOLD Lizard's Dusk Shroud for 35,000 gold - it had: +4 to Mana",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 59 items since the last full inventory, scored as they came in",
+  "when": "Just found: 64 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:57 PM  Havoc Nails Scythe (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:54 PM  Hailstone Sever Tusk Sword (rare): kept in the shared box",
     "done": false
@@ -260,22 +264,6 @@
    {
     "t": "6:28 PM  Bitter Circlet Circlet (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:49 PM  Iratha's Collar Amulet (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:40 PM  Isenhart's Parry Gothic Shield (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:55 PM  Bloodthief Brandistock (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:40 PM  Toothrow Sharktooth Armor (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -283,15 +271,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, fcr +10, mana +3, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, fcr +10, mf +6",
     "done": false
    }
   ]
