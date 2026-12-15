@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 5:06 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 5:12 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:11 PM)",
+  "when": "Her numbers now (Dec 15, 5:12 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 139 sold for 1,656,654 gold (newest first)",
+  "when": "Sold log: 138 sold for 1,655,868 gold (newest first)",
   "items": [
    {
     "t": "5:06 PM  SOLD Lizard's Shako of Frost Shield for 32,178 gold - it had: 5% Chance to cast level 3 Frost Nova when struck, +3 to Mana",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 62 items since the last full inventory, scored as they came in",
+  "when": "Just found: 66 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "5:11 PM  Doom Bar Reinforced Mace (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "5:11 PM  Ghoul Stinger Flying Knife (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "5:10 PM  Storm Circlet Hunter's Guise (rare): kept in the shared box",
     "done": false
@@ -252,18 +260,6 @@
    {
     "t": "4:32 PM  Laying of Hands Bramble Mitts (set): best in the stash for: Zeal / Smite Paladin, Whirlwind / Frenzy Barbarian, Shapeshift Druid",
     "done": false
-   },
-   {
-    "t": "4:32 PM  Arcanna's Head Skull Cap (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:22 PM  Cathan's Visage Mask (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "4:42 PM  Shadowfang Two-Handed Sword (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -271,19 +267,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, fire -14, light +15, mf +15, cold -1, poison -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, light +15, poison -14, cold -1, life +6, fire -14",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Dread Touch Ring: fire +22, mana -16, str +1, fcr +10, dex -18",
+    "t": "Swap Raven Frost Ring for Dread Touch Ring: mana -16, fcr +10, str +1, fire +22, dex -18",
     "done": false
    }
   ]
