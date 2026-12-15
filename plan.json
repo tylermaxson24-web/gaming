@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 1:16 PM)",
+  "when": "Her numbers now (Dec 15, 1:18 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 28 items since the last full inventory, scored as they came in",
+  "when": "Just found: 31 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:15 PM  Storm Spire War Staff (rare): kept in the shared box",
@@ -247,11 +247,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, cold -14, light -3, poison -14, enr +14, fire -14, gold +38",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: poison -14, light -3, gold +38, mana +30, fire -14, enr +14, cold -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, mana regen +30, light -26, cold +5, str -25, poison +5, fire -23",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, mana regen +30, light -26, mana +15, str -25, fire -23, cold +5",
     "done": false
    },
    {
@@ -259,15 +259,15 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fcr -30, cold +30, mf -24, light +30, fhr +20, poison +30, skills -1, enr +10, fire +30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fcr -30, light +30, fire +30, cold +30, poison +30, skills -1, mf -24, fhr +20, enr +10",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, dex -7, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
     "done": false
    }
   ]
