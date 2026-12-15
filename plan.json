@@ -1,15 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:45 PM)",
-  "items": [
-   {
-    "t": "magic find 94 (was 113)",
-    "done": false
-   }
-  ]
- },
- {
-  "when": "Her numbers now (Dec 15, 3:50 PM)",
+  "when": "Her numbers now (Dec 15, 3:52 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +17,12 @@
   ]
  },
  {
-  "when": "Sold log: 151 sold for 1,632,814 gold (newest first)",
+  "when": "Sold log: 152 sold for 1,667,814 gold (newest first)",
   "items": [
+   {
+    "t": "3:52 PM  SOLD Armet of Frost Shield for 35,000 gold - it had: 5% Chance to cast level 3 Frost Nova when struck",
+    "done": true
+   },
    {
     "t": "3:39 PM  SOLD Corona of Energy for 35,000 gold - it had: +2 to Energy",
     "done": true
@@ -183,16 +178,20 @@
    {
     "t": "4:19 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  War Axe of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed",
     "done": false
-   },
-   {
-    "t": "4:18 AM  SOLD Strange Lochaber Axe for 1,660 gold - it had: +179 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 80 items since the last full inventory, scored as they came in",
+  "when": "Just found: 85 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:50 PM  Raven Tread Greaves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:50 PM  Soul Fringe Mesh Belt (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:49 PM  Havoc Skewer Great Sword (rare): kept in the shared box",
     "done": false
@@ -232,10 +231,6 @@
    {
     "t": "3:23 PM  Bramble Wing Sacred Rondache (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:19 PM  Viper Cloak Scale Mail (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -243,15 +238,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, mana +3, fcr +10, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, fcr +10, mf +6",
     "done": false
    }
   ]
