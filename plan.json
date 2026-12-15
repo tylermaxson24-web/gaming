@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 10:13 AM)",
+  "when": "Her numbers now (Dec 15, 10:16 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 209 sold for 1,520,235 gold (newest first)",
+  "when": "Sold log: 207 sold for 1,507,101 gold (newest first)",
   "items": [
    {
     "t": "9:46 AM  KEPT Luna of Guarding (a stat worth keeping) - Magic Damage Reduced by 3",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 57 items since the last full inventory, scored as they came in",
+  "when": "Just found: 59 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "10:10 AM  Eagle Gyre Jewel (rare): kept in the shared box",
@@ -279,15 +279,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: light -3, cold -14, gold +38, poison -14, mana +30, enr +14, fire -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: light -3, enr +14, gold +38, cold -14, fire -14, mana +30, poison -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: str -25, light -26, cold +5, poison +5, mana +15, mana regen +30, fire -23",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: light -26, cold +5, fire -23, mana +15, mana regen +30, poison +5, str -25",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
@@ -295,7 +295,7 @@
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: cold +30, fcr -30, fhr +20, skills -1, enr +10, mf -24, light +30, poison +30, fire +30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: enr +10, fcr -30, cold +30, skills -1, light +30, fire +30, mf -24, fhr +20, poison +30",
     "done": false
    },
    {
