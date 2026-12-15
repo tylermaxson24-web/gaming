@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:35 PM)",
+  "when": "Her numbers now (Dec 15, 4:37 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -28,6 +28,10 @@
  {
   "when": "Sold log: 143 sold for 1,642,321 gold (newest first)",
   "items": [
+   {
+    "t": "4:36 PM  KEPT Dusk Shroud of Protection (a stat worth keeping) - Damage Reduced by 2",
+    "done": false
+   },
    {
     "t": "4:18 PM  SOLD Lizard's Hydraskull of the Jackal for 35,000 gold - it had: +4 to Life, +5 to Mana",
     "done": true
@@ -183,15 +187,11 @@
    {
     "t": "4:23 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Great Axe of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed",
     "done": false
-   },
-   {
-    "t": "4:22 AM  SOLD Armet of Charged Bolt for 35,000 gold - it had: 12% Chance to cast level 4 Charged Bolt when struck",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 34 items since the last full inventory, scored as they came in",
+  "when": "Just found: 40 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "4:34 PM  Eagle Quill Hunter's Bow (rare): kept in the shared box",
@@ -243,11 +243,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, mf +15, life +6, fire -14, poison -14, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, light +15, mf +15, cold -1, poison -14, fire -14",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
@@ -255,7 +255,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Dread Touch Ring: mana -16, fcr +10, str +1, fire +22, dex -18",
+    "t": "Swap Raven Frost Ring for Dread Touch Ring: mana -16, dex -18, fcr +10, str +1, fire +22",
     "done": false
    }
   ]
