@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:11 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:16 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:12 PM)",
+  "when": "Her numbers now (Dec 15, 3:18 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 158 sold for 1,561,586 gold (newest first)",
+  "when": "Sold log: 153 sold for 1,541,500 gold (newest first)",
   "items": [
    {
     "t": "2:51 PM  SOLD Heater of Maiming for 32,768 gold - it had: +3 to Maximum Damage",
@@ -191,18 +191,47 @@
   ]
  },
  {
+  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "items": [
+   {
+    "t": "3:16 PM  Storm Touch Vampirebone Gloves (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:16 PM  Bitter Brow Grand Crown (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:16 PM  Dread Impaler Battle Dart (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:14 PM  Dire Goad Stygian Pilum (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:14 PM  Gale Chain Demonhide Sash (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:14 PM  Grim Suit Breast Plate (rare): kept in the shared box",
+    "done": false
+   }
+  ]
+ },
+ {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mana +3, mf +6, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
     "done": false
    }
   ]
@@ -469,7 +498,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x20, Ith x16, Nef x8, Ort x26, Ral x19, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x20, Ith x16, Nef x8, Ort x27, Ral x19, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
