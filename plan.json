@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:33 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:35 AM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:34 AM)",
+  "when": "Her numbers now (Dec 15, 3:36 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,12 @@
   ]
  },
  {
-  "when": "Sold log: 187 sold for 1,087,922 gold (newest first)",
+  "when": "Sold log: 188 sold for 1,095,879 gold (newest first)",
   "items": [
+   {
+    "t": "3:34 AM  SOLD Platinum Great Maul of Lightning for 7,957 gold - it had: +111 to Attack Rating, Level 3 Lightning (21/27 Charges), +50% Damage to Un",
+    "done": true
+   },
    {
     "t": "3:29 AM  KEPT Slayer's Two-Handed Sword (skill bonus) - +1 to Barbarian Skill Levels",
     "done": false
@@ -191,19 +195,27 @@
    {
     "t": "11:14 PM  KEPT Crimson Cuirass of the Squid (priced 30,000 or more) - +61 to Life, Fire Resist +6%",
     "done": false
-   },
-   {
-    "t": "11:10 PM  SOLD Large Shield of the Jackal for 558 gold - it had: +1 to Life",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 10 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "Nothing set, unique or rare among them yet",
-    "done": true
+    "t": "3:35 AM  Spirit Pelt Cuirass (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:35 AM  Isenhart's Case Breast Plate (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:35 AM  The Impaler War Spear (unique): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:34 AM  Que-Hegan's Wisdom Mage Plate (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -211,23 +223,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mf +23, skills -2, mana +38, poison +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mf +23, mana +38, skills -2",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, mana +43, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire -6, cold +20, fcr +30, poison +20, light -5, mf +24, skills +1",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, cold +20, fire -6, light -5, skills +1, mf +24, fcr +30",
     "done": false
    }
   ]
