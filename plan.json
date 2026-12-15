@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 4:05 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 4:08 AM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:07 AM)",
+  "when": "Her numbers now (Dec 15, 4:09 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,8 +199,20 @@
   ]
  },
  {
-  "when": "Just found: 48 items since the last full inventory, scored as they came in",
+  "when": "Just found: 53 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:07 AM  Death Slippers Light Plated Boots (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:07 AM  Doom Brogues Scarabshell Boots (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "4:07 AM  Doom Saw Tulwar (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:58 AM  Armageddon Cowl Avenger Guard (rare): kept in the shared box",
     "done": false
@@ -288,18 +300,6 @@
    {
     "t": "4:04 AM  Wizendraw Long Battle Bow (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:50 AM  Swordguard Executioner Sword (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:46 AM  The Gavel of Pain Martel de Fer (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "3:35 AM  The Impaler War Spear (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,11 +307,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mana +38, mf +23, poison +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mana +38, poison +38, mf +23",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: dex +11, mana +43, mf -13, fcr +10",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, mf -13, dex +11, mana +43",
     "done": false
    },
    {
@@ -323,7 +323,7 @@
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, mf +24, fire -6, skills +1, fcr +30, poison +20, cold +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, fcr +30, poison +20, mf +24, skills +1, fire -6, cold +20",
     "done": false
    }
   ]
