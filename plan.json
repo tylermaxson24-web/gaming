@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 11:52 AM)",
+  "when": "Her numbers now (Dec 15, 11:53 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 187 sold for 1,514,659 gold (newest first)",
+  "when": "Sold log: 188 sold for 1,543,021 gold (newest first)",
   "items": [
+   {
+    "t": "11:52 AM  SOLD Luna of Ages for 28,362 gold - it had: Indestructible",
+    "done": true
+   },
    {
     "t": "11:31 AM  KEPT Godly Balrog Skin of the Wolf (150%+ enhanced) - +173% Enhanced Defense, +15 to Life",
     "done": false
@@ -183,16 +187,20 @@
    {
     "t": "3:29 AM  KEPT Slayer's Two-Handed Sword (skill bonus) - +1 to Barbarian Skill Levels",
     "done": false
-   },
-   {
-    "t": "3:29 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Silver Broad Axe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +80 to Attack Rating, 6% Life stolen per hit",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 110 items since the last full inventory, scored as they came in",
+  "when": "Just found: 114 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:52 AM  Death Impaler Poignard (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:52 AM  Doom Razor War Spike (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:48 AM  Corpse Fang War Dart (rare): kept in the shared box",
     "done": false
@@ -279,11 +287,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: poison -14, cold -14, fire -14, light -3, enr +14, mana +30, gold +38",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, fire -14, cold -14, poison -14, enr +14, light -3, gold +38",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, cold +5, fire -23, str -25, light -26, mana regen +30, mana +15",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, fire -23, mana regen +30, cold +5, poison +5, str -25, light -26",
     "done": false
    },
    {
@@ -291,15 +299,15 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: cold +30, fire +30, light +30, skills -1, enr +10, fcr -30, poison +30, fhr +20, mf -24",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: cold +30, fcr -30, light +30, mf -24, fire +30, fhr +20, poison +30, enr +10, skills -1",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, fcr +10, mana +3, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, fcr +10, mf +6",
     "done": false
    }
   ]
