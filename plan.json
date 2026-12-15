@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 11:44 AM)",
+  "when": "Her numbers now (Dec 15, 11:47 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 99 items since the last full inventory, scored as they came in",
+  "when": "Just found: 101 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "11:43 AM  Storm Hood Helm (rare): kept in the shared box",
@@ -287,23 +287,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: fire -14, gold +38, cold -14, enr +14, mana +30, poison -14, light -3",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: fire -14, light -3, enr +14, mana +30, gold +38, cold -14, poison -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: fire -23, cold +5, mana regen +30, str -25, mana +15, light -26, poison +5",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: fire -23, light -26, mana +15, cold +5, str -25, mana regen +30, poison +5",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: mf -24, fire +30, cold +30, fhr +20, fcr -30, light +30, poison +30, skills -1, enr +10",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fire +30, light +30, mf -24, fhr +20, enr +10, fcr -30, cold +30, poison +30, skills -1",
     "done": false
    },
    {
