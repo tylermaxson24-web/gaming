@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 10:21 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 10:24 PM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 10:21 PM)",
+  "when": "Her numbers now (Dec 14, 10:25 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -38,8 +38,16 @@
   ]
  },
  {
-  "when": "Sold log: 257 sold for 1,306,833 gold (newest first)",
+  "when": "Sold log: 258 sold for 1,307,313 gold (newest first)",
   "items": [
+   {
+    "t": "10:23 PM  SOLD Soldier's Throwing Knife for 480 gold - it had: +44% Enhanced Damage, +70 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "10:23 PM  KEPT Brutal Executioner Sword (ethereal) - +49% Enhanced Damage, Ethereal (Cannot be Repaired)",
+    "done": false
+   },
    {
     "t": "10:20 PM  SOLD Fiery Large Siege Bow of Flame for 3,972 gold - it had: Adds 21-41 fire damage",
     "done": true
@@ -191,20 +199,16 @@
    {
     "t": "4:37 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Halberd of Quickness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +40% Increased Attack Speed",
     "done": false
-   },
-   {
-    "t": "4:36 PM  SOLD Field Plate of the Tiger for 18,111 gold - it had: +28 to Life",
-    "done": true
-   },
-   {
-    "t": "4:36 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Balanced Axe of Quickness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +40% Increased Attack Speed",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 35 items since the last full inventory, scored as they came in",
+  "when": "Just found: 39 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "10:24 PM  Bitter Grinder Reinforced Mace (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "10:20 PM  Beast Skewer Bastard Sword (rare): kept in the shared box",
     "done": false
@@ -274,6 +278,14 @@
     "done": false
    },
    {
+    "t": "10:24 PM  Iratha's Coil Crown (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "10:24 PM  Arcanna's Sign Amulet (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "10:20 PM  The Face of Horror Mask (unique): kept in the shared box",
     "done": false
    },
@@ -299,31 +311,31 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, mf +23, poison +38, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mf +23, skills -2, mana +38",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, light +15, mf +15, life +6, poison -14, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, life +6, mf +15, cold -1, fire -14, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, fire +22, mana +24, str +1, fcr +10",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, str +1, mana +24, mf -19, fire +22",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: light +10, mf +24, cold +10, fire +10, poison +10, skills +1, fcr +30",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, skills +1, poison +10, mf +24, cold +10, fire +10, light +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, light -2, str +10, cold +3, poison -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, cold +3, fire -2, str +10, light -2",
     "done": false
    }
   ]
@@ -602,6 +614,10 @@
   "when": "Sets: 29 started, all 32 known",
   "items": [
    {
+    "t": "Iratha's Finery 4/4 - complete",
+    "done": true
+   },
+   {
     "t": "Sigon's Complete Steel 6/6 - complete",
     "done": true
    },
@@ -618,11 +634,11 @@
     "done": true
    },
    {
-    "t": "Cathan's Traps 4/5 - missing Cathan's Sigil",
-    "done": false
+    "t": "Arcanna's Tricks 4/4 - complete",
+    "done": true
    },
    {
-    "t": "Iratha's Finery 3/4 - missing Iratha's Coil",
+    "t": "Cathan's Traps 4/5 - missing Cathan's Sigil",
     "done": false
    },
    {
@@ -635,10 +651,6 @@
    },
    {
     "t": "Milabrega's Regalia 3/4 - missing Milabrega's Diadem",
-    "done": false
-   },
-   {
-    "t": "Arcanna's Tricks 3/4 - missing Arcanna's Sign",
     "done": false
    }
   ]
