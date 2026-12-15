@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 11:22 AM)",
+  "when": "Her numbers now (Dec 15, 11:24 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 189 sold for 1,508,514 gold (newest first)",
+  "when": "Sold log: 188 sold for 1,497,819 gold (newest first)",
   "items": [
    {
     "t": "11:21 AM  SOLD Glorious Hellforge Plate for 35,000 gold - it had: +42% Enhanced Defense",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 62 items since the last full inventory, scored as they came in",
+  "when": "Just found: 66 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:23 AM  Death Scratch Espandon (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "11:23 AM  Bone Rock Ancient Shield (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:18 AM  Cruel Hide Breast Plate (rare): kept in the shared box",
     "done": false
@@ -268,18 +276,6 @@
    {
     "t": "10:53 AM  Bramble Finger Heavy Gloves (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "11:00 AM  Ondal's Almighty Spired Helm (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:10 AM  Bverrit Keep Tower Shield (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "11:05 AM  Soulflay Claymore (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -287,27 +283,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, cold -14, fire -14, mana +30, poison -14, light -3, enr +14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: light -3, gold +38, cold -14, mana +30, fire -14, poison -14, enr +14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: cold +5, fire -23, mana regen +30, mana +15, poison +5, light -26, str -25",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, light -26, cold +5, mana +15, str -25, fire -23, poison +5",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, mf -24, cold +30, fire +30, fhr +20, fcr -30, skills -1, light +30, enr +10",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: light +30, cold +30, skills -1, fhr +20, poison +30, fcr -30, mf -24, fire +30, enr +10",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, dex -7, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, mf +6, dex -7",
     "done": false
    }
   ]
