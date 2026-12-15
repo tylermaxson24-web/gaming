@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:51 AM)",
+  "when": "Her numbers now (Dec 15, 12:54 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -38,8 +38,16 @@
   ]
  },
  {
-  "when": "Sold log: 184 sold for 1,008,791 gold (newest first)",
+  "when": "Sold log: 185 sold for 1,009,678 gold (newest first)",
   "items": [
+   {
+    "t": "12:53 AM  SOLD Knight's Falchion of Maiming for 887 gold - it had: +64% Enhanced Damage, +3 to Maximum Damage, +96 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "12:53 AM  KEPT Kris of Slaying (ethereal) - +5 to Maximum Damage, Ethereal (Cannot be Repaired)",
+    "done": false
+   },
    {
     "t": "12:50 AM  SOLD Wailing War Dart of Regeneration for 7,995 gold - it had: Hit Causes Monster to Flee 100",
     "done": true
@@ -191,20 +199,16 @@
    {
     "t": "9:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Savage Battle Sword of the Bat (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +70% Enhanced Damage, 5% Mana stolen per hit",
     "done": false
-   },
-   {
-    "t": "9:18 PM  SOLD Hawkeye War Club of Ease for 5,079 gold - it had: +522 to Attack Rating (Based on Character Level), Requirements -20%, +50% Damage t",
-    "done": true
-   },
-   {
-    "t": "9:15 PM  SOLD Grim Scythe of Frost for 10,933 gold - it had: +1 cold damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 4 items since the last full inventory, scored as they came in",
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "12:53 AM  Soul Barb Great Pilum (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "12:50 AM  Soul Lance Partizan (rare): kept in the shared box",
     "done": false
@@ -223,27 +227,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Tal Rasha's Adjudication Amulet: light +33, life +50, mana +42",
+    "t": "Swap Seraph's Hymn Amulet for Tal Rasha's Adjudication Amulet: mana +42, light +33, life +50",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Raven Turn Ring: light -14, cold -14, poison -14, fire -14, mf +6, mana +43, dex +11, fcr +10",
+    "t": "Swap Scintillating Ring for Raven Turn Ring: poison -14, cold -14, mf +6, mana +43, fcr +10, fire -14, light -14, dex +11",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, light -26, str -25, cold +5, poison +5, mana regen +30, fire -23",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, str -25, poison +5, mana +15, fire -23, light -26, cold +5",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Smoke Field Plate: enr +10, light +40, fhr +20, poison +40, cold +40, fire +40",
+    "t": "Swap Darkglow Ring Mail for Smoke Field Plate: fhr +20, poison +40, enr +10, cold +40, fire +40, light +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    }
   ]
