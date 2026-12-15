@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:41 AM)",
+  "when": "Her numbers now (Dec 15, 2:42 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,7 +199,7 @@
   ]
  },
  {
-  "when": "Just found: 65 items since the last full inventory, scored as they came in",
+  "when": "Just found: 69 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "2:37 AM  Beast Emblem Round Shield (rare): kept in the shared box",
@@ -288,18 +288,6 @@
    {
     "t": "2:13 AM  Gale Bar War Spear (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "2:28 AM  Angelic Mantle Ring Mail (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:23 AM  Isenhart's Horns Full Helm (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:23 AM  Berserker's Headgear Helm (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -311,31 +299,31 @@
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, light +15, mf +15, life +6, poison -14, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: cold -1, life +6, poison -14, fire -14, mf +15, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fcr +10, mf -19, mana +24, fire +22",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, mana +24, fcr +10, fire +22, str +1",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: cold +10, light -21, str -25, poison +10, mana +20, fire -18",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: cold +10, poison +10, fire -18, str -25, mana +20, light -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: cold -23, mana -13, mf -16",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: cold -23, mf -16, mana -13",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, fcr +30, light -5, mf +24, poison +20, skills +1, fire -6",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, fcr +30, cold +20, poison +20, skills +1, fire -6, light -5",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, light -2, str +10, poison -2, fire -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, poison -2, fire -2, str +10, light -2",
     "done": false
    }
   ]
@@ -610,7 +598,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x5, Diamond x13, Emerald x6, Flawed Amethyst x3, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x7, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x5, Diamond x13, Emerald x6, Flawed Amethyst x3, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
