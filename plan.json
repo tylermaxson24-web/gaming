@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 11:30 AM)",
+  "when": "Her numbers now (Dec 15, 11:32 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,16 @@
   ]
  },
  {
-  "when": "Sold log: 186 sold for 1,485,444 gold (newest first)",
+  "when": "Sold log: 187 sold for 1,514,659 gold (newest first)",
   "items": [
+   {
+    "t": "11:31 AM  KEPT Godly Balrog Skin of the Wolf (150%+ enhanced) - +173% Enhanced Defense, +15 to Life",
+    "done": false
+   },
+   {
+    "t": "11:30 AM  SOLD Giant Conch of the Mind for 29,215 gold - it had: +4 to Energy",
+    "done": true
+   },
    {
     "t": "11:21 AM  SOLD Glorious Hellforge Plate for 35,000 gold - it had: +42% Enhanced Defense",
     "done": true
@@ -179,20 +187,16 @@
    {
     "t": "3:29 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Silver Broad Axe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +80 to Attack Rating, 6% Life stolen per hit",
     "done": false
-   },
-   {
-    "t": "2:37 AM  KEPT Veteran's Giant Conch of Nova Shield (skill bonus) - 12% Chance to cast level 4 Nova when struck, +2 to Combat Skills (Barbarian Only), Ethereal (Cannot be Repaired)",
-    "done": false
-   },
-   {
-    "t": "2:15 AM  KEPT Loricated Mail of Health (a stat worth keeping) - Damage Reduced by 1",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 77 items since the last full inventory, scored as they came in",
+  "when": "Just found: 78 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:31 AM  Eagle Shell Chain Mail (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:26 AM  Storm Sever Ancient Axe (rare): kept in the shared box",
     "done": false
@@ -268,10 +272,6 @@
    {
     "t": "10:57 AM  Rune Quarrel Repeating Crossbow (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "10:57 AM  Cruel Flange Chaos Armor (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -279,11 +279,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: poison -14, cold -14, enr +14, gold +38, mana +30, light -3, fire -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: poison -14, gold +38, mana +30, enr +14, cold -14, light -3, fire -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, poison +5, cold +5, str -25, mana +15, light -26, fire -23",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, mana +15, cold +5, light -26, mana regen +30, str -25, fire -23",
     "done": false
    },
    {
@@ -291,15 +291,15 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fcr -30, skills -1, poison +30, enr +10, light +30, fire +30, fhr +20, cold +30, mf -24",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fhr +20, skills -1, fcr -30, cold +30, light +30, fire +30, poison +30, mf -24, enr +10",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mf +6, dex -7, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, mana +3, fcr +10",
     "done": false
    }
   ]
