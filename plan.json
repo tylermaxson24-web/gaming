@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 11:23 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 11:30 PM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 11:26 PM)",
+  "when": "Her numbers now (Dec 14, 11:33 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -38,8 +38,16 @@
   ]
  },
  {
-  "when": "Sold log: 238 sold for 1,275,128 gold (newest first)",
+  "when": "Sold log: 236 sold for 1,267,331 gold (newest first)",
   "items": [
+   {
+    "t": "11:32 PM  SOLD Silver Battle Sword for 2,806 gold - it had: +67 to Attack Rating",
+    "done": true
+   },
+   {
+    "t": "11:32 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Scythe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 6% Life stolen per hit",
+    "done": false
+   },
    {
     "t": "11:25 PM  SOLD Static Bec-de-Corbin of Amplify Damage for 9,712 gold - it had: 5% Chance to cast level 1 Amplify Damage on",
     "done": true
@@ -191,20 +199,16 @@
    {
     "t": "7:39 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Flamberge of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed",
     "done": false
-   },
-   {
-    "t": "7:37 PM  SOLD Ocher Wire Fleece for 35,000 gold - it had: Lightning Resist +20%",
-    "done": true
-   },
-   {
-    "t": "7:36 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Cruel Dirk (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +229% Enhanced Damage",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 34 items since the last full inventory, scored as they came in",
+  "when": "Just found: 37 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:32 PM  Grim Talisman Amulet (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:26 PM  Shadow Gutter Harpoon (rare): kept in the shared box",
     "done": false
@@ -282,6 +286,10 @@
     "done": false
    },
    {
+    "t": "11:32 PM  Bonesnap Maul (unique): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "11:14 PM  Cliffkiller Large Siege Bow (unique): kept in the shared box",
     "done": false
    },
@@ -299,23 +307,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, skills -2, poison +38, mf +23",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, poison +38, skills -2, mf +23",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, light +15, cold -1, fire -14, poison -14, mf +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, poison -14, cold -1, light +15, fire -14, mf +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, fire +22, mana +24, str +1, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mana +24, fcr +10, mf -19, fire +22",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, cold +10, fire +10, poison +10, light +10, skills +1, mf +24",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, skills +1, mf +24, poison +10, cold +10, light +10, fire +10",
     "done": false
    },
    {
@@ -323,7 +331,7 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, cold +3, str +10, fire -2, poison -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, poison -2, cold +3, light -2, fire -2",
     "done": false
    }
   ]
