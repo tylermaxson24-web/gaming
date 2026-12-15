@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:01 PM)",
+  "when": "Her numbers now (Dec 15, 6:03 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 77 items since the last full inventory, scored as they came in",
+  "when": "Just found: 79 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:01 PM  Dread Barb Suwayyah (rare): kept in the shared box",
@@ -287,7 +287,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, mana +3, fcr +10, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
     "done": false
    }
   ]
