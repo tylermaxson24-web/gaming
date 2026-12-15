@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:54 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:56 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:55 PM)",
+  "when": "Her numbers now (Dec 14, 9:57 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -40,6 +40,10 @@
  {
   "when": "Sold log: 254 sold for 1,300,398 gold (newest first)",
   "items": [
+   {
+    "t": "9:56 PM  KEPT Glorious Russet Armor of Negation (priced 30,000 or more) - +41% Enhanced Defense, Magic Damage Reduced by 5",
+    "done": false
+   },
    {
     "t": "9:54 PM  KEPT Commander's Gothic Shield of Blocking (skill bonus) - +2 to Offensive Auras (Paladin Only), +15% Faster Block Rate, 10% Increased Chance of Blocking",
     "done": false
@@ -195,16 +199,16 @@
    {
     "t": "4:26 PM  SOLD Gothic Axe of the Glacier for 16,604 gold - it had: Adds 4-6 cold damage",
     "done": true
-   },
-   {
-    "t": "4:22 PM  SOLD Giant Sword of Thunder for 886 gold - it had: Adds 1-19 lightning damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 14 items since the last full inventory, scored as they came in",
+  "when": "Just found: 18 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:56 PM  Bramble Skewer Dirk (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:54 PM  Stone Fletch Composite Bow (rare): kept in the shared box",
     "done": false
@@ -240,6 +244,10 @@
    {
     "t": "9:45 PM  Fiend Star Maul (rare): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "9:56 PM  Blade of Ali Baba Tulwar (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -247,15 +255,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mana +38, mf +23, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mf +23, poison +38, mana +38, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, poison -14, cold -1, light +15, life +6, mf +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, cold -1, life +6, fire -14, poison -14, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fire +22, mana +24, fcr +10, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, mf -19, mana +24, str +1, fire +22",
     "done": false
    },
    {
@@ -263,15 +271,15 @@
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +10, light +10, fire +10, poison +10, fcr +30, mf +24, skills +1",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, mf +24, light +10, skills +1, cold +10, fire +10, poison +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, fire -2, poison -2, cold +3, light -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, str +10, fire -2, poison -2, light -2",
     "done": false
    }
   ]
