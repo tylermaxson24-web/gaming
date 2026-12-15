@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:52 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 9:54 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 9:53 PM)",
+  "when": "Her numbers now (Dec 14, 9:55 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -38,8 +38,16 @@
   ]
  },
  {
-  "when": "Sold log: 253 sold for 1,297,774 gold (newest first)",
+  "when": "Sold log: 254 sold for 1,300,398 gold (newest first)",
   "items": [
+   {
+    "t": "9:54 PM  KEPT Commander's Gothic Shield of Blocking (skill bonus) - +2 to Offensive Auras (Paladin Only), +15% Faster Block Rate, 10% Increased Chance of Blocking",
+    "done": false
+   },
+   {
+    "t": "9:53 PM  SOLD Large Siege Bow of Measure for 2,624 gold - it had: +3 to Minimum Damage",
+    "done": true
+   },
    {
     "t": "9:51 PM  SOLD Warrior's Broad Sword for 913 gold - it had: +33% Enhanced Damage, +45 to Attack Rating",
     "done": true
@@ -191,20 +199,28 @@
    {
     "t": "4:22 PM  SOLD Giant Sword of Thunder for 886 gold - it had: Adds 1-19 lightning damage",
     "done": true
-   },
-   {
-    "t": "4:13 PM  KEPT Repeating Crossbow of Skill (skill bonus) - +3 to Dexterity",
-    "done": false
-   },
-   {
-    "t": "4:11 PM  SOLD Blessed Ghost Armor for 26,395 gold - it had: +62% Enhanced Defense",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 8 items since the last full inventory, scored as they came in",
+  "when": "Just found: 14 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:54 PM  Stone Fletch Composite Bow (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:54 PM  Ghoul Shroud Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:53 PM  Corpse Dart Hyperion Javelin (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "9:53 PM  Rune Scratch Maiden Pike (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:51 PM  Bone Knuckle Bramble Mitts (rare): kept in the shared box",
     "done": false
@@ -231,15 +247,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mf +23, poison +38, skills -2, mana +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mana +38, mf +23, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, cold -1, mf +15, poison -14, fire -14, life +6",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, poison -14, cold -1, light +15, life +6, mf +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fire +22, fcr +10, mf -19, mana +24",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fire +22, mana +24, fcr +10, mf -19",
     "done": false
    },
    {
@@ -247,15 +263,15 @@
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +10, skills +1, fire +10, fcr +30, light +10, mf +24, poison +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +10, light +10, fire +10, poison +10, fcr +30, mf +24, skills +1",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, cold +3, str +10, poison -2, fire -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, fire -2, poison -2, cold +3, light -2",
     "done": false
    }
   ]
