@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 5:59 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 6:04 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:03 PM)",
+  "when": "Her numbers now (Dec 15, 6:05 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 130 sold for 1,725,276 gold (newest first)",
+  "when": "Sold log: 129 sold for 1,719,291 gold (newest first)",
   "items": [
    {
     "t": "5:48 PM  SOLD Sturdy Monarch for 35,000 gold - it had: +17% Enhanced Defense",
@@ -191,8 +191,20 @@
   ]
  },
  {
-  "when": "Just found: 79 items since the last full inventory, scored as they came in",
+  "when": "Just found: 85 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:04 PM  Fiend Spell War Staff (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:03 PM  Demon Spike Dimensional Blade (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:03 PM  Skull Bar Pike (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:01 PM  Dread Barb Suwayyah (rare): kept in the shared box",
     "done": false
@@ -260,18 +272,6 @@
    {
     "t": "5:30 PM  Grim Mangler Broad Axe (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "5:28 PM  Armageddon Scythe Giant Axe (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:28 PM  Dire Song Wrist Spike (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:27 PM  Hailstone Rock Mummified Trophy (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -279,15 +279,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, mana +3, fcr +10, dex -7",
     "done": false
    }
   ]
