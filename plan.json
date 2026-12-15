@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 204 sold for 1,345,235 gold (newest first)",
+  "when": "Sold log: 205 sold for 1,380,235 gold (newest first)",
   "items": [
+   {
+    "t": "6:49 AM  SOLD Blessed Wire Fleece of Thorns for 35,000 gold - it had: +56% Enhanced Defense, Attacker Takes Damage of 3",
+    "done": true
+   },
    {
     "t": "6:37 AM  KEPT Hyperion of Warding (a stat worth keeping) - Magic Damage Reduced by 1",
     "done": false
@@ -178,15 +182,11 @@
    {
     "t": "1:34 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Sharp Pilum of the Wraith (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +14% Enhanced Damage, +17 to Attack Rating, 6% Mana stolen per hi",
     "done": false
-   },
-   {
-    "t": "1:31 AM  SOLD Light Plate of Nova Shield for 24,810 gold - it had: 12% Chance to cast level 4 Nova when struck",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 42 items since the last full inventory, scored as they came in",
+  "when": "Just found: 43 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:37 AM  Soul Grip War Gauntlets (rare): kept in the shared box",
@@ -226,15 +226,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: fcr +10, dex +11, mana +43, mf -13",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    }
   ]
