@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:12 PM)",
+  "when": "Her numbers now (Dec 15, 6:15 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,20 @@
   ]
  },
  {
-  "when": "Just found: 100 items since the last full inventory, scored as they came in",
+  "when": "Just found: 106 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:13 PM  Viper Noose Amulet (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:13 PM  Storm Spike Crystal Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:13 PM  Imp Razor Falchion (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:10 PM  Armageddon Emblem Barbed Shield (rare): kept in the shared box",
     "done": false
@@ -260,10 +272,6 @@
    {
     "t": "5:47 PM  Eagle Visage Hunter's Guise (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "5:43 PM  Havoc Impaler Harpoon (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -271,7 +279,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
@@ -279,7 +287,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, mf +6, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, dex -7, fcr +10",
     "done": false
    }
   ]
