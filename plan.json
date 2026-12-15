@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 7:19 PM)",
+  "when": "Her numbers now (Dec 14, 7:20 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -195,10 +195,10 @@
   ]
  },
  {
-  "when": "Just found: 7 items since the last full inventory, scored as they came in",
+  "when": "Just found: 8 items since the last full inventory, scored as they came in",
   "items": [
    {
-    "t": "Nothing set, unique or rare among them yet",
+    "t": "7:18 PM  Smoke Field Plate (item): an upgrade for her - in her best outfit",
     "done": true
    }
   ]
@@ -207,40 +207,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, dex +11, fcr +10, mf -13",
+    "t": "Swap Scintillating Ring for Raven Turn Ring: poison -14, fcr +10, dex +11, light -14, fire -14, mf +6, cold -14, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Demon Hold Demonhide Gloves: mf +8, cold -5, fire +14, fcr -20",
+    "t": "Swap Ring of Fortune for Raven Frost Ring: dex +18, mana +40, mf -19",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Corpse Shroud Templar Coat: cold +8, poison -10, light +10, fire -10",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Chance Guards Chain Gloves: fcr -20, cold -30, gold +200, mf +31",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
-    "done": false
-   }
-  ]
- },
- {
-  "when": "Worth making (permanent, waits for the owner)",
-  "items": [
-   {
-    "t": "Wealth runeword (Lem Ko Tir): +36.5% better. NO BASE YET: needs a 3-socket armor",
+    "t": "Swap Darkglow Ring Mail for Smoke Field Plate: enr +10, poison +40, light +40, fire +40, cold +40, fhr +20",
     "done": false
    },
    {
-    "t": "Duress runeword (Shael Um Thul): +33.0% better. NO BASE YET: needs a 3-socket armor",
-    "done": false
-   },
-   {
-    "t": "Prudence runeword (Mal Tir): +28.4% better. Make it in Field Plate @ shared p7 (4,3)",
-    "done": false
-   },
-   {
-    "t": "Spirit runeword (Tal Thul Ort Amn): +28.0% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    }
   ]
@@ -298,6 +281,10 @@
     "done": false
    },
    {
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +46.7% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
     "t": "Wizardspike (unique, Bone Knife): +42.5% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
@@ -310,27 +297,23 @@
     "done": false
    },
    {
+    "t": "Kira's Guardian (unique, Tiara): +40.6% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
+    "t": "Highlord's Wrath (unique, Amulet): +39.8% better. Lightning Resist +35%, +20% Attack Speed, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "done": false
+   },
+   {
     "t": "Duriel's Shell (unique, Cuirass): +38.6% better. +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Resist +50%, Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Que-Hegan's Wisdon (unique, Mage Plate): +34.5% better. +20% Faster Cast Rate, +3 Mana after each Kill, Magic Damage Reduced by 6-10, +15 Energy, +20% Faster Hit Recovery, +140 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +38.2% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +34.3% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Goldskin (unique, Full Plate Mail): +31.9% better. +120-150% Enhanced Defense, All Resistances +35, Attacker Takes Damage of 10, +2 Light Radius, +100% Gold Find Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Kira's Guardian (unique, Tiara): +31.4% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
-    "done": false
-   },
-   {
-    "t": "Metalgrid (unique, Amulet): +30.6% better. +300-350 Defense, All Resistances +25-35, +400-450 Attack Rating Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Wartraveler (unique, Battle Boots): +36.6% better. +10 Vitality, +10 Strength, +30-50% Magic Find, +25% Faster Run/Walk, +150-190% Enhanced Defense, Attacker Takes Damage  Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -344,6 +327,10 @@
    },
    {
     "t": "Swap his helm: Undead Crown Crown for Hwanin's Splendor Grand Crown",
+    "done": false
+   },
+   {
+    "t": "Swap his armor: Smoke Field Plate for Smoke Field Plate",
     "done": false
    },
    {
@@ -392,55 +379,55 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (218 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Zeal / Smite Paladin: weapon Ethereal Edge Silver-edged Axe (341 avg weapon damage, 165% damage, 25% attack speed); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Zeal / Smite Paladin: weapon Ethereal Edge Silver-edged Axe (341 avg weapon damage, 165% damage, 25% attack speed); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Hawkmail Scale Mail (cannot be frozen); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Javelin Amazon: weapon Grinding Matriarchal Javelin of Regeneration (+3 skills, 74 avg weapon damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield Spike Thorn Blade Barrier (18% damage reduced, 30% hit recovery); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
+    "t": "Blizzard Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Smoke Field Plate (20% hit recovery, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast); shield Tiamat's Rebuke Dragon Shield (all resists +32)",
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Fire Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Smoke Field Plate (20% hit recovery, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Lightning Sorceress: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Smoke Field Plate (20% hit recovery, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Smoke Field Plate (20% hit recovery, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Summon Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Summon Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Smoke Field Plate (20% hit recovery, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Bone Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Bone Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Smoke Field Plate (20% hit recovery, all resists +50); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Hammer Paladin: armor Ormus' Robes Dusk Shroud (20% cast); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); weapon Spectral Shard Blade (50% cast, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Hammer Paladin: armor Smoke Field Plate (20% hit recovery, all resists +50); shield Cruel Aegis Akaran Targe (+1 skills, all resists +32); weapon Spectral Shard Blade (50% cast, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Trap Assassin: weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); armor Ormus' Robes Dusk Shroud (20% cast); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Trap Assassin: armor Smoke Field Plate (20% hit recovery, all resists +50); weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); shield Tiamat's Rebuke Dragon Shield (all resists +32); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    }
   ]
