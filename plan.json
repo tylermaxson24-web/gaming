@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 1:30 AM)",
+  "when": "Her numbers now (Dec 15, 1:31 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 179 sold for 993,236 gold (newest first)",
+  "when": "Sold log: 181 sold for 994,551 gold (newest first)",
   "items": [
+   {
+    "t": "1:30 AM  SOLD Hunter's Bow of Regeneration for 610 gold - it had: Replenish Life +3",
+    "done": true
+   },
+   {
+    "t": "1:30 AM  SOLD Deadly Brandistock for 705 gold - it had: +28% Enhanced Damage",
+    "done": true
+   },
    {
     "t": "1:28 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Master's Spetum of Butchery (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +102% Enhanced Damage, +34 to Maximum Damage, +225 to At",
     "done": false
@@ -187,19 +195,11 @@
    {
     "t": "9:54 PM  KEPT Commander's Gothic Shield of Blocking (skill bonus) - +2 to Offensive Auras (Paladin Only), +15% Faster Block Rate, 10% Increased Chance of Blocking",
     "done": false
-   },
-   {
-    "t": "9:53 PM  SOLD Large Siege Bow of Measure for 2,624 gold - it had: +3 to Minimum Damage",
-    "done": true
-   },
-   {
-    "t": "9:51 PM  SOLD Warrior's Broad Sword for 913 gold - it had: +33% Enhanced Damage, +45 to Attack Rating",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 20 items since the last full inventory, scored as they came in",
+  "when": "Just found: 22 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:20 AM  Glyph Emblem Unraveller Head (rare): kept in the shared box",
@@ -259,23 +259,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, cold +20, life +15",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: life +15, skills -2, cold +20",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, cold -1, poison -14, fire -14, mf +15, life +6",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, life +6, poison -14, cold -1, fire -14, mf +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, fcr +10, fire +22, str +1, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, fcr +10, str +1, mf -19, fire +22",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: str -25, light -21, mana +20, cold +10, poison +10, fire -18",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: mana +20, light -21, poison +10, cold +10, fire -18, str -25",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
@@ -283,11 +283,11 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, light -2, cold +3, poison -2, fire -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, poison -2, cold +3, fire -2, str +10",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, fcr +30, fire -6, skills +1, cold +20, poison +20, mf +24",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, poison +20, cold +20, fcr +30, mf +24, skills +1, fire -6",
     "done": false
    }
   ]
