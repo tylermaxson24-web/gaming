@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:09 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:15 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:11 PM)",
+  "when": "Her numbers now (Dec 14, 8:15 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -36,6 +36,10 @@
  {
   "when": "Sold log: 249 sold for 1,267,103 gold (newest first)",
   "items": [
+   {
+    "t": "8:13 PM  KEPT Crimson Mage Plate (priced 30,000 or more) - Fire Resist +10%",
+    "done": false
+   },
    {
     "t": "8:11 PM  SOLD Short War Bow of Butchery for 1,705 gold - it had: +31 to Maximum Damage",
     "done": true
@@ -191,16 +195,24 @@
    {
     "t": "3:32 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Iron Cinquedeas of the Vampire (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +37 to Attack Rating, 8% Mana stolen per hit",
     "done": false
-   },
-   {
-    "t": "3:30 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Morning Star of the Vampire (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 9% Mana stolen per hit, +50% Damage to Undead",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 41 items since the last full inventory, scored as they came in",
+  "when": "Just found: 47 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:14 PM  Fiend Chant Gothic Staff (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:14 PM  Shadow Slippers Scarabshell Boots (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:14 PM  Imp Bite Scissors Katar (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "8:11 PM  Soul Reaver Giant Axe (rare): kept in the shared box",
     "done": false
@@ -288,18 +300,6 @@
    {
     "t": "7:37 PM  Civerb's Ward Large Shield (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "8:08 PM  Chromatic Ire Cedar Staff (unique): best in the stash for: Blizzard Sorceress, Fire Sorceress, Lightning Sorceress",
-    "done": false
-   },
-   {
-    "t": "8:02 PM  Deathspade Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "7:59 PM  Demon Limb Tyrant Club (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -307,31 +307,31 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, skills -2, mana +38, mf +23",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, mf +23, poison +38, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, fire -14, life +6, light +15, cold -1, mf +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, fire -14, mf +15, life +6, cold -1, poison -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mana +24, mf -19, str +1, fcr +10",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, str +1, mana +24, fire +22, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +10, fire +10, light +10, mf +24, skills +1, cold +10, fcr +30",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, cold +10, poison +10, skills +1, light +10, fire +10, fcr +30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, fire -2, light -2, cold +3, str +10",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, fire -2, cold +3, str +10, poison -2",
     "done": false
    }
   ]
