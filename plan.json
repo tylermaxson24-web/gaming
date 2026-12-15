@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:46 PM)",
+  "when": "Her numbers now (Dec 15, 3:49 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 73 items since the last full inventory, scored as they came in",
+  "when": "Just found: 77 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:37 PM  Raven Gnash Axe (rare): kept in the shared box",
@@ -232,10 +232,6 @@
    {
     "t": "3:19 PM  Viper Cloak Scale Mail (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "3:16 PM  Storm Touch Vampirebone Gloves (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -243,15 +239,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mf +6, dex -7, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, fcr +10, dex -7, mana +3",
     "done": false
    }
   ]
