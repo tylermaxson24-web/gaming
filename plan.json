@@ -13,7 +13,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:11 AM)",
+  "when": "Her numbers now (Dec 15, 6:13 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -30,8 +30,12 @@
   ]
  },
  {
-  "when": "Sold log: 201 sold for 1,240,235 gold (newest first)",
+  "when": "Sold log: 202 sold for 1,275,235 gold (newest first)",
   "items": [
+   {
+    "t": "6:12 AM  SOLD Aegis of the Ox for 35,000 gold - it had: +8 to Strength",
+    "done": true
+   },
    {
     "t": "5:23 AM  SOLD Glorious Shako for 35,000 gold - it had: +42% Enhanced Defense",
     "done": true
@@ -187,15 +191,11 @@
    {
     "t": "1:28 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Master's Spetum of Butchery (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +102% Enhanced Damage, +34 to Maximum Damage, +225 to At",
     "done": false
-   },
-   {
-    "t": "1:27 AM  SOLD Jagged Hunter's Bow of the Icicle for 917 gold - it had: +1 to Maximum Damage, Adds 1-4 cold damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 32 items since the last full inventory, scored as they came in",
+  "when": "Just found: 33 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:07 AM  Raven Visor Great Helm (rare): kept in the shared box",
@@ -247,23 +247,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: life +15, skills -2, cold +20",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, life +15, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, light +15, fire -14, life +6, cold -1, poison -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, light +15, cold -1, life +6, poison -14, fire -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, mf -19, fire +22, mana +24, str +1",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, str +1, mf -19, fcr +10, fire +22",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: fire -18, light -21, poison +10, mana +20, str -25, cold +10",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: mana +20, light -21, cold +10, str -25, poison +10, fire -18",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
@@ -271,7 +271,7 @@
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, skills +1, cold +20, mf +24, light -5, fire -6, poison +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: light -5, cold +20, skills +1, poison +20, mf +24, fcr +30, fire -6",
     "done": false
    }
   ]
