@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:48 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:55 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 1:54 AM)",
+  "when": "Her numbers now (Dec 15, 1:55 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -199,8 +199,20 @@
   ]
  },
  {
-  "when": "Just found: 52 items since the last full inventory, scored as they came in",
+  "when": "Just found: 58 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "1:54 AM  Brimstone Thirst Crystal Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:53 AM  Cruel Needle Long Sword (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "1:53 AM  Pain Horn Full Helm (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "1:52 AM  Skull Guard Defender (rare): kept in the shared box",
     "done": false
@@ -262,6 +274,10 @@
     "done": false
    },
    {
+    "t": "1:54 AM  Sigon's Shelter Gothic Plate (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "1:50 AM  Sander's Riprap Heavy Boots (set): kept in the shared box",
     "done": false
    },
@@ -284,18 +300,6 @@
    {
     "t": "1:50 AM  Saracen's Chance Amulet (unique): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "1:20 AM  Deathspade Axe (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:19 AM  Venom Ward Breast Plate (unique): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "1:10 AM  Darkglow Ring Mail (unique): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -303,23 +307,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: life +15, cold +20, skills -2",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: cold +20, life +15, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, life +6, cold -1, mf +15, poison -14, fire -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, mf +15, cold -1, life +6, light +15, fire -14",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fcr +10, mana +24, fire +22, str +1, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mf -19, mana +24, fire +22, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: str -25, light -21, cold +10, mana +20, poison +10, fire -18",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, cold +10, light -21, fire -18, mana +20, str -25",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
@@ -327,11 +331,11 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, light -2, cold +3, poison -2, fire -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, cold +3, light -2, str +10, fire -2",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fcr +30, cold +20, skills +1, poison +20, fire -6, light -5, mf +24",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, cold +20, skills +1, mf +24, light -5, fire -6, fcr +30",
     "done": false
    }
   ]
@@ -602,7 +606,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x4, Diamond x12, Emerald x6, Flawed Amethyst x3, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x6, Chipped Diamond x4, Chipped Ruby x4, Chipped Topaz x5, Diamond x12, Emerald x6, Flawed Amethyst x3, Flawed Diamond x4: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
