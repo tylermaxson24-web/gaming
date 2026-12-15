@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:16 AM)",
+  "when": "Her numbers now (Dec 15, 4:17 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -307,23 +307,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mf +23, mana +38, poison +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mf +23, poison +38, mana +38, skills -2",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, fcr +10, mf -13, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mana +43, mf -13, dex +11, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, light -5, fire -6, skills +1, fcr +30, mf +24, poison +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: cold +20, light -5, skills +1, mf +24, fcr +30, fire -6, poison +20",
     "done": false
    }
   ]
