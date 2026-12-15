@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:09 PM)",
+  "when": "Her numbers now (Dec 15, 6:10 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 95 items since the last full inventory, scored as they came in",
+  "when": "Just found: 97 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:09 PM  Eagle Gyre Jared's Stone (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:09 PM  Viper Bite Great Sword (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:04 PM  Fiend Spell War Staff (rare): kept in the shared box",
     "done": false
@@ -259,7 +267,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
@@ -267,7 +275,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mana +3, dex -7, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mana +3, mf +6",
     "done": false
    }
   ]
