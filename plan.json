@@ -21,8 +21,12 @@
   ]
  },
  {
-  "when": "Sold log: 203 sold for 1,310,235 gold (newest first)",
+  "when": "Sold log: 204 sold for 1,345,235 gold (newest first)",
   "items": [
+   {
+    "t": "6:32 AM  SOLD Loricated Mail of Strength for 35,000 gold - it had: +2 to Strength",
+    "done": true
+   },
    {
     "t": "6:31 AM  SOLD Viridian Wire Fleece for 35,000 gold - it had: Poison Resist +12%",
     "done": true
@@ -178,15 +182,11 @@
    {
     "t": "1:30 AM  SOLD Hunter's Bow of Regeneration for 610 gold - it had: Replenish Life +3",
     "done": true
-   },
-   {
-    "t": "1:30 AM  SOLD Deadly Brandistock for 705 gold - it had: +28% Enhanced Damage",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 18 items since the last full inventory, scored as they came in",
+  "when": "Just found: 20 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:29 AM  Eagle Bite Spiculum (rare): kept in the shared box",
@@ -210,11 +210,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, mana +43, fcr +10, dex +11",
+    "t": "Swap Ring of Fortune for Raven Turn Ring: mf -13, dex +11, fcr +10, mana +43",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
