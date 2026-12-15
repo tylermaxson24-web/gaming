@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:37 PM)",
+  "when": "Her numbers now (Dec 15, 3:40 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 150 sold for 1,597,814 gold (newest first)",
+  "when": "Sold log: 151 sold for 1,632,814 gold (newest first)",
   "items": [
+   {
+    "t": "3:39 PM  SOLD Corona of Energy for 35,000 gold - it had: +2 to Energy",
+    "done": true
+   },
    {
     "t": "3:34 PM  SOLD Aegis of Thawing for 35,000 gold - it had: Half Freeze Duration",
     "done": true
@@ -183,15 +187,11 @@
    {
     "t": "4:18 AM  SOLD Strange Lochaber Axe for 1,660 gold - it had: +179 to Attack Rating",
     "done": true
-   },
-   {
-    "t": "4:14 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Short Spear of Alacrity (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +20% Increased Attack Speed",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 55 items since the last full inventory, scored as they came in",
+  "when": "Just found: 59 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:37 PM  Raven Gnash Axe (rare): kept in the shared box",
@@ -271,15 +271,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, mf +6, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, mf +6, fcr +10",
     "done": false
    }
   ]
@@ -294,7 +294,7 @@
   ]
  },
  {
-  "when": "Runewords she can make today: 32 of 78 in the game",
+  "when": "Runewords she can make today: 33 of 78 in the game",
   "items": [
    {
     "t": "Ancient's Pledge (Ral Ort Tal)",
