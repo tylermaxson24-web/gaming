@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:20 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:27 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:25 PM)",
+  "when": "Her numbers now (Dec 15, 12:27 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 62 items since the last full inventory, scored as they came in",
+  "when": "Just found: 68 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:24 PM  Ghoul Stinger Balanced Knife (rare): kept in the shared box",
@@ -272,18 +272,6 @@
    {
     "t": "11:58 AM  Bramble Fist Quhab (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "12:19 PM  Cathan's Seal Ring (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:13 PM  Sigon's Sabot Greaves (set): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:13 PM  Naj's Circlet Circlet (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -291,27 +279,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: light -3, poison -14, enr +14, gold +38, fire -14, mana +30, cold -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: enr +14, poison -14, gold +38, light -3, mana +30, fire -14, cold -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, light -26, poison +5, fire -23, mana +15, cold +5, str -25",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, str -25, poison +5, light -26, mana +15, fire -23, cold +5",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fhr +20, poison +30, fcr -30, mf -24, light +30, skills -1, enr +10, fire +30, cold +30",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: enr +10, skills -1, light +30, cold +30, fcr -30, poison +30, mf -24, fire +30, fhr +20",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mana +3, mf +6, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
     "done": false
    }
   ]
