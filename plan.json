@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:44 PM)",
+  "when": "Her numbers now (Dec 15, 5:47 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 136 sold for 1,722,183 gold (newest first)",
+  "when": "Sold log: 135 sold for 1,704,359 gold (newest first)",
   "items": [
+   {
+    "t": "5:46 PM  KEPT Blade Barrier of Negation (a stat worth keeping) - Magic Damage Reduced by 6",
+    "done": false
+   },
    {
     "t": "5:31 PM  SOLD Russet Shako of Brilliance for 35,000 gold - it had: +8 to Energy, Fire Resist +17%",
     "done": true
@@ -183,15 +187,11 @@
    {
     "t": "4:26 AM  SOLD Breast Plate of Equilibrium for 11,255 gold - it had: +17% Faster Hit Recovery",
     "done": true
-   },
-   {
-    "t": "4:26 AM  KEPT Pure Brandistock of Burning (ethereal) - +123% Damage to Undead, +87 to Attack Rating against Unde",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 40 items since the last full inventory, scored as they came in",
+  "when": "Just found: 46 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:43 PM  Havoc Impaler Harpoon (rare): kept in the shared box",
@@ -267,15 +267,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, mana +3, dex -7, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mana +3, mf +6",
     "done": false
    }
   ]
