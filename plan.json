@@ -1,23 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 9:14 PM)",
-  "items": [
-   {
-    "t": "skill bonus +4 (was +5)",
-    "done": false
-   },
-   {
-    "t": "magic find 89 (was 105)",
-    "done": false
-   },
-   {
-    "t": "mercenary dead, revive 50000 not affordable",
-    "done": false
-   }
-  ]
- },
- {
-  "when": "Her numbers now (Dec 14, 9:14 PM)",
+  "when": "Her numbers now (Dec 14, 9:17 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,173 +17,21 @@
   ]
  },
  {
-  "when": "Sold log: 249 sold for 1,267,103 gold (newest first)",
+  "when": "Selling is on - nothing sold yet",
   "items": [
    {
-    "t": "9:10 PM  KEPT Hawk Branded Hyperion of Equilibrium (skill bonus) - +2 to Combat Skills (Paladin Only), +17% Faster Hit Recovery, Ethereal (Cannot be Repaired)",
+    "t": "Only plain blue weapons and armor picked up that game can be sold. Every sale will be listed here with its stats.",
     "done": false
-   },
-   {
-    "t": "8:41 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Cruel Lochaber Axe (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +203% Enhanced Damage",
-    "done": false
-   },
-   {
-    "t": "8:29 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Fiery Short Spear of the Bat (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - Adds 17-38 fire damage, 5% Mana stol",
-    "done": false
-   },
-   {
-    "t": "8:29 PM  KEPT Heater of Warding (a stat worth keeping) - Magic Damage Reduced by 1",
-    "done": false
-   },
-   {
-    "t": "8:23 PM  KEPT Monk's Morning Star of the Ox (skill bonus) - +1 to Paladin Skill Levels, +9 to Strength, +50% Damage to Undead",
-    "done": false
-   },
-   {
-    "t": "8:23 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Scythe of Swiftness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +30% Increased Attack Speed",
-    "done": false
-   },
-   {
-    "t": "8:13 PM  KEPT Crimson Mage Plate (priced 30,000 or more) - Fire Resist +10%",
-    "done": false
-   },
-   {
-    "t": "8:11 PM  SOLD Short War Bow of Butchery for 1,705 gold - it had: +31 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "8:06 PM  SOLD Sharp Composite Bow for 473 gold - it had: +15% Enhanced Damage, +16 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "8:06 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Long War Bow of the Leech (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 4% Life stolen per hit",
-    "done": false
-   },
-   {
-    "t": "7:59 PM  SOLD Meteoric Giant Sword of Flame for 1,663 gold - it had: +125 to Attack Rating, Adds 1-2 fire damage",
-    "done": true
-   },
-   {
-    "t": "7:46 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Rondel of Alacrity (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +20% Increased Attack Speed",
-    "done": false
-   },
-   {
-    "t": "7:39 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Flamberge of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed",
-    "done": false
-   },
-   {
-    "t": "7:37 PM  SOLD Ocher Wire Fleece for 35,000 gold - it had: Lightning Resist +20%",
-    "done": true
-   },
-   {
-    "t": "7:36 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold) Cruel Dirk (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +229% Enhanced Damage",
-    "done": false
-   },
-   {
-    "t": "7:22 PM  KEPT Rainbow Dragon Shield of Maiming (priced 30,000 or more) - +4 to Maximum Damage, All Resistances +10",
-    "done": false
-   },
-   {
-    "t": "6:54 PM  SOLD Demonhide Armor of Accuracy for 24,370 gold - it had: +6 to Dexterity",
-    "done": true
-   },
-   {
-    "t": "6:54 PM  KEPT Ancient Armor of Charged Bolt (priced 30,000 or more) - 10% Chance to cast level 3 Charged Bolt when struck",
-    "done": false
-   },
-   {
-    "t": "5:57 PM  KEPT Ocher Sharktooth Armor (priced 30,000 or more) - Lightning Resist +17%",
-    "done": false
-   },
-   {
-    "t": "5:53 PM  SOLD Bronze Ancient Sword for 3,548 gold - it had: +13 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "4:39 PM  SOLD War Scythe of Evisceration for 2,572 gold - it had: +46 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "4:37 PM  SOLD Platinum Military Axe for 1,483 gold - it had: +120 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "4:37 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Halberd of Quickness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +40% Increased Attack Speed",
-    "done": false
-   },
-   {
-    "t": "4:36 PM  SOLD Field Plate of the Tiger for 18,111 gold - it had: +28 to Life",
-    "done": true
-   },
-   {
-    "t": "4:36 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Balanced Axe of Quickness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +40% Increased Attack Speed",
-    "done": false
-   },
-   {
-    "t": "4:33 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Poleaxe of the Locust (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 6% Life stolen per hit",
-    "done": false
-   },
-   {
-    "t": "4:31 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  War Spear of Alacrity (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +20% Increased Attack Speed",
-    "done": false
-   },
-   {
-    "t": "4:28 PM  SOLD Silver Heavy Crossbow for 3,555 gold - it had: +75 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "4:27 PM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  Balanced Knife of the Wraith (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - 6% Mana stolen per hit",
-    "done": false
-   },
-   {
-    "t": "4:26 PM  SOLD Gothic Axe of the Glacier for 16,604 gold - it had: Adds 4-6 cold damage",
-    "done": true
-   },
-   {
-    "t": "4:22 PM  SOLD Giant Sword of Thunder for 886 gold - it had: Adds 1-19 lightning damage",
-    "done": true
-   },
-   {
-    "t": "4:13 PM  KEPT Repeating Crossbow of Skill (skill bonus) - +3 to Dexterity",
-    "done": false
-   },
-   {
-    "t": "4:11 PM  SOLD Blessed Ghost Armor for 26,395 gold - it had: +62% Enhanced Defense",
-    "done": true
-   },
-   {
-    "t": "4:10 PM  SOLD Ancient Shield of Charged Bolt for 24,424 gold - it had: 12% Chance to cast level 4 Charged Bolt when struck",
-    "done": true
-   },
-   {
-    "t": "4:04 PM  SOLD Soldier's Military Axe of Gore for 1,434 gold - it had: +42% Enhanced Damage, +8 to Maximum Damage, +67 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "3:59 PM  SOLD Broad Axe of Restoration for 959 gold - it had: Repairs 1 durability in 20 seconds",
-    "done": true
-   },
-   {
-    "t": "3:57 PM  SOLD Jade Skull Cap of Self-Repair for 510 gold - it had: Poison Resist +22%, Repairs 1 durability in 33 seconds",
-    "done": true
-   },
-   {
-    "t": "3:56 PM  SOLD Gothic Bow of Butchery for 7,568 gold - it had: +34 to Maximum Damage",
-    "done": true
-   },
-   {
-    "t": "3:56 PM  KEPT Guardian's Bone Shield of Maiming (skill bonus) - +3 to Defensive Auras (Paladin Only), +3 to Maximum Damage",
-    "done": false
-   },
-   {
-    "t": "3:45 PM  SOLD Victorious Siege Crossbow for 4,406 gold - it had: +2 to Mana after each Kill",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 12 items since the last full inventory, scored as they came in",
+  "when": "Just found: 15 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "9:16 PM  Viper Razor Sabre (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "9:13 PM  Demon Bar Flail (rare): kept in the shared box",
     "done": false
@@ -235,31 +66,31 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, mf +23, skills -2, poison +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mana +38, poison +38, skills -2, mf +23",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, mf +15, light +15, cold -1, fire -14, poison -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, life +6, cold -1, light +15, poison -14, mf +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, mf -19, fcr +10, str +1, fire +22",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mana +24, mf -19, str +1, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, fcr +30, skills +1, light +10, cold +10, fire +10, poison +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, poison +10, mf +24, cold +10, light +10, skills +1, fcr +30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, str +10, cold +3, fire -2, poison -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, cold +3, light -2, poison -2, str +10",
     "done": false
    }
   ]
