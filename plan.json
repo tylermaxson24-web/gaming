@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 7:51 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 7:55 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,15 +13,11 @@
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
-   },
-   {
-    "t": "belt has 1 healing potions",
-    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 7:52 PM)",
+  "when": "Her numbers now (Dec 14, 7:55 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -255,23 +251,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mana +38, poison +38, mf +23",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mana +38, skills -2, mf +23",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, cold -1, light +15, life +6, poison -14, mf +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, poison -14, cold -1, life +6, mf +15, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mana +24, str +1, fcr +10, mf -19",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, fcr +10, str +1, mf -19, mana +24",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, skills +1, light +10, fcr +30, cold +10, poison +10, mf +24",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, fcr +30, mf +24, poison +10, cold +10, skills +1, light +10",
     "done": false
    },
    {
@@ -279,7 +275,7 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, cold +3, light -2, str +10, poison -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, poison -2, cold +3, str +10, light -2",
     "done": false
    }
   ]
