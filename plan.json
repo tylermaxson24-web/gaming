@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:16 PM)",
+  "when": "Her numbers now (Dec 15, 6:19 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 113 items since the last full inventory, scored as they came in",
+  "when": "Just found: 118 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:18 PM  Hailstone Stinger Long War Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:15 PM  Bramble Thirst Ancient Sword (rare): kept in the shared box",
     "done": false
@@ -272,14 +276,6 @@
    {
     "t": "5:50 PM  Death Claw Battle Cestus (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "5:48 PM  Shadow Spike Dimensional Blade (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:47 PM  Eagle Visage Hunter's Guise (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -287,7 +283,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
     "done": false
    },
    {
@@ -295,7 +291,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, fcr +10, mana +3, dex -7",
     "done": false
    }
   ]
