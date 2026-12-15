@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 4:28 PM)",
+  "when": "Her numbers now (Dec 15, 4:31 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 146 sold for 1,647,101 gold (newest first)",
+  "when": "Sold log: 143 sold for 1,642,321 gold (newest first)",
   "items": [
    {
     "t": "4:18 PM  SOLD Lizard's Hydraskull of the Jackal for 35,000 gold - it had: +4 to Life, +5 to Mana",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 16 items since the last full inventory, scored as they came in",
+  "when": "Just found: 23 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "4:30 PM  Death Bite Claws (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "4:21 PM  Hailstone Impaler War Javelin (rare): kept in the shared box",
     "done": false
@@ -215,19 +219,19 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, poison -14, mf +15, fire -14, light +15, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, cold -1, poison -14, mf +15, fire -14, light +15",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Dread Touch Ring: fcr +10, str +1, dex -18, fire +22, mana -16",
+    "t": "Swap Raven Frost Ring for Dread Touch Ring: mana -16, dex -18, fire +22, fcr +10, str +1",
     "done": false
    }
   ]
