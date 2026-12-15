@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 3:30 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:37 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:36 PM)",
+  "when": "Her numbers now (Dec 15, 3:37 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 49 items since the last full inventory, scored as they came in",
+  "when": "Just found: 55 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:37 PM  Raven Gnash Axe (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "3:37 PM  Viper Rock Small Shield (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:34 PM  Gale Slayer Broad Axe (rare): kept in the shared box",
     "done": false
@@ -252,6 +260,10 @@
    {
     "t": "3:30 PM  Angelic Wings Amulet (set): kept in the shared box",
     "done": false
+   },
+   {
+    "t": "3:37 PM  The Scalper Francisca (unique): kept in the shared box",
+    "done": false
    }
   ]
  },
@@ -259,7 +271,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
@@ -267,7 +279,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, dex -7, mf +6, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, mf +6, dex -7",
     "done": false
    }
   ]
@@ -534,7 +546,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x20, Ith x16, Nef x8, Ort x28, Ral x19, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x20, Ith x16, Nef x8, Ort x28, Ral x20, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
