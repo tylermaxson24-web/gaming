@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 7:55 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 7:57 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -13,11 +13,15 @@
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
+   },
+   {
+    "t": "belt has 0 healing potions",
+    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 7:55 PM)",
+  "when": "Her numbers now (Dec 14, 7:58 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -251,31 +255,31 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: poison +38, mana +38, skills -2, mf +23",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: mf +23, mana +38, poison +38, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, poison -14, cold -1, life +6, mf +15, light +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, fire -14, light +15, poison -14, life +6, cold -1",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, fcr +10, str +1, mf -19, mana +24",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mf -19, fire +22, str +1, mana +24, fcr +10",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire +10, fcr +30, mf +24, poison +10, cold +10, skills +1, light +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, fire +10, light +10, poison +10, skills +1, fcr +30, cold +10",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, poison -2, cold +3, str +10, light -2",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, fire -2, light -2, poison -2, cold +3",
     "done": false
    }
   ]
