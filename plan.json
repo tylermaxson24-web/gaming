@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 1:22 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:25 AM)",
   "items": [
    {
     "t": "a worn piece is at 13% durability",
@@ -13,15 +13,11 @@
    {
     "t": "magic find 89 (was 105)",
     "done": false
-   },
-   {
-    "t": "mercenary dead",
-    "done": false
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 1:22 AM)",
+  "when": "Her numbers now (Dec 15, 1:26 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -38,7 +34,7 @@
   ]
  },
  {
-  "when": "Sold log: 181 sold for 993,942 gold (newest first)",
+  "when": "Sold log: 179 sold for 990,969 gold (newest first)",
   "items": [
    {
     "t": "1:20 AM  SOLD Jagged Spetum of Venom for 4,043 gold - it had: +15% Enhanced Damage, +21 poison damage over 4 seconds",
@@ -263,35 +259,35 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: skills -2, cold +20, life +15",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: life +15, cold +20, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, cold -1, fire -14, poison -14, life +6, mf +15",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, life +6, cold -1, fire -14, poison -14, light +15",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, fcr +10, mf -19, mana +24, str +1",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, mf -19, fcr +10, str +1, fire +22",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: mana +20, light -21, cold +10, fire -18, str -25, poison +10",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: mana +20, cold +10, str -25, fire -18, poison +10, light -21",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mana -13, cold -23, mf -16",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mana -13, mf -16, cold -23",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, cold +3, fire -2, poison -2, str +10",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: cold +3, str +10, fire -2, poison -2, light -2",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, light -5, fire -6, fcr +30, mf +24, cold +20, poison +20",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: mf +24, cold +20, light -5, skills +1, fcr +30, fire -6, poison +20",
     "done": false
    }
   ]
