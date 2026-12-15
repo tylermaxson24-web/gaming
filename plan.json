@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 5:52 PM)",
+  "when": "Her numbers now (Dec 15, 5:53 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 53 items since the last full inventory, scored as they came in",
+  "when": "Just found: 56 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "5:50 PM  Death Claw Battle Cestus (rare): kept in the shared box",
@@ -283,15 +283,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, fcr +10, mf +6, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, fcr +10, mana +3, mf +6",
     "done": false
    }
   ]
