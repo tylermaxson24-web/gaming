@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 11:07 AM)",
+  "when": "Her numbers now (Dec 15, 11:10 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 196 sold for 1,477,574 gold (newest first)",
+  "when": "Sold log: 195 sold for 1,474,798 gold (newest first)",
   "items": [
    {
     "t": "9:46 AM  KEPT Luna of Guarding (a stat worth keeping) - Magic Damage Reduced by 3",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 34 items since the last full inventory, scored as they came in",
+  "when": "Just found: 40 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "11:09 AM  Ghoul Quarrel Short War Bow (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "11:05 AM  Raven Rock Heater (rare): kept in the shared box",
     "done": false
@@ -259,15 +263,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: cold -14, gold +38, mana +30, poison -14, light -3, enr +14, fire -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: fire -14, cold -14, light -3, poison -14, enr +14, gold +38, mana +30",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: cold +5, mana +15, poison +5, light -26, str -25, mana regen +30, fire -23",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: str -25, mana regen +30, fire -23, cold +5, light -26, poison +5, mana +15",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, mana pct +40, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
@@ -275,11 +279,11 @@
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: mf -24, skills -1, fcr -30, light +30, enr +10, fire +30, cold +30, poison +30, fhr +20",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: fire +30, enr +10, mf -24, fhr +20, cold +30, skills -1, light +30, poison +30, fcr -30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, mana +3, fcr +10, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, dex -7, mana +3, fcr +10",
     "done": false
    }
   ]
@@ -354,11 +358,11 @@
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +7.1% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Bul Katho's Wedding Band (unique, Ring): +6.8% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Bul Katho's Wedding Band (unique, Ring): +6.8% better. +1 All Skills, 3-5% Life Stolen per Hit, +50 Stamina Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +6.3% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
@@ -570,7 +574,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x19, Ith x16, Nef x8, Ort x26, Ral x19, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x20, Ith x16, Nef x8, Ort x26, Ral x19, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
