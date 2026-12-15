@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:32 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 12:35 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:33 PM)",
+  "when": "Her numbers now (Dec 15, 12:35 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 185 sold for 1,538,742 gold (newest first)",
+  "when": "Sold log: 182 sold for 1,535,197 gold (newest first)",
   "items": [
    {
     "t": "12:14 PM  SOLD Heater of Deflecting for 35,000 gold - it had: +30% Faster Block Rate, 20% Increased Chance of Blocking",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 77 items since the last full inventory, scored as they came in",
+  "when": "Just found: 83 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "12:31 PM  Bramble Mangler Small Crescent (rare): kept in the shared box",
@@ -256,10 +256,6 @@
    {
     "t": "12:04 PM  Doom Fang Thresher (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "12:02 PM  Ghoul Brow Blood Spirit (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -267,11 +263,11 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, poison -14, fire -14, enr +14, mana +30, cold -14, light -3",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, gold +38, cold -14, light -3, fire -14, enr +14, poison -14",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, fire -23, str -25, mana +15, cold +5, mana regen +30, light -26",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: str -25, mana +15, cold +5, mana regen +30, light -26, fire -23, poison +5",
     "done": false
    },
    {
@@ -283,7 +279,7 @@
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: poison +30, mf -24, fire +30, enr +10, fcr -30, light +30, skills -1, cold +30, fhr +20",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: cold +30, fire +30, poison +30, mf -24, fcr -30, fhr +20, skills -1, light +30, enr +10",
     "done": false
    },
    {
