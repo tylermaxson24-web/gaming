@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 10:47 AM)",
+  "when": "Her numbers now (Dec 15, 10:49 AM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 108 items since the last full inventory, scored as they came in",
+  "when": "Just found: 109 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "10:47 AM  Bone Spike War Javelin (rare): best in the stash for: Javelin Amazon",
@@ -275,27 +275,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: mana +30, enr +14, fire -14, light -3, poison -14, gold +38, cold -14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: enr +14, light -3, cold -14, poison -14, gold +38, fire -14, mana +30",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana +15, fire -23, cold +5, str -25, poison +5, mana regen +30, light -26",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: light -26, str -25, cold +5, poison +5, mana regen +30, fire -23, mana +15",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: skills -1, enr +10, cold +30, fhr +20, fire +30, poison +30, fcr -30, light +30, mf -24",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: enr +10, cold +30, poison +30, skills -1, mf -24, fire +30, fhr +20, light +30, fcr -30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, fcr +10, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mf +6, dex -7, mana +3",
     "done": false
    }
   ]
