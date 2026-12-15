@@ -17,7 +17,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:00 AM)",
+  "when": "Her numbers now (Dec 15, 2:03 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -34,8 +34,16 @@
   ]
  },
  {
-  "when": "Sold log: 186 sold for 1,052,922 gold (newest first)",
+  "when": "Sold log: 187 sold for 1,087,922 gold (newest first)",
   "items": [
+   {
+    "t": "2:02 AM  SOLD Archon Plate of Precision for 35,000 gold - it had: +12 to Dexterity",
+    "done": true
+   },
+   {
+    "t": "2:02 AM  KEPT Scintillating Monarch (good resists) - All Resistances +14",
+    "done": false
+   },
    {
     "t": "1:49 AM  SOLD War Club of Blight for 7,286 gold - it had: +7 poison damage over 3 seconds, +50% Damage to Undead",
     "done": true
@@ -187,19 +195,11 @@
    {
     "t": "10:46 PM  SOLD Light Plate of Balance for 21,723 gold - it had: +10% Faster Hit Recovery",
     "done": true
-   },
-   {
-    "t": "10:23 PM  SOLD Soldier's Throwing Knife for 480 gold - it had: +44% Enhanced Damage, +70 to Attack Rating",
-    "done": true
-   },
-   {
-    "t": "10:23 PM  KEPT Brutal Executioner Sword (ethereal) - +49% Enhanced Damage, Ethereal (Cannot be Repaired)",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 63 items since the last full inventory, scored as they came in",
+  "when": "Just found: 65 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "1:54 AM  Brimstone Thirst Crystal Sword (rare): kept in the shared box",
@@ -296,10 +296,6 @@
    {
     "t": "1:13 AM  Berserker's Hatchet Double Axe (set): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "1:13 AM  Angelic Mantle Ring Mail (set): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -311,15 +307,15 @@
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: light +15, mf +15, fire -14, poison -14, cold -1, life +6",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: poison -14, cold -1, light +15, fire -14, mf +15, life +6",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: fire +22, mana +24, mf -19, str +1, fcr +10",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fcr +10, mana +24, fire +22, mf -19",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: light -21, poison +10, fire -18, str -25, cold +10, mana +20",
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: poison +10, cold +10, light -21, fire -18, str -25, mana +20",
     "done": false
    },
    {
@@ -327,15 +323,15 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mf -16, cold -23, mana -13",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: cold -23, mf -16, mana -13",
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: light -2, fire -2, str +10, poison -2, cold +3",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: poison -2, cold +3, light -2, fire -2, str +10",
     "done": false
    },
    {
-    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: fire -6, poison +20, cold +20, light -5, mf +24, skills +1, fcr +30",
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, cold +20, light -5, fcr +30, skills +1, fire -6, mf +24",
     "done": false
    }
   ]
