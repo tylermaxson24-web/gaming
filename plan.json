@@ -1,17 +1,9 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 12:56 AM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 1:06 AM)",
   "items": [
    {
-    "t": "fire resistance 74 (needs 75)",
-    "done": false
-   },
-   {
-    "t": "lightning resistance 65 (needs 75)",
-    "done": false
-   },
-   {
-    "t": "broken gear on slot 3",
+    "t": "a worn piece is at 13% durability",
     "done": false
    },
    {
@@ -25,22 +17,18 @@
    {
     "t": "mercenary dead, revive 50000 not affordable",
     "done": false
-   },
-   {
-    "t": "She is playing carefully until this is fixed: leaves fights early, no Crypt, no bosses",
-    "done": true
    }
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 12:58 AM)",
+  "when": "Her numbers now (Dec 15, 1:07 AM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
     "done": true
    },
    {
-    "t": "Resistances in Hell: fire 74, cold 55, lightning 65, poison 7 (75 is the cap)",
+    "t": "Resistances in Hell: fire 90, cold 45, lightning 80, poison -3 (75 is the cap)",
     "done": false
    },
    {
@@ -215,39 +203,22 @@
   ]
  },
  {
-  "when": "Just found: 8 items since the last full inventory, scored as they came in",
-  "items": [
-   {
-    "t": "12:53 AM  Soul Barb Great Pilum (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:50 AM  Soul Lance Partizan (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:50 AM  Stone Barb Glaive (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "12:50 AM  Tal Rasha's Adjudication Amulet (set): an upgrade for her - in her best outfit",
-    "done": true
-   }
-  ]
- },
- {
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Tal Rasha's Adjudication Amulet: mana +42, life +50, light +33",
+    "t": "Swap Seraph's Hymn Amulet for Vidala's Snare Amulet: life +15, cold +20, skills -2",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Raven Turn Ring: poison -14, mf +6, fcr +10, dex +11, mana +43, light -14, fire -14, cold -14",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: life +6, poison -14, mf +15, fire -14, light +15, cold -1",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: poison +5, mana regen +30, light -26, fire -23, str -25, cold +5, mana +15",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, mana +24, mf -19, fire +22, fcr +10",
+    "done": false
+   },
+   {
+    "t": "Swap Immortal King's Detail War Belt for Nightsmoke Belt: str -25, mana +20, poison +10, fire -18, light -21, cold +10",
     "done": false
    },
    {
@@ -255,11 +226,15 @@
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Smoke Field Plate: poison +40, enr +10, light +40, fire +40, fhr +20, cold +40",
+    "t": "Swap Raven Spur Light Plated Boots for Vidala's Fetlock Light Plated Boots: mana -13, mf -16, cold -23",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, poison -2, fire -2, light -2, cold +3",
+    "done": false
+   },
+   {
+    "t": "Swap Bramble Shroud Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +20, mf +24, fire -6, fcr +30, cold +20, light -5, skills +1",
     "done": false
    }
   ]
@@ -268,7 +243,7 @@
   "when": "Worth making (permanent, waits for the owner)",
   "items": [
    {
-    "t": "Sanctuary runeword (Ko Ko Mal): +52.3% better. Make it in Blade Barrier @ shared p10 (0,0)",
+    "t": "Spirit runeword (Tal Thul Ort Amn): +46.7% better. NO BASE YET: needs a 4-socket shield, 156 strength (Monarch)",
     "done": false
    }
   ]
@@ -322,43 +297,43 @@
   "when": "Hunting for (best finds for her, out of every unique and set item in the game)",
   "items": [
    {
-    "t": "The Oculus (unique, Swirling Crystal): +57.1% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Oculus (unique, Swirling Crystal): +46.5% better. +3 Sorceress Skills, All Resistances +20, +30% Faster Cast Rate, +20% Enhanced Defense, +20 Vitality, +20 Energy, +5 Man Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Wizardspike (unique, Bone Knife): +54.7% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Mara's Kaleidoscope (unique, Amulet): +39.2% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Mara's Kaleidoscope (unique, Amulet): +54.3% better. +2 All Skills, All Resistances +20-30, +5 Strength, +5 Dexterity, +5 Vitality, +5 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Kira's Guardian (unique, Tiara): +37.9% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Harlequin Crest (unique, Shako): +50.6% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Wizardspike (unique, Bone Knife): +33.9% better. Regenerate Mana 15%, +15% Maximum Mana, All Resistances +75, +50% Faster Cast Rate Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Kira's Guardian (unique, Tiara): +49.8% better. +50-120 Defense, All Resistances +50-70, Cannot Be Frozen, +20% Faster Hit Recovery Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Adjudication (set piece, Amulet): +33.8% better. Lightning Resist +33%, +2 Sorceress Skills, +50 Life, +42 Mana Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Telling of Beads (set piece, Amulet): +47.4% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Harlequin Crest (unique, Shako): +33.6% better. +2 All Skills, +50% Magic Find, Damage Reduced by 10%, +2 Strength, +2 Dexterity, +2 Vitality, +2 Energy Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Duriel's Shell (unique, Cuirass): +44.7% better. +15 Strength, +160-200% Enhanced Defense, Fire Resist +20%, Lightning Resist +20%, Poison Resist +20%, Cold Resist +50%, Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "The Stone of Jordan (unique, Ring): +32.1% better. +20 Mana, +25% Maximum Mana, +1 All Skills Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Arachnid Mesh (unique, Spiderweb Sash): +43.0% better. +90-120% Enhanced Defense, +20% Faster Cast Rate, +1 All Skills, Slows Target by 10%, +5% Maximum Mana Drops from: only champion and unique packs where she farms now, or act bosses.",
+    "t": "Saracen's Chance (unique, Amulet): +28.9% better. All Resistances +15-25, +12 Strength, +12 Dexterity, +12 Energy, +12 Vitality Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Saracen's Chance (unique, Amulet): +42.8% better. All Resistances +15-25, +12 Strength, +12 Dexterity, +12 Energy, +12 Vitality Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Telling of Beads (set piece, Amulet): +27.6% better. Poison Resist +35-50%, +1 All Skills, Cold Resist +18%, Attacker Takes Damage of 8-10 Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    },
    {
-    "t": "Wartraveler (unique, Battle Boots): +41.9% better. +10 Vitality, +10 Strength, +30-50% Magic Find, +25% Faster Run/Walk, +150-190% Enhanced Defense, Attacker Takes Damage  Drops from: any monster where she farms now (Mausoleum, Crypt).",
+    "t": "Tal Rasha's Howling Wind (set piece, Lacquered Plate): +27.1% better. Requirements -60%, Magic Damage Reduced by 15, +88% Magic Find, Cold Resist +40%, Fire Resist +40%, Lightning Resist +40 Needs 208 strength. Drops from: any monster where she farms now (Mausoleum, Crypt).",
     "done": false
    }
   ]
@@ -440,15 +415,15 @@
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Cold Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Tal Rasha's Adjudication Amulet (+2 skills, 50 life, resists up to +33); helm Gale Horn Coronet (+2 skills, 20% cast)",
+    "t": "Blizzard Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Cold Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Gale Horn Coronet (+2 skills, 20% cast)",
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Fire Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Tal Rasha's Adjudication Amulet (+2 skills, 50 life, resists up to +33); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Fire Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Fire Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Lightning Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Tal Rasha's Adjudication Amulet (+2 skills, 50 life, resists up to +33); helm Shadow Casque Coronet (all resists +13)",
+    "t": "Lightning Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Lightning Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50); helm Shadow Casque Coronet (all resists +13)",
     "done": false
    },
    {
@@ -485,11 +460,11 @@
     "done": true
    },
    {
-    "t": "Keep Tangerine Large Charm",
+    "t": "Keep Gheed's Fortune Grand Charm",
     "done": true
    },
    {
-    "t": "Keep Gheed's Fortune Grand Charm",
+    "t": "Keep Tangerine Large Charm",
     "done": true
    },
    {
@@ -503,10 +478,6 @@
    {
     "t": "Keep Small Charm of Vita",
     "done": true
-   },
-   {
-    "t": "To the shared box: Large Charm of Storms - does nothing for her",
-    "done": false
    }
   ]
  },
