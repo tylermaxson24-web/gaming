@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 8:00 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 8:03 PM)",
   "items": [
    {
     "t": "skill bonus +4 (was +5)",
@@ -21,7 +21,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 14, 8:01 PM)",
+  "when": "Her numbers now (Dec 14, 8:03 PM)",
   "items": [
    {
     "t": "+4 to all skills, 50% faster cast, 89% magic find",
@@ -203,8 +203,20 @@
   ]
  },
  {
-  "when": "Just found: 25 items since the last full inventory, scored as they came in",
+  "when": "Just found: 30 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "8:02 PM  Rune Cowl Full Helm (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:02 PM  Storm Gnash Truncheon (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:02 PM  Havoc Spire Gnarled Staff (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:59 PM  Wraith Scalpel Battle Dart (rare): kept in the shared box",
     "done": false
@@ -254,7 +266,15 @@
     "done": false
    },
    {
+    "t": "8:02 PM  Immortal King's Forge War Gauntlets (set): kept in the shared box",
+    "done": false
+   },
+   {
     "t": "7:37 PM  Civerb's Ward Large Shield (set): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "8:02 PM  Deathspade Axe (unique): kept in the shared box",
     "done": false
    },
    {
@@ -275,23 +295,23 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mf +23, poison +38, mana +38",
+    "t": "Swap Seraph's Hymn Amulet for Entropy Beads Amulet: skills -2, mf +23, mana +38, poison +38",
     "done": false
    },
    {
-    "t": "Swap Scintillating Ring for Bone Loop Ring: fire -14, mf +15, poison -14, light +15, life +6, cold -1",
+    "t": "Swap Scintillating Ring for Bone Loop Ring: mf +15, light +15, poison -14, life +6, fire -14, cold -1",
     "done": false
    },
    {
-    "t": "Swap Ring of Fortune for Dread Touch Ring: str +1, fcr +10, fire +22, mf -19, mana +24",
+    "t": "Swap Ring of Fortune for Dread Touch Ring: mana +24, str +1, mf -19, fcr +10, fire +22",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: poison +10, fcr +30, cold +10, fire +10, skills +1, mf +24, light +10",
+    "t": "Swap Darkglow Ring Mail for Skin of the Vipermagi Serpentskin Armor: skills +1, mf +24, fcr +30, light +10, poison +10, fire +10, cold +10",
     "done": false
    },
    {
@@ -299,7 +319,7 @@
     "done": false
    },
    {
-    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: fire -2, poison -2, light -2, str +10, cold +3",
+    "t": "Swap Ancients' Pledge Hyperion for The Ward Gothic Shield: str +10, light -2, poison -2, fire -2, cold +3",
     "done": false
    }
   ]
