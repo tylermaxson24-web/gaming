@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:44 PM)",
+  "when": "Her numbers now (Dec 15, 6:45 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,8 +26,12 @@
   ]
  },
  {
-  "when": "Sold log: 123 sold for 1,701,172 gold (newest first)",
+  "when": "Sold log: 124 sold for 1,736,172 gold (newest first)",
   "items": [
+   {
+    "t": "6:45 PM  SOLD Lizard's Dusk Shroud for 35,000 gold - it had: +4 to Mana",
+    "done": true
+   },
    {
     "t": "6:36 PM  SOLD Armet of Balance for 35,000 gold - it had: +10% Faster Hit Recovery",
     "done": true
@@ -183,16 +187,20 @@
    {
     "t": "4:45 AM  SOLD Viridian Luna for 34,816 gold - it had: Poison Resist +12%",
     "done": true
-   },
-   {
-    "t": "4:29 AM  SOLD Kite Shield of the Jackal for 1,113 gold - it had: +1 to Life",
-    "done": true
    }
   ]
  },
  {
-  "when": "Just found: 32 items since the last full inventory, scored as they came in",
+  "when": "Just found: 38 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "6:44 PM  Loath Mangler War Club (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "6:43 PM  Raven Carapace Breast Plate (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "6:37 PM  Soul Badge Kite Shield (rare): kept in the shared box",
     "done": false
@@ -251,11 +259,11 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mf +7, mana -13",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mana +3, mf +6, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, dex -7, fcr +10, mana +3",
     "done": false
    }
   ]
