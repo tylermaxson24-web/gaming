@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 2:49 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 2:56 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 2:55 PM)",
+  "when": "Her numbers now (Dec 15, 2:57 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 163 sold for 1,606,653 gold (newest first)",
+  "when": "Sold log: 162 sold for 1,601,769 gold (newest first)",
   "items": [
    {
     "t": "2:51 PM  SOLD Heater of Maiming for 32,768 gold - it had: +3 to Maximum Damage",
@@ -191,8 +191,28 @@
   ]
  },
  {
-  "when": "Just found: 98 items since the last full inventory, scored as they came in",
+  "when": "Just found: 105 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "2:56 PM  Storm Rock Hyperion (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:56 PM  Skull Gutter Falchion (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:56 PM  Shadow Shield Grim Shield (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:55 PM  Havoc Quill War Dart (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "2:55 PM  Soul Thirst Hatchet Hands (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "2:52 PM  Gale Blazer Light Plated Boots (rare): kept in the shared box",
     "done": false
@@ -252,18 +272,6 @@
    {
     "t": "2:32 PM  Wraith Knuckle Sharkskin Gloves (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "2:25 PM  Dread Bite Francisca (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:25 PM  Doom Picket Hyperion Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "2:24 PM  Loath Hand Sharkskin Gloves (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -271,27 +279,27 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Scintillating Ring for Plague Touch Ring: gold +38, poison -14, mana +30, cold -14, light -3, fire -14, enr +14",
+    "t": "Swap Scintillating Ring for Plague Touch Ring: light -3, gold +38, enr +14, fire -14, poison -14, cold -14, mana +30",
     "done": false
    },
    {
-    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: str -25, mana regen +30, poison +5, mana +15, light -26, cold +5, fire -23",
+    "t": "Swap Immortal King's Detail War Belt for Lenymo Sash: mana regen +30, light -26, str -25, fire -23, poison +5, cold +5, mana +15",
     "done": false
    },
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, cold +15, mana -13",
     "done": false
    },
    {
-    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: mf -24, poison +30, cold +30, light +30, fcr -30, fhr +20, fire +30, enr +10, skills -1",
+    "t": "Swap Skin of the Vipermagi Serpentskin Armor for Smoke Field Plate: mf -24, enr +10, poison +30, fcr -30, fhr +20, skills -1, light +30, fire +30, cold +30",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mf +6, mana +3, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mf +6, fcr +10, mana +3",
     "done": false
    }
   ]
