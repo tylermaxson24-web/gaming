@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 3:21 PM)",
+  "when": "Her numbers now (Dec 15, 3:22 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 20 items since the last full inventory, scored as they came in",
+  "when": "Just found: 24 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "3:19 PM  Viper Cloak Scale Mail (rare): kept in the shared box",
@@ -227,7 +227,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, fcr -20, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
@@ -235,7 +235,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, mf +6, fcr +10",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, fcr +10, dex -7",
     "done": false
    }
   ]
