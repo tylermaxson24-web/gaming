@@ -1,6 +1,15 @@
 [
  {
-  "when": "Her numbers now (Dec 15, 3:52 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 3:53 PM)",
+  "items": [
+   {
+    "t": "magic find 94 (was 113)",
+    "done": false
+   }
+  ]
+ },
+ {
+  "when": "Her numbers now (Dec 15, 3:54 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -19,6 +28,10 @@
  {
   "when": "Sold log: 152 sold for 1,667,814 gold (newest first)",
   "items": [
+   {
+    "t": "3:54 PM  KEPT Viridian Hydraskull of the Mammoth (40+ life) - +40 to Life, Poison Resist +20%",
+    "done": false
+   },
    {
     "t": "3:52 PM  SOLD Armet of Frost Shield for 35,000 gold - it had: 5% Chance to cast level 3 Frost Nova when struck",
     "done": true
@@ -174,16 +187,16 @@
    {
     "t": "4:19 AM  SOLD Breast Plate of the Whale for 13,032 gold - it had: +83 to Life",
     "done": true
-   },
-   {
-    "t": "4:19 AM  KEPT - 11:15 AM Dec 14 after a Cruel Bastard Sword of the Lamprey was sold)  War Axe of Readiness (a strong roll (200%+ damage, 7%+ life steal, speed or magic find) - +10% Increased Attack Speed",
-    "done": false
    }
   ]
  },
  {
-  "when": "Just found: 85 items since the last full inventory, scored as they came in",
+  "when": "Just found: 88 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "3:52 PM  Fiend Prod Spiculum (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "3:50 PM  Raven Tread Greaves (rare): kept in the shared box",
     "done": false
@@ -238,15 +251,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: mana pct +40, cold -30, fcr -20",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: dex -7, mana +3, fcr +10, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, fcr +10, dex -7, mf +6",
     "done": false
    }
   ]
@@ -513,7 +526,7 @@
     "done": true
    },
    {
-    "t": "Upgrade runes: El x8, Eld x3, Eth x20, Ith x16, Nef x8, Ort x28, Ral x21, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
+    "t": "Upgrade runes: El x8, Eld x3, Eth x20, Ith x16, Nef x8, Ort x29, Ral x21, Tal x15: 3 of the same rune become the next rune (El through Ort); from Thul up it also needs a gem and from Pul up only 2 runes",
     "done": true
    },
    {
