@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 6:07 PM)",
+  "when": "Her numbers now (Dec 15, 6:09 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "when": "Sold log: 128 sold for 1,718,236 gold (newest first)",
+  "when": "Sold log: 127 sold for 1,708,706 gold (newest first)",
   "items": [
    {
     "t": "5:48 PM  SOLD Sturdy Monarch for 35,000 gold - it had: +17% Enhanced Defense",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 90 items since the last full inventory, scored as they came in",
+  "when": "Just found: 95 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "6:04 PM  Fiend Spell War Staff (rare): kept in the shared box",
@@ -252,18 +252,6 @@
    {
     "t": "5:39 PM  Fiend Hew Kris (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "5:38 PM  Skull Bludgeon Battle Staff (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:38 PM  Storm Circlet Giant Conch (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "5:32 PM  Skull Thirst Battle Axe (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -275,11 +263,11 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: cold +15, mana -13, mf +7",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, mf +6, fcr +10, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mana +3, dex -7, mf +6",
     "done": false
    }
   ]
