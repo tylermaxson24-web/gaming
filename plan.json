@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 6:55 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 7:03 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 7:02 PM)",
+  "when": "Her numbers now (Dec 15, 7:03 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "when": "Just found: 68 items since the last full inventory, scored as they came in",
+  "when": "Just found: 71 items since the last full inventory, scored as they came in",
   "items": [
    {
     "t": "7:01 PM  Grim Bite Cleaver (rare): kept in the shared box",
@@ -256,14 +256,6 @@
    {
     "t": "6:30 PM  Skull Fang Broad Sword (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:29 PM  Pain Bar Hyperion Javelin (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:29 PM  Pain Finger Heavy Gloves (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -271,15 +263,15 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: cold -30, fcr -20, mana pct +40",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, cold +15, mf +7",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mana +3, dex -7, fcr +10, mf +6",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, fcr +10, mana +3, dex -7",
     "done": false
    }
   ]
@@ -420,55 +412,55 @@
   "when": "For your other characters - the best piece in the stash for each slot, by build",
   "items": [
    {
-    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (220 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Bow Amazon: weapon Buriza-Do Kyanon Ballista (220 avg weapon damage, 80% attack speed, 150% damage); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +48); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Whirlwind / Frenzy Barbarian: weapon Bloodtree Stump War Club (+2 skills, 303 avg weapon damage, 210% damage, 50% crushing blow, all resists +20); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +48); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Shapeshift Druid: weapon Windhammer Ogre Maul (295 avg weapon damage, 223% damage, 50% crushing blow); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +48); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Zeal / Smite Paladin: weapon Ethereal Edge Silver-edged Axe (341 avg weapon damage, 165% damage, 25% attack speed); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Zeal / Smite Paladin: weapon Ethereal Edge Silver-edged Axe (341 avg weapon damage, 165% damage, 25% attack speed); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +48); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Javelin Amazon: weapon Bone Spike War Javelin (316% damage, 40% attack speed, 53 avg weapon damage); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +46); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Javelin Amazon: weapon Bone Spike War Javelin (316% damage, 40% attack speed, 53 avg weapon damage); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); gloves Laying of Hands Bramble Mitts (20% attack speed, resists up to +50); armor Smoke Field Plate (20% hit recovery, all resists +50); shield The Ward Gothic Shield (10% block, all resists +48); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Blizzard Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Cold Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Blizzard Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Cold Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +48); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Fire Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Fire Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Fire Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Fire Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +48); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Lightning Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Lightning Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Lightning Sorceress: weapon Chromatic Ire Cedar Staff (+3 skills, +1 Lightning Mastery, 20% cast, all resists +29); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +48); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Wind Druid: weapon Razorswitch Jo Staff (+1 skills, 30% cast, 80 life, all resists +50); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +48); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Summon Necromancer: weapon Carin Shard Petrified Wand (+3 skills, 111 life, 30% hit recovery, 10% cast); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Summon Necromancer: weapon Carin Shard Petrified Wand (+3 skills, 111 life, 30% hit recovery, 10% cast); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +48); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Bone Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Bone Necromancer: weapon Suicide Branch Burnt Wand (+1 skills, 50% cast, 10% mana, 40 life, all resists +10); armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +48); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Trap Assassin: armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); shield The Ward Gothic Shield (10% block, all resists +46); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Trap Assassin: armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +48); weapon Jade Talon Wrist Sword (30% hit recovery, all resists +42); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    },
    {
-    "t": "Hammer Paladin: armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +46); weapon Spectral Shard Blade (50% cast, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
+    "t": "Hammer Paladin: armor Smoke Field Plate (20% hit recovery, all resists +50); helm Crown of Ages Corona (+1 skills, 11% damage reduced, 30% hit recovery, all resists +23); shield The Ward Gothic Shield (10% block, all resists +48); weapon Spectral Shard Blade (50% cast, all resists +10); gloves Trang-Oul's Claws Heavy Bracers (20% cast, resists up to +30); amulet Nokozan Relic Amulet (20% hit recovery, resists up to +50)",
     "done": false
    }
   ]
