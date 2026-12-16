@@ -1,6 +1,6 @@
 [
  {
-  "when": "VITAL SIGNS - something is wrong (her own check, 7:03 PM)",
+  "when": "VITAL SIGNS - something is wrong (her own check, 7:08 PM)",
   "items": [
    {
     "t": "magic find 94 (was 113)",
@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 7:07 PM)",
+  "when": "Her numbers now (Dec 15, 7:09 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,16 @@
   ]
  },
  {
-  "when": "Just found: 78 items since the last full inventory, scored as they came in",
+  "when": "Just found: 82 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:08 PM  Demon Wrap Splint Mail (rare): kept in the shared box",
+    "done": false
+   },
+   {
+    "t": "7:08 PM  Dire Blow Martel de Fer (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:06 PM  Pain Razor Balanced Axe (rare): kept in the shared box",
     "done": false
@@ -252,10 +260,6 @@
    {
     "t": "6:34 PM  Demon Hew Kris (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:32 PM  Glyph Horn Stag Bow (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -267,11 +271,11 @@
     "done": false
    },
    {
-    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mf +7, mana -13, cold +15",
+    "t": "Swap Raven Spur Light Plated Boots for Rune Trample Chain Boots: mana -13, mf +7, cold +15",
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mf +6, dex -7, mana +3",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: fcr +10, mana +3, mf +6, dex -7",
     "done": false
    }
   ]
