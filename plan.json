@@ -9,7 +9,7 @@
   ]
  },
  {
-  "when": "Her numbers now (Dec 15, 7:03 PM)",
+  "when": "Her numbers now (Dec 15, 7:06 PM)",
   "items": [
    {
     "t": "+5 to all skills, 80% faster cast, 94% magic find",
@@ -191,8 +191,12 @@
   ]
  },
  {
-  "when": "Just found: 71 items since the last full inventory, scored as they came in",
+  "when": "Just found: 76 items since the last full inventory, scored as they came in",
   "items": [
+   {
+    "t": "7:05 PM  Gale Thirst Wrist Blade (rare): kept in the shared box",
+    "done": false
+   },
    {
     "t": "7:01 PM  Grim Bite Cleaver (rare): kept in the shared box",
     "done": false
@@ -244,18 +248,6 @@
    {
     "t": "6:32 PM  Glyph Horn Stag Bow (rare): kept in the shared box",
     "done": false
-   },
-   {
-    "t": "6:31 PM  Doom Spawn Military Pick (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:31 PM  Shadow Dart Spider Bow (rare): kept in the shared box",
-    "done": false
-   },
-   {
-    "t": "6:30 PM  Skull Fang Broad Sword (rare): kept in the shared box",
-    "done": false
    }
   ]
  },
@@ -263,7 +255,7 @@
   "when": "Best farming outfit from everything she owns",
   "items": [
    {
-    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, mana pct +40, cold -30",
+    "t": "Swap Trang-Oul's Claws Heavy Bracers for Frostburn Gauntlets: fcr -20, cold -30, mana pct +40",
     "done": false
    },
    {
@@ -271,7 +263,7 @@
     "done": false
    },
    {
-    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, fcr +10, mana +3, dex -7",
+    "t": "Swap Raven Frost Ring for Raven Turn Ring: mf +6, mana +3, fcr +10, dex -7",
     "done": false
    }
   ]
@@ -538,7 +530,7 @@
     "done": false
    },
    {
-    "t": "Upgrade gems: Amethyst x13, Chipped Amethyst x3, Chipped Diamond x4, Chipped Emerald x3, Chipped Ruby x4, Chipped Sapphire x4, Chipped Topaz x6, Diamond x22: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
+    "t": "Upgrade gems: Amethyst x13, Chipped Amethyst x3, Chipped Diamond x4, Chipped Emerald x4, Chipped Ruby x4, Chipped Sapphire x4, Chipped Topaz x6, Diamond x22: 3 gems of one kind and grade become 1 of the next grade (perfect gems go in sockets: Topaz = magic find)",
     "done": true
    },
    {
